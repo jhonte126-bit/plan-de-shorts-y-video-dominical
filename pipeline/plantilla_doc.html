@@ -1,0 +1,102 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!--
+  Documental de TEYLOR GAMERS (1920x1080): la historia de un videojuego contada con escenas 3D propias.
+  Datos: window.VIDEO = video.json ("modo":"documental"), window.TIMING = timing.json, window.END = segundos de pantalla final.
+  video.json:
+    capitulos [{t,titulo,color}]            el primero es la introducción
+    tomas     [{t,clave,ini?,vel?}]         seq/<clave>/0001.jpg… a 30 cuadros por segundo; ini = segundo de la escena donde arranca
+    anos      [[t,"1997"|null]]             año arriba a la derecha (rueda al cambiar); [t,"1997",1] = vuelve a salir sin sonido
+    nombres   [{t,d,x,y,texto,sub,color}]   rótulo con flecha encima de un personaje
+    citas     [{t,d,texto,autor}]           frase textual con quién la dijo
+    notas     [{t,d,texto}]                 dato corto abajo a la izquierda
+    resaltar  [palabras en amarillo]
+-->
+<style>
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#05070d;font-family:'Inter',sans-serif;color:#fff}
+.lay{position:absolute;left:0;top:0;width:1920px;height:1080px}
+.t{display:inline-block}
+.o{-webkit-text-stroke:var(--sw,10px) #05070d;paint-order:stroke fill}
+</style></head>
+<body>
+<canvas id="cv" class="lay" width="1920" height="1080" style="z-index:0"></canvas>
+<div class="lay" style="z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.28) 0%,rgba(0,0,0,0) 17%,rgba(0,0,0,0) 74%,rgba(0,0,0,.62) 100%)"></div>
+<div id="stage" class="lay" style="z-index:3"></div>
+<script>
+const V=window.VIDEO,T=window.TIMING,LINES=T.lines,VOZ_FIN=T.total,TOTAL=T.total+(window.END||20),FPS=30;
+window.FULL=true;window.MISSING=[];
+const AM='#ffd54f',CAP=V.capitulos,TOM=V.tomas,LARGO=window.LARGOS||{};
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),easeOut=x=>1-Math.pow(1-clamp(x),3),suave=x=>{x=clamp(x);return x*x*(3-2*x);};
+const back=(x,c1=1.4)=>{x=clamp(x);const c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2);};
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const idx=(L,t)=>{let k=-1;for(let i=0;i<L.length;i++)if((L[i].t??L[i][0])<=t+1e-6)k=i;return k;};
+TOM.forEach((o,i)=>{o.fin=i+1<TOM.length?TOM[i+1].t:TOTAL;o.ini=o.ini||0;o.vel=o.vel||1;
+ const n=LARGO[o.clave];if(!n)window.MISSING.push('sin grabar: '+o.clave);else{const falta=(o.fin-o.t)*o.vel+o.ini-n/FPS;if(falta>.45&&o.clave!=='final')window.MISSING.push(`${o.clave} se queda corta ${falta.toFixed(1)} s`);}});
+
+// --- subtítulos: hasta 44 letras por renglón, cortando en la puntuación ---
+const CH=[];
+LINES.forEach((l,li)=>{const tok=[...l.t.matchAll(/\S+/g)].map((m,i)=>({w:m[0],t:l.w[i]}));let cur=[];const flush=()=>{if(cur.length)CH.push({li,s:cur[0].t,P:cur});cur=[];};
+ tok.forEach((x,i)=>{const len=cur.reduce((a,y)=>a+y.w.length+1,0)+x.w.length;if(cur.length&&len>44)flush();cur.push(x);const n=cur.reduce((a,y)=>a+y.w.length+1,0);if(/[.?!:]$/.test(x.w)&&!/\d[.]$/.test(x.w+'')||(/,$/.test(x.w)&&n>22))flush();else if(/\d\.$/.test(x.w)&&(i+1===tok.length||/^[A-ZÁÉÍÓÚ¿¡]/.test(tok[i+1].w)))flush();});flush();});
+// un trozo final de una sola palabra corta se pega al anterior
+for(let i=CH.length-1;i>0;i--){const c=CH[i],a=CH[i-1];if(c.P.length===1&&a.li===c.li&&!/[.?!]$/.test(a.P[a.P.length-1].w)&&a.P.reduce((q,y)=>q+y.w.length+1,0)+c.P[0].w.length<=52){a.P.push(c.P[0]);CH.splice(i,1);}}
+CH.forEach((c,i)=>{const n=CH[i+1],fl=LINES[c.li].s+LINES[c.li].d+.3;c.e=n&&n.li===c.li?n.s:fl;});
+window.SUBS=CH.map(c=>[c.s,c.e,c.P.map(p=>p.w).join(' ')]);
+const KW=(V.resaltar||[]).map(k=>k.toLowerCase()),norm=w=>w.toLowerCase().replace(/[.,:;?¿!¡"“”«»]/g,'');
+const pinta=w=>{const n=norm(w);return /\d/.test(n)||KW.includes(n)?`<span style="color:${AM}">${esc(w)}</span>`:esc(w);};
+
+// --- eventos para los efectos de sonido ---
+const E=V.efectos||{},SON=(V.sonidos||[]).slice();
+TOM.forEach(o=>(E[o.clave]||[]).forEach(([a,n,v])=>{const t=o.t+(a-o.ini)/o.vel;if(t>=o.t-.05&&t<o.fin)SON.push([+t.toFixed(3),n,v??.6]);}));
+window.EVENTS={hits:[0],scenes:CAP.slice(1).map(c=>c.t),pops:[...(V.nombres||[]),...(V.citas||[]),...(V.notas||[])].map(x=>x.t).sort((a,b)=>a-b),coins:[],ticks:(V.anos||[]).filter(a=>a[1]&&!a[2]).map(a=>a[0]),sonidos:SON.sort((a,b)=>a[0]-b[0]),outro:V.outro_t||VOZ_FIN,total:TOTAL};
+window.CHAPTERS=CAP.map((c,i)=>({t:c.t,n:i,titulo:c.titulo}));
+
+// --- cuadros de las escenas ---
+const cv=document.getElementById('cv'),g=cv.getContext('2d',{alpha:false}),MEM=new Map();
+g.imageSmoothingQuality='high';
+function cuadro(k,i){const u=`${window.BASE}seq/${k}/${String(i).padStart(4,'0')}.jpg`;let p=MEM.get(u);if(!p){const im=new Image();im.src=u;p=im.decode().then(()=>im);MEM.set(u,p);if(MEM.size>40){const q=MEM.keys().next().value;MEM.delete(q);}}return p;}
+function donde(t){const k=Math.max(0,idx(TOM,t)),o=TOM[k],n=LARGO[o.clave]||1,q=(t-o.t)*o.vel+o.ini,f=Math.floor(q*FPS+1e-4)+1;return {k,o,f:Math.max(1,Math.min(n,f)),extra:Math.max(0,q-n/FPS)};}
+async function fondo(t){
+ const a=donde(t);let im;try{im=await cuadro(a.o.clave,a.f);}catch(e){if(!window.BORRADOR)throw new Error(`falta seq/${a.o.clave}/${a.f}`);g.fillStyle='#24304a';g.fillRect(0,0,1920,1080);g.fillStyle='#7f8fb5';g.font='900 90px Inter';g.textAlign='center';g.fillText(a.o.clave,960,560);return;}for(let j=1;j<5;j++){const b=donde(t+j/FPS);cuadro(b.o.clave,b.f).catch(()=>0);}
+ const lt=t-a.o.t,z=1+.022*(1-easeOut(lt/.3))*(a.k?1:0)+.012*a.extra;     // golpecito de zoom en cada corte; si la escena se acaba, sigue acercándose
+ const w=1920*z,h=1080*z;g.drawImage(im,(1920-w)/2,(1080-h)/2,w,h);
+}
+
+async function render(t){
+ await fondo(t);
+ const ci=Math.max(0,idx(CAP,t)),c=CAP[ci],lt=t-c.t;let h='';
+ const fin=t>=VOZ_FIN;
+ // barra de capítulos, abajo
+ const X0=60,W=1800,D=VOZ_FIN;CAP.forEach((q,i)=>{const a=q.t/D,b=(i+1<CAP.length?CAP[i+1].t:D)/D,f=clamp((t/D-a)/(b-a)),x=X0+a*W,w=(b-a)*W-5;
+  h+=`<div style="position:absolute;left:${x.toFixed(1)}px;top:1050px;width:${w.toFixed(1)}px;height:${i===ci&&!fin?9:7}px;border-radius:5px;background:rgba(255,255,255,.26)"><div style="width:${(f*100).toFixed(2)}%;height:100%;border-radius:5px;background:${q.color||V.color}"></div></div>`;});
+ // año
+ const A=V.anos||[],ai=idx(A,t);if(ai>=0&&!fin){const y=A[ai][1],pr=ai>0?A[ai-1][1]:null,d=t-A[ai][0],k=suave(d/.5);
+  if(y||(pr&&d<.5)){const op=y?(pr?1:k):1-k,dig=(s,dy,o)=>`<span style="position:absolute;left:0;right:0;top:${dy.toFixed(1)}px;opacity:${o.toFixed(2)};text-align:center">${s}</span>`;
+   h+=`<div style="position:absolute;right:60px;top:46px;width:168px;height:66px;border-radius:14px;background:rgba(5,7,13,.74);border:3px solid ${c.color||V.color};overflow:hidden;opacity:${op.toFixed(3)};font-size:46px;font-weight:900;line-height:66px;letter-spacing:1px">${y?dig(y,pr?(1-k)*66:0,1):''}${pr&&k<1?dig(pr,-k*66,1-k):''}</div>`;}}
+ // capítulo
+ if(ci>0&&lt<4.4&&!fin){const a=easeOut((lt-.15)/.45),s=1-suave((lt-3.9)/.45),x=60-(1-a)*90;
+  h+=`<div style="position:absolute;left:0;top:0;width:1500px;height:330px;background:linear-gradient(120deg,rgba(5,7,13,.86) 0%,rgba(5,7,13,.5) 42%,rgba(5,7,13,0) 72%);-webkit-mask-image:linear-gradient(180deg,#000 35%,transparent);opacity:${(a*s).toFixed(3)}"></div><div style="position:absolute;left:${x.toFixed(1)}px;top:50px;opacity:${(clamp(a*1.2)*s).toFixed(3)}"><div style="display:flex;gap:26px;align-items:stretch"><div style="width:12px;border-radius:6px;background:${c.color||V.color}"></div><div><div class="t" style="font-size:32px;font-weight:900;letter-spacing:5px;color:${c.color||V.color}">CAPÍTULO ${ci}</div><br><div class="t" style="font-size:70px;font-weight:900;line-height:1.08;white-space:nowrap">${esc(c.titulo)}</div></div></div></div>`;}
+ if(ci>0&&lt<.55){const f=suave(lt/.5),x=-1100+f*3500;h+=`<div style="position:absolute;top:-100px;left:${x.toFixed(0)}px;width:760px;height:1300px;background:linear-gradient(90deg,transparent,${c.color||V.color} 40%,${c.color||V.color} 60%,transparent);transform:skewX(-18deg);opacity:${(.85*(1-clamp((lt-.35)/.2))).toFixed(3)}"></div>`;}
+ // nombres
+ (V.nombres||[]).forEach(n=>{const d=t-n.t;if(d<0||d>=n.d)return;const a=back(d/.35),s=1-suave((d-n.d+.25)/.25);
+  h+=`<div style="position:absolute;left:${n.x-360}px;top:${n.y}px;width:720px;text-align:center;opacity:${s.toFixed(3)}"><div class="t" style="transform:scale(${a.toFixed(3)});transform-origin:50% 100%;background:rgba(5,7,13,.86);border:4px solid ${n.color||'#fff'};border-radius:16px;padding:12px 28px;white-space:nowrap"><div style="font-size:42px;font-weight:900;line-height:1.1">${esc(n.texto)}</div>${n.sub?`<div style="font-size:26px;font-weight:700;color:rgba(255,255,255,.82);line-height:1.25">${esc(n.sub)}</div>`:''}</div></div>`;});
+ // citas textuales
+ (V.citas||[]).forEach(q=>{const d=t-q.t;if(d<0||d>=q.d)return;const a=easeOut(d/.4),s=1-suave((d-q.d+.3)/.3),y=q.y??150;
+  h+=`<div style="position:absolute;left:${q.x??60}px;top:${y+(1-a)*30}px;width:${q.w??980}px;opacity:${(a*s).toFixed(3)}"><div class="t" style="background:rgba(5,7,13,.84);border-left:12px solid ${c.color||V.color};border-radius:14px;padding:22px 34px"><div style="font-size:${q.tam??58}px;font-weight:900;line-height:1.14">“${esc(q.texto)}”</div><div style="font-size:28px;font-weight:700;color:${AM};margin-top:10px">${esc(q.autor)}</div></div></div>`;});
+ // notas
+ (V.notas||[]).forEach(n=>{const d=t-n.t;if(d<0||d>=n.d)return;const a=back(d/.35),s=1-suave((d-n.d+.25)/.25);
+  h+=`<div style="position:absolute;left:60px;top:${n.y??830}px;opacity:${s.toFixed(3)}"><div class="t" style="transform:scale(${a.toFixed(3)});transform-origin:0 50%;background:#fff;color:#0b0f19;border-radius:14px;padding:11px 24px;font-size:36px;font-weight:900;white-space:nowrap">${esc(n.texto)}</div></div>`;});
+ // qué son las imágenes
+ if(t>.6&&t<9){const a=suave((t-.6)/.4)*(1-suave((t-8.5)/.5));h+=`<div style="position:absolute;left:60px;top:52px;opacity:${(a*.9).toFixed(3)}"><span class="t" style="font-size:26px;font-weight:800;background:rgba(5,7,13,.6);padding:8px 18px;border-radius:10px">Recreaciones 3D hechas para este video</span></div>`;}
+ // subtítulos
+ const s=CH.find(q=>t>=q.s&&t<q.e);
+ if(s){const cp=back((t-s.s)/.14);h+=`<div style="position:absolute;left:60px;top:946px;width:1800px;text-align:center"><span class="t o" style="--sw:11px;font-size:56px;font-weight:900;line-height:1.15;white-space:nowrap;transform:scale(${(.95+.05*cp).toFixed(3)})">${s.P.map(p=>`<span style="opacity:${t>=p.t-.04?1:.62}">${pinta(p.w)}</span>`).join(' ')}</span></div>`;}
+ // pantalla final: espacio libre para "video recomendado" y "suscribirse" de YouTube
+ if(fin){const e=t-VOZ_FIN,a=back(e/.5),b=back((e-.3)/.5),O=V.final||{};
+  h+=`<div class="lay" style="background:rgba(5,7,13,${(.55*suave(e/.6)).toFixed(3)})"></div><div style="position:absolute;left:0;top:90px;width:1920px;text-align:center"><span class="t o" style="--sw:14px;font-size:96px;font-weight:900;line-height:1.08;transform:scale(${a.toFixed(3)})">${esc(O.arriba||'GRACIAS POR VER')}</span><br><span class="t" style="margin-top:18px;font-size:44px;font-weight:900;background:${AM};color:#111;padding:10px 28px;border-radius:14px;transform:scale(${Math.max(0,b).toFixed(3)})">${esc(O.abajo||'')}</span></div>`;
+  const m=suave((e-.5)/.5);h+=`<div style="position:absolute;left:1105px;top:400px;width:640px;height:360px;border-radius:22px;border:5px solid rgba(255,255,255,.85);background:rgba(5,7,13,.45);opacity:${m.toFixed(3)}"><div style="position:absolute;left:0;right:0;top:-62px;text-align:center;font-size:36px;font-weight:900"><span class="t">${esc(O.video||'MIRA ESTE VIDEO')}</span></div></div><div style="position:absolute;left:330px;top:430px;width:300px;height:300px;border-radius:50%;border:5px solid rgba(255,255,255,.85);background:rgba(5,7,13,.45);opacity:${m.toFixed(3)}"></div><div style="position:absolute;left:230px;top:768px;width:500px;text-align:center;opacity:${m.toFixed(3)}"><span class="t" style="font-size:44px;font-weight:900;background:#e53935;padding:12px 30px;border-radius:14px;transform:scale(${(1+.04*Math.max(0,Math.sin(e*5))).toFixed(3)})">SUSCRÍBETE</span></div>`;}
+ // entra y sale en negro
+ const neg=clamp((t-TOTAL+.6)/.6);if(neg>0)h+=`<div class="lay" style="background:#000;opacity:${neg.toFixed(3)}"></div>`;
+ document.getElementById('stage').innerHTML=h;
+}
+window.render=render;window.TOTAL=TOTAL;window.ready=document.fonts.ready;
+</script></body></html>

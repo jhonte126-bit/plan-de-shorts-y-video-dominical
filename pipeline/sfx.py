@@ -1,0 +1,269 @@
+#!/usr/bin/env python3
+"""Efectos de sonido sintéticos a partir de events.json (lo escribe render.js).
+
+    python3 sfx.py <carpeta_video>      -> sfx.wav
+
+Golpe grave en el segundo 0 (gancho), whoosh en cada cambio de secreto, pop en cada píldora,
+moneda cuando termina un contador y al llegar al cierre, tic de reloj por cada año de una línea de tiempo.
+Las escenas 3D pueden pedir sonidos con nombre: resortera, estira, madera, explosion, disparo, fuego,
+lapiz, papel, niega, cascabel, idea, motor, cohete, moneda, fallo, portal, rayo, ascensor, apagon, susto, globo,
+agua, ladrido, lancha, retro, rugido, guitarra, meteoro, salto, bloque, telefono, cajita, aire.
+"""
+import json, math, os, random, struct, sys, wave
+
+d = os.path.abspath(sys.argv[1])
+ev = json.load(open(os.path.join(d, 'events.json')))
+SR = 44100
+N = int(ev['total'] * SR)
+buf = [0.0] * N
+
+
+def add(t0, samples):
+    i0 = int(t0 * SR)
+    for k, v in enumerate(samples):
+        if 0 <= i0 + k < N:
+            buf[i0 + k] += v
+
+
+def sq(f, dur, vol, decay=18):
+    return [vol * (1 if math.sin(2 * math.pi * f * k / SR) >= 0 else -1) * math.exp(-decay * k / SR) for k in range(int(dur * SR))]
+
+
+def whoosh(dur=0.35, vol=0.35):
+    random.seed(1); o = []; lp = 0.0
+    for k in range(int(dur * SR)):
+        x = k / (dur * SR); a = 0.02 + 0.5 * x; lp += a * (random.uniform(-1, 1) - lp); o.append(vol * lp * math.sin(math.pi * x))
+    return o
+
+
+def pop(vol=0.14):
+    o = []; ph = 0.0
+    for k in range(int(0.12 * SR)):
+        x = k / SR; f = 500 + 3500 * x; ph += 2 * math.pi * f / SR; o.append(vol * (1 if math.sin(ph) >= 0 else -1) * math.exp(-18 * x))
+    return o
+
+
+def golpe(vol=0.9):
+    """Impacto grave para el segundo 0: barrido de 110 a 38 Hz más un poco de ruido al inicio."""
+    random.seed(7); o = []; ph = 0.0
+    for k in range(int(0.55 * SR)):
+        x = k / SR; f = 38 + 72 * math.exp(-9 * x); ph += 2 * math.pi * f / SR
+        ruido = random.uniform(-1, 1) * math.exp(-60 * x) * 0.5
+        o.append(vol * (math.sin(ph) * math.exp(-5 * x) + ruido))
+    return o
+
+
+def moneda(t):
+    add(t, sq(988, 0.08, 0.16, 10)); add(t + 0.08, sq(1319, 0.3, 0.16, 8))
+
+
+for t in ev.get('hits', []): add(t, golpe())
+def puno(vol=0.55):  # golpe corto de videojuego de pelea: ruido seco + bajón grave
+    n = int(0.16 * SR); o = []; f = 0.0; b = 0.0
+    for i in range(n):
+        t = i / SR; f += 2 * math.pi * (190 * math.exp(-t * 16) + 55) / SR
+        b += 0.45 * (random.uniform(-1, 1) - b)
+        o.append(vol * (0.75 * b * math.exp(-t * 38) + 0.7 * math.sin(f) * math.exp(-t * 22)))
+    return o
+for t in ev.get('punos', []): add(t, puno())
+# --- sonidos con nombre para las escenas 3D: "sonidos": [[segundo, "madera"], ...] en el gancho o en un secreto ---
+def _n(dur, f):
+    return [f(k / SR) for k in range(int(dur * SR))]
+
+
+def ruido(dur, corte, env, semilla=3):
+    """Ruido filtrado (pasa bajos de un polo). corte(x) entre 0 y 1; env(x) es el volumen."""
+    random.seed(semilla); o = []; b = 0.0
+    for k in range(int(dur * SR)):
+        x = k / SR; b += corte(x) * (random.uniform(-1, 1) - b); o.append(b * env(x))
+    return o
+
+
+def suma(*L):
+    o = [0.0] * max(len(a) for a in L)
+    for a in L:
+        for i, v in enumerate(a): o[i] += v
+    return o
+
+
+def tarde(s, a): return [0.0] * int(s * SR) + a
+
+
+def tono(f, dur, vol, caida):
+    ph = 0.0; o = []
+    for k in range(int(dur * SR)):
+        x = k / SR; ph += 2 * math.pi * f(x) / SR; o.append(vol * math.sin(ph) * math.exp(-caida * x))
+    return o
+
+
+def s_resortera():  # liga que se suelta: vibración que baja + aire
+    return suma(tono(lambda x: 210 + 60 * math.exp(-8 * x) + 26 * math.sin(2 * math.pi * 21 * x), 0.42, 0.42, 8), tarde(0.03, ruido(0.4, lambda x: 0.12 + 0.3 * x, lambda x: 0.7 * math.sin(math.pi * min(1, x / 0.4)))))
+
+
+def s_estira():  # liga que se tensa: chirrido que sube
+    return _n(0.55, lambda x: 0.10 * math.sin(2 * math.pi * (150 * x + 170 * x * x)) * math.sin(math.pi * min(1, x / 0.55)) * (0.6 + 0.4 * math.sin(2 * math.pi * 34 * x)))
+
+
+def s_madera():  # tablas que se rompen y caen: varios golpes secos con tono de madera
+    random.seed(5); L = []
+    for i in range(13):
+        t0 = 0.0 if i == 0 else random.uniform(0.02, 0.75); f = random.uniform(170, 520); v = 0.75 if i == 0 else random.uniform(0.18, 0.45) * (1 - t0 * 0.6)
+        L.append(tarde(t0, suma(tono(lambda x, f=f: f * (1 + 0.25 * math.exp(-60 * x)), 0.13, v, 34), ruido(0.07, lambda x: 0.55, lambda x, v=v: v * math.exp(-60 * x), 20 + i))))
+    return suma(*L)
+
+
+def s_explosion():
+    return suma(tono(lambda x: 34 + 70 * math.exp(-7 * x), 0.9, 0.75, 4.5), ruido(1.0, lambda x: 0.05 + 0.5 * math.exp(-7 * x), lambda x: 1.1 * math.exp(-4.2 * x), 9))
+
+
+def s_disparo():
+    return suma(ruido(0.5, lambda x: 0.12 + 0.75 * math.exp(-28 * x), lambda x: 0.95 * math.exp(-11 * x), 4), tono(lambda x: 60 + 170 * math.exp(-30 * x), 0.2, 0.55, 16))
+
+
+def s_fuego():  # crepitar corto
+    random.seed(8); L = [ruido(1.3, lambda x: 0.08, lambda x: 0.55 * math.sin(math.pi * min(1, x / 1.3)), 12)]
+    for i in range(18): L.append(tarde(random.uniform(0, 1.2), ruido(0.02, lambda x: 0.9, lambda x: 0.3 * math.exp(-160 * x), 40 + i)))
+    return suma(*L)
+
+
+def s_lapiz():  # trazos sobre papel
+    return ruido(0.55, lambda x: 0.75, lambda x: 0.13 * abs(math.sin(2 * math.pi * 3.6 * x)) ** 0.7, 6)
+
+
+def s_papel():
+    return ruido(0.7, lambda x: 0.6, lambda x: 0.16 * abs(math.sin(2 * math.pi * 5.2 * x + math.sin(9 * x))) * (1 - x / 0.7), 14)
+
+
+def s_niega():  # señal de alto: dos zumbidos graves
+    return suma(sq(150, 0.13, 0.22, 4), tarde(0.17, sq(118, 0.24, 0.24, 5)))
+
+
+def s_cascabel():  # cascabeles de Navidad
+    random.seed(2); L = []
+    for i in range(5):
+        for f in (4200, 5100, 6350): L.append(tarde(i * 0.17, tono(lambda x, f=f: f, 0.16, 0.055 if i % 2 else 0.085, 20)))
+        L.append(tarde(i * 0.17, ruido(0.05, lambda x: 0.95, lambda x: 0.10 * math.exp(-60 * x), 60 + i)))
+    return suma(*L)
+
+
+def s_idea():  # arpegio brillante
+    return suma(*[tarde(i * 0.07, tono(lambda x, f=f: f, 0.5, 0.13, 7)) for i, f in enumerate((784, 988, 1175, 1568))])
+
+
+def s_motor():  # hélice que pasa de lejos a cerca y se va
+    return _n(1.5, lambda x: 0.20 * math.sin(math.pi * min(1, x / 1.5)) ** 1.6 * (math.sin(2 * math.pi * (92 - 12 * x) * x) + 0.6 * math.sin(2 * math.pi * (184 - 24 * x) * x)) * (0.65 + 0.35 * math.sin(2 * math.pi * 27 * x)))
+
+
+def s_cohete():  # sale disparado hacia arriba
+    return suma(ruido(1.3, lambda x: 0.05 + 0.5 * min(1, x), lambda x: 0.85 * math.exp(-1.6 * x) * min(1, x * 14)), tono(lambda x: 140 + 900 * x * x, 1.1, 0.16, 1.8))
+
+
+def s_moneda():
+    return suma(sq(988, 0.08, 0.16, 10), tarde(0.08, sq(1319, 0.3, 0.16, 8)))
+
+
+def s_fallo():  # error de computador: notas que se caen
+    return suma(sq(392, 0.1, 0.13, 6), tarde(0.11, sq(311, 0.1, 0.13, 6)), tarde(0.22, sq(208, 0.34, 0.15, 6)))
+
+
+def s_portal():  # remolino que se abre: aire que gira + tono que baja y sube
+    return suma(ruido(1.2, lambda x: 0.08 + 0.4 * math.sin(math.pi * min(1, x / 1.2)), lambda x: 0.75 * math.sin(math.pi * min(1, x / 1.2)) ** 0.8 * (0.65 + 0.35 * math.sin(2 * math.pi * 7 * x)), 31), tono(lambda x: 90 + 520 * min(1, x) ** 2, 1.1, 0.24, 1.4), tarde(0.12, tono(lambda x: 1320 + 60 * math.sin(2 * math.pi * 9 * x), 0.9, 0.05, 3)))
+
+
+def s_rayo():  # chispazo eléctrico
+    return _n(0.45, lambda x: 0.26 * math.exp(-3.2 * x) * (1 if math.sin(2 * math.pi * 57 * x) > -0.2 else 0.15) * (1 if math.sin(2 * math.pi * (118 + 40 * math.sin(90 * x)) * x) > 0 else -1) * (0.55 + 0.45 * math.sin(2 * math.pi * 1730 * x)))
+
+
+def s_ascensor():  # campanita de ascensor
+    return suma(tono(lambda x: 1046, 0.7, 0.22, 5), tono(lambda x: 2093, 0.5, 0.07, 7), tarde(0.24, tono(lambda x: 784, 0.8, 0.2, 4)))
+
+
+def s_apagon():  # la luz se va: zumbido que cae
+    return suma(_n(0.75, lambda x: 0.24 * math.exp(-2.2 * x) * math.sin(2 * math.pi * (190 * x - 105 * x * x))), ruido(0.05, lambda x: 0.8, lambda x: 0.5 * math.exp(-70 * x), 33))
+
+
+def s_susto():  # golpe grave + cuerdas desafinadas
+    return suma(tono(lambda x: 42 + 60 * math.exp(-10 * x), 1.0, 0.6, 3.5), *[tono(lambda x, f=f: f * (1 + 0.012 * math.sin(2 * math.pi * 11 * x)), 0.95, 0.10, 2.2) for f in (740, 784, 831, 1109, 1175)])
+
+
+def s_globo():  # globo que revienta / tapa que salta
+    return suma(ruido(0.09, lambda x: 0.9, lambda x: 0.8 * math.exp(-55 * x), 21), tono(lambda x: 260 + 700 * math.exp(-60 * x), 0.12, 0.4, 28))
+
+
+def s_agua():  # chapuzón
+    random.seed(17); L = [ruido(0.75, lambda x: 0.12 + 0.35 * math.exp(-5 * x), lambda x: 0.85 * math.exp(-5 * x) * min(1, x * 40), 27)]
+    for i in range(9): L.append(tarde(random.uniform(0.1, 0.6), tono(lambda x, f=random.uniform(500, 1300): f * (1 + 2.2 * x), 0.08, 0.07, 26)))
+    return suma(*L)
+
+
+def s_ladrido():  # guau
+    g = lambda: _n(0.19, lambda x: 0.42 * math.sin(math.pi * min(1, x / 0.19)) ** 0.7 * sum(math.sin(2 * math.pi * k * (330 + 260 * math.sin(math.pi * min(1, x / 0.17))) * x) / k ** 1.1 for k in (1, 2, 3, 4)) * 0.5)
+    return suma(g(), tarde(0.02, ruido(0.12, lambda x: 0.35, lambda x: 0.22 * math.exp(-22 * x), 29)), tarde(0.3, g()))
+
+
+def s_lancha():  # motor de lancha que acelera
+    return _n(1.4, lambda x: 0.17 * min(1, x * 7) * min(1, (1.4 - x) * 4) * sum(math.sin(2 * math.pi * k * (62 * x + 34 * x * x)) / k for k in (1, 2, 3, 5)) * (0.7 + 0.3 * math.sin(2 * math.pi * 23 * x)))
+
+
+def s_retro():  # arpegio de consola
+    return suma(*[tarde(i * 0.055, sq(f, 0.1, 0.12, 9)) for i, f in enumerate((523, 659, 784, 1046, 784, 1046, 1319))])
+
+
+def s_rugido():  # rugido de dinosaurio: garganta grave que tiembla + aire
+    env = lambda x: math.sin(math.pi * min(1, x / 1.05)) ** 0.55
+    f = lambda x: 118 - 46 * min(1, x) + 26 * math.sin(math.pi * min(1, x / 0.5))
+    ph = [0.0]
+    def g(x):
+        ph[0] += 2 * math.pi * f(x) / SR; p = ph[0]
+        return 0.34 * env(x) * math.tanh(1.8 * sum(math.sin(k * p) / k for k in (1, 2, 3, 4, 5, 7))) * (0.6 + 0.4 * math.sin(2 * math.pi * 31 * x + 3 * math.sin(2 * math.pi * 6 * x)))
+    return suma(_n(1.05, g), ruido(1.05, lambda x: 0.22, lambda x: 0.75 * env(x) * (0.6 + 0.4 * math.sin(2 * math.pi * 27 * x)), 51))
+
+
+def s_guitarra():  # acorde de guitarra eléctrica con distorsión (quinta: La-Mi-La)
+    return _n(1.25, lambda x: 0.23 * math.exp(-1.7 * x) * min(1, x * 160) * math.tanh(3.2 * math.exp(-0.8 * x) * sum(math.sin(2 * math.pi * f * k * x) / k for f in (110, 164.8, 220) for k in (1, 2, 3))))
+
+
+def s_meteoro():  # cae desde lejos: silbido que baja + retumbar que crece
+    return suma(tono(lambda x: 1500 - 1000 * min(1, x / 1.15), 1.15, 0.13, 0.3), ruido(1.15, lambda x: 0.05 + 0.3 * x, lambda x: 0.75 * min(1, x / 1.1) ** 1.6, 41))
+
+
+def s_salto():  # salto de juego viejo
+    ph = 0.0; o = []
+    for k in range(int(0.2 * SR)):
+        x = k / SR; ph += 2 * math.pi * (330 + 2300 * x) / SR; o.append(0.13 * (1 if math.sin(ph) >= 0 else -1) * math.exp(-9 * x))
+    return o
+
+
+def s_bloque():  # algo pesado que cae y se queda quieto
+    return suma(tono(lambda x: 58 + 120 * math.exp(-26 * x), 0.26, 0.7, 15), ruido(0.08, lambda x: 0.4, lambda x: 0.6 * math.exp(-48 * x), 44))
+
+
+def s_telefono():  # timbre de teléfono viejo: dos campanas que se turnan muy rápido
+    return _n(0.62, lambda x: 0.15 * min(1, (0.62 - x) * 9) * (math.sin(2 * math.pi * 1180 * x) + 0.6 * math.sin(2 * math.pi * 2950 * x) if int(x * 24) % 2 else math.sin(2 * math.pi * 1410 * x) + 0.6 * math.sin(2 * math.pi * 3525 * x)))
+
+
+def s_cajita():  # cajita de música: melodía propia, corta
+    return suma(*[tarde(i * 0.13, suma(tono(lambda x, f=f: f, 0.9, 0.13, 5), tono(lambda x, f=f: 3 * f, 0.4, 0.035, 11))) for i, f in enumerate((988, 1319, 1568, 1480, 1976, 1568, 2349, 1976))])
+
+
+def s_aire():  # paso rápido de cámara
+    return ruido(0.42, lambda x: 0.10 + 0.6 * math.sin(math.pi * min(1, x / 0.42)), lambda x: 0.8 * math.sin(math.pi * min(1, x / 0.42)) ** 1.4, 61)
+
+
+_mem = {}
+for t, nombre, vol in ev.get('sonidos', []):
+    if nombre not in _mem: _mem[nombre] = globals()['s_' + nombre]()
+    add(t, [v * vol for v in _mem[nombre]])
+for t in ev.get('scenes', []): add(t - 0.12, whoosh())
+for t in ev.get('pops', []): add(t, pop())
+for t in ev.get('coins', []): moneda(t)
+for t in ev.get('ticks', []): add(t, sq(2600, 0.025, 0.07, 160))  # tic de reloj por cada año de la línea de tiempo
+moneda(ev['outro'])
+if ev.get('bucle'): add(ev['bucle'] - 0.06, s_aire())  # el final se une con el primer cuadro
+# el nivel se ajusta con el resto de efectos (sin el golpe), y el golpe se limita suave con tanh
+peak = min(0.6, max(abs(v) for v in buf[int(0.6 * SR):]) or 1)  # tope: una explosión fuerte no debe apagar los pops y monedas (tanh la suaviza)
+out = os.path.join(d, 'sfx.wav')
+with wave.open(out, 'w') as w:
+    w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
+    w.writeframes(b''.join(struct.pack('<h', int(math.tanh(v / peak * 0.8) * 32767)) for v in buf))
+print('sfx listo', out, ev['total'])

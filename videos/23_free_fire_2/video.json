@@ -1,0 +1,302 @@
+{
+  "numero": 23,
+  "slug": "free_fire_2",
+  "juego": "Free Fire",
+  "emoji": "🔥",
+  "retro": false,
+  "parte_2": true,
+  "titulo": "5 secretos nuevos de Free Fire que casi nadie conoce 🔥",
+  "descripcion": "Alok es un DJ real de Brasil, La Casa de Papel llegó dos veces a Free Fire, Free Fire MAX usa tu misma cuenta, Free Fire ganó el primer premio a mejor juego de celular de los Esports Awards y en 2022 India lo prohibió, pero Free Fire MAX no estaba en la lista. ¿Cuál no sabías? Comenta el número 👇 #freefire #secretosgamer #shorts #gaming",
+  "etiquetas": [
+    "free fire",
+    "secretos de free fire",
+    "curiosidades free fire",
+    "free fire alok",
+    "free fire max",
+    "free fire la casa de papel",
+    "free fire india",
+    "secretos gamer",
+    "teylor gamers"
+  ],
+  "comentario_fijado": "¿Cuál es tu personaje favorito de Free Fire? 👇 Y dime de qué juego quieres los próximos 5 secretos.",
+  "color": "#f97316",
+  "tempo": 1.04,
+  "gancho": {
+    "texto_pantalla": "Alok, el de Free Fire, existe de verdad",
+    "resaltar": [
+      "existe"
+    ],
+    "promesa": "EL ÚLTIMO ES EL MEJOR 👀",
+    "tam": 108
+  },
+  "lineas": [
+    "Alok, el de Free Fire, existe de verdad.",
+    "Uno. Es un DJ de Brasil que entró al juego en dos mil diecinueve, y pone su música en el lobby.",
+    "Dos. La Casa de Papel llegó dos veces a Free Fire, y la segunda fue el mismo día de su final.",
+    "Tres. Free Fire MAX usa tu misma cuenta, y puedes jugar con amigos que tienen el normal.",
+    "Cuatro. Fue el primer juego de celular del año en los Esports Awards, por encima de PUBG Mobile.",
+    "Y cinco, el mejor: en dos mil veintidós India prohibió Free Fire, pero Free Fire MAX no estaba en la lista.",
+    "¿Cuál no sabías? Comenta el número y sígueme."
+  ],
+  "guion_legible": [
+    "Alok, el de Free Fire, existe de verdad.",
+    "Uno. Es un DJ de Brasil que entró al juego en 2019, y pone su música en el lobby.",
+    "Dos. La Casa de Papel llegó dos veces a Free Fire, y la segunda fue el mismo día de su final.",
+    "Tres. Free Fire MAX usa tu misma cuenta, y puedes jugar con amigos que tienen el normal.",
+    "Cuatro. Fue el primer juego de celular del año en los Esports Awards, por encima de PUBG Mobile.",
+    "Y cinco, el mejor: en 2022 India prohibió Free Fire, pero Free Fire MAX no estaba en la lista.",
+    "¿Cuál no sabías? Comenta el número y sígueme."
+  ],
+  "correcciones": {
+    "Max": "MAX",
+    "max": "MAX",
+    "pub": "PUBG",
+    "Pubg": "PUBG",
+    "PUBGE": "PUBG",
+    "eSports": "Esports",
+    "esports": "Esports"
+  },
+  "resaltar": [
+    "alok",
+    "free",
+    "fire",
+    "existe",
+    "verdad",
+    "dj",
+    "brasil",
+    "música",
+    "lobby",
+    "casa",
+    "papel",
+    "veces",
+    "segunda",
+    "final",
+    "max",
+    "cuenta",
+    "amigos",
+    "normal",
+    "primer",
+    "año",
+    "esports",
+    "awards",
+    "pubg",
+    "india",
+    "prohibió",
+    "lista",
+    "mejor",
+    "sígueme"
+  ],
+  "pausas": {
+    "entre_lineas": 0.32,
+    "dentro": 0.16,
+    "inicio": 0.04
+  },
+  "secretos": [
+    {
+      "titulo": "ES UN DJ REAL",
+      "color": "#f97316",
+      "imagen": "dj",
+      "pildoras": [
+        [
+          "Llegó en 2019 📅",
+          "2019"
+        ],
+        [
+          "Suena en el lobby 🎶",
+          "lobby"
+        ]
+      ],
+      "vis": {
+        "tipo": "insignia",
+        "palabra": "brasil",
+        "texto": "🎧 DJ DE BRASIL 🇧🇷"
+      },
+      "resumen": "El personaje Alok de Free Fire es el DJ brasileño Alok (Alok Petrillo); Garena lo anunció como personaje jugable y DJ del juego en noviembre de 2019, con su música en el lobby",
+      "fuentes": [
+        "https://www.gamespress.com/Garena-Free-Fire-gets-its-own-resident-DJ-with-global-partnership-with",
+        "https://www.pocketgamer.com/garena-free-fire/dj-alok-becomes-garena-free-fires-resident-dj/",
+        "https://forbes.com.br/colunas/2019/11/dj-alok-vira-personagem-de-game/"
+      ]
+    },
+    {
+      "titulo": "LA CASA DE PAPEL",
+      "color": "#ef4444",
+      "imagen": "atraco",
+      "pildoras": [
+        [
+          "La primera vez: 2020 💰",
+          "veces"
+        ],
+        [
+          "3 de diciembre de 2021 📅",
+          "final"
+        ]
+      ],
+      "vis": {
+        "tipo": "contador",
+        "palabra": "veces",
+        "desde": 0,
+        "hasta": 2,
+        "antes": "🎭 ",
+        "despues": " VECES",
+        "dur": 0.6,
+        "ancho": 560
+      },
+      "resumen": "Free Fire tuvo dos colaboraciones con La Casa de Papel (Money Heist): la primera en 2020 y la segunda, «Final Episode: Raid and Run», empezó el 3 de diciembre de 2021, el día que salió la parte final de la serie",
+      "fuentes": [
+        "https://www.sea.com/news/122",
+        "https://www.pocketgamer.com/garena-free-fire/money-heist-crossover-on-december-3rd-new-content",
+        "https://sportskeeda.com/free-fire/news-money-heist-returns-free-fire-final-episode-raid-run-december-2021"
+      ]
+    },
+    {
+      "titulo": "MISMA CUENTA",
+      "color": "#22d3ee",
+      "imagen": "cuenta",
+      "pildoras": [
+        [
+          "Salió en 2021 📱",
+          "max"
+        ],
+        [
+          "Premio Google Play 2021 🗳️",
+          "normal"
+        ]
+      ],
+      "vis": {
+        "tipo": "insignia",
+        "palabra": "cuenta",
+        "texto": "🔗 FREE FIRE + MAX"
+      },
+      "resumen": "Free Fire MAX salió el 28 de septiembre de 2021 y, gracias a la tecnología Firelink, usa la misma cuenta y deja jugar con quienes usan Free Fire normal; los usuarios de Google Play lo eligieron juego del año 2021",
+      "fuentes": [
+        "https://www.sea.com/news/212",
+        "https://www.sportskeeda.com/free-fire/news-free-fire-max-officially-launches-globally-delivers-audiovisual-enhancements-new-map-editor-optimized-free-fire-experience",
+        "https://blog.google/products/google-play/google-plays-best-of-2021/",
+        "https://www.androidcentral.com/google-play-best-2021-award-winners"
+      ]
+    },
+    {
+      "titulo": "PRIMER PREMIO",
+      "color": "#facc15",
+      "imagen": "trofeo",
+      "pildoras": [
+        [
+          "Esports Awards 2020 🎤",
+          "awards"
+        ],
+        [
+          "PUBG Mobile, segundo 🥈",
+          "pubg"
+        ]
+      ],
+      "vis": {
+        "tipo": "insignia",
+        "palabra": "celular",
+        "texto": "🏆 JUEGO DE CELULAR DEL AÑO"
+      },
+      "resumen": "Free Fire ganó el primer premio a juego de celular del año de los Esports Awards (2020), la primera vez que existió esa categoría; PUBG Mobile quedó segundo",
+      "fuentes": [
+        "https://www.pocketgamer.biz/garena-free-fire-picks-up-first-esports-mobile-game-of-the-year-award/",
+        "https://www.digit.in/news/gaming/garena-free-fire-wins-esports-mobile-game-of-the-year-award-57343.html",
+        "https://www.sportskeeda.com/esports/news-esports-awards-2020-pubg-mobile-finishes-second-esports-mobile-game-year-category"
+      ]
+    },
+    {
+      "titulo": "PROHIBIDO EN INDIA",
+      "color": "#a855f7",
+      "imagen": "india",
+      "pildoras": [
+        [
+          "Bloquearon 54 apps 📵",
+          "prohibió"
+        ],
+        [
+          "MAX siguió disponible ✅",
+          "lista"
+        ]
+      ],
+      "vis": {
+        "tipo": "tachar",
+        "palabra": "india",
+        "texto": "🔥 FREE FIRE",
+        "tachar_en": "prohibió",
+        "ancho": 600
+      },
+      "flash": {
+        "palabra": "lista",
+        "color": "#d8b4fe",
+        "fuerza": 0.45
+      },
+      "resumen": "En febrero de 2022 el gobierno de India bloqueó 54 apps ligadas a China, entre ellas Free Fire; Free Fire MAX no estaba en esa lista y siguió disponible en Google Play",
+      "fuentes": [
+        "https://thestar.com.my/tech/tech-news/2022/02/14/india-bans-54-apps-including-free-fire-on-china-security-worries",
+        "https://androidcentral.com/india-bans-garena-free-fire",
+        "https://appfigures.com/resources/insights/20220218",
+        "https://sportskeeda.com/free-fire/news-free-fire-max-still-available-play-store-indian-users-free-fire-banned"
+      ]
+    }
+  ],
+  "imagenes": {
+    "hook": {
+      "prompt": "An empty DJ booth with turntables on a tropical beach stage at night, orange and green laser lights, confetti in the air, crowd lights in the distance",
+      "encuadre": {
+        "o": "50% 45%",
+        "s0": 1.04,
+        "s1": 1.12,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "dj": {
+      "prompt": "Close-up of a glowing DJ mixer console with headphones resting on it, colorful concert stage lights, smoke",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "atraco": {
+      "prompt": "A giant bank vault door wide open revealing stacks of money and gold bars, red jumpsuits hanging on a rack, dramatic red light",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "cuenta": {
+      "prompt": "Two modern smartphones lying side by side on a dark table, both screens glowing orange, connected by a bright beam of light",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "trofeo": {
+      "prompt": "A golden trophy shaped like a smartphone on an empty esports stage with spotlights and falling gold confetti",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "india": {
+      "prompt": "A smartphone lying face up on a dark wooden table, its screen glowing bright red, purple and orange bokeh city lights in the background",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    }
+  }
+}

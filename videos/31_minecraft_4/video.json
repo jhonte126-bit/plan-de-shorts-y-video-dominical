@@ -1,0 +1,257 @@
+{
+  "numero": 31,
+  "slug": "minecraft_4",
+  "juego": "Minecraft",
+  "emoji": "⛏️",
+  "retro": false,
+  "parte_2": true,
+  "formato": "profundo",
+  "titulo": "El secreto de Minecraft que tardaron 10 años en descubrir ⛏️",
+  "descripcion": "El paisaje del menú de Minecraft era un mundo real: su semilla apareció en 2020. Una de cada 10.000 veces el título dice «Minceraft». Y la imagen pack.png, de 2010, se encontró tras 8 meses de búsqueda, 10 años después. ¿Cuál no sabías? Comenta el número 👇 #minecraft #secretosgamer #shorts #gaming",
+  "etiquetas": [
+    "minecraft",
+    "secretos de minecraft",
+    "curiosidades minecraft",
+    "minecraft pack.png",
+    "semilla del menu minecraft",
+    "minceraft",
+    "minecraft misterios",
+    "secretos gamer",
+    "teylor gamers"
+  ],
+  "comentario_fijado": "¿Alguna vez te salió MINCERAFT en el título? 😮👇 Y dime qué misterio de Minecraft quieres que investigue.",
+  "color": "#22c55e",
+  "tempo": 1.04,
+  "gancho": {
+    "texto_pantalla": "Este secreto de Minecraft tardó 10 años",
+    "resaltar": [
+      "10 años"
+    ],
+    "promesa": "EL ÚLTIMO ES EL MEJOR 👀",
+    "tam": 110
+  },
+  "lineas": [
+    "Este secreto de Minecraft tardó diez años.",
+    "Uno. El paisaje detrás del menú de Minecraft era un mundo real, pero nadie sabía cuál. Salió en dos mil once y, en julio de dos mil veinte, voluntarios con sus computadoras encontraron su semilla. Hoy puedes visitarlo en una versión vieja.",
+    "Dos. Una de cada diez mil veces, el título no dice Minecraft: dice Minceraft. Es un error a propósito, y Guinness lo registra como la pantalla de título más rara de Minecraft.",
+    "Y tres, el mejor: la imagen del paquete de texturas, pack punto png, era una captura de un mundo de dos mil diez. Nadie sabía dónde estaba. Usaron las nubes y una cascada para buscarlo, y tras ocho meses lo encontraron en dos mil veinte: diez años después.",
+    "¿Cuál no sabías? Comenta el número y sígueme."
+  ],
+  "guion_legible": [
+    "Este secreto de Minecraft tardó 10 años.",
+    "Uno. El paisaje detrás del menú de Minecraft era un mundo real, pero nadie sabía cuál. Salió en 2011 y, en julio de 2020, voluntarios con sus computadoras encontraron su semilla. Hoy puedes visitarlo en una versión vieja.",
+    "Dos. Una de cada 10.000 veces, el título no dice Minecraft: dice Minceraft. Es un error a propósito, y Guinness lo registra como la pantalla de título más rara de Minecraft.",
+    "Y tres, el mejor: la imagen del paquete de texturas, pack.png, era una captura de un mundo de 2010. Nadie sabía dónde estaba. Usaron las nubes y una cascada para buscarlo, y tras 8 meses lo encontraron en 2020: 10 años después.",
+    "¿Cuál no sabías? Comenta el número y sígueme."
+  ],
+  "correcciones": {
+    "Mincraft": "Minceraft",
+    "Guiness": "Guinness"
+  },
+  "resaltar": [
+    "secreto",
+    "minecraft",
+    "10",
+    "años",
+    "paisaje",
+    "menú",
+    "mundo",
+    "real",
+    "nadie",
+    "2011",
+    "julio",
+    "2020",
+    "voluntarios",
+    "computadoras",
+    "semilla",
+    "visitarlo",
+    "10.000",
+    "título",
+    "minceraft",
+    "propósito",
+    "guinness",
+    "rara",
+    "pack",
+    "png",
+    "2010",
+    "nubes",
+    "cascada",
+    "8",
+    "meses",
+    "encontraron",
+    "después",
+    "mejor",
+    "sígueme"
+  ],
+  "pausas": {
+    "entre_lineas": 0.32,
+    "dentro": 0.16,
+    "inicio": 0.04
+  },
+  "secretos": [
+    {
+      "titulo": "EL MUNDO DEL MENÚ",
+      "color": "#38bdf8",
+      "imagen": "panorama",
+      "pildoras": [
+        [
+          "Salió en 2011 📅",
+          "2011"
+        ],
+        [
+          "Julio de 2020 🔎",
+          "julio"
+        ]
+      ],
+      "vis": [
+        {
+          "tipo": "insignia",
+          "palabra": "nadie",
+          "texto": "❓ ¿QUÉ MUNDO ES?"
+        },
+        {
+          "tipo": "insignia",
+          "palabra": "voluntarios",
+          "texto": "🤝 VOLUNTARIOS + PCs"
+        },
+        {
+          "tipo": "insignia",
+          "palabra": "visitarlo",
+          "texto": "📍 SE PUEDE VISITAR"
+        }
+      ],
+      "resumen": "El paisaje que se veía detrás del menú de Minecraft (panorama de la Beta 1.8, 2011, cambiado en la 1.13) era un mundo real del juego; el 18 de julio de 2020 voluntarios de Minecraft@Home encontraron su semilla (2151901553968352745, en la Beta 1.7.3)",
+      "fuentes": [
+        "https://www.pcgamer.com/minecraft-title-screen-seed",
+        "https://www.gamesradar.com/minecraft-fans-have-finally-uncovered-the-seed-to-the-title-screen-world",
+        "https://hackaday.com/2020/07/20/finding-the-random-seed-of-minecrafts-title-screen"
+      ]
+    },
+    {
+      "titulo": "EL TÍTULO RARO",
+      "color": "#facc15",
+      "imagen": "titulo",
+      "pildoras": [
+        [
+          "Probabilidad: 0,01 % 🎲",
+          "cada"
+        ],
+        [
+          "Es a propósito 😉",
+          "propósito"
+        ]
+      ],
+      "vis": [
+        {
+          "tipo": "tachar",
+          "palabra": "título",
+          "texto": "MINECRAFT",
+          "tachar_en": "minecraft",
+          "nuevo": "MINCERAFT 😮",
+          "nuevo_en": "minceraft",
+          "ancho": 640
+        },
+        {
+          "tipo": "insignia",
+          "palabra": "guinness",
+          "texto": "🏆 RÉCORD GUINNESS"
+        }
+      ],
+      "resumen": "En Minecraft Java hay una probabilidad de 1 en 10.000 (0,01 %) de que el título diga «Minceraft» en vez de «Minecraft»; Guinness lo registra como la pantalla de título más rara de Minecraft",
+      "fuentes": [
+        "https://www.guinnessworldrecords.com/world-records/384818-rarest-minecraft-title-screen",
+        "https://twinfinite.net/2019/06/facts-you-didnt-know-about-minecraft/",
+        "https://www.sportskeeda.com/minecraft/top-5-secret-messages-minecraft"
+      ]
+    },
+    {
+      "titulo": "PACK.PNG",
+      "color": "#22c55e",
+      "imagen": "pack",
+      "pildoras": [
+        [
+          "Noviembre de 2010 🖼️",
+          "2010"
+        ],
+        [
+          "10 años después 🤯",
+          "después"
+        ]
+      ],
+      "vis": [
+        {
+          "tipo": "insignia",
+          "palabra": "nadie",
+          "texto": "❓ ¿DÓNDE ESTÁ?"
+        },
+        {
+          "tipo": "insignia",
+          "palabra": "nubes",
+          "texto": "☁️ NUBES + CASCADA 💧"
+        },
+        {
+          "tipo": "busqueda",
+          "palabra": "buscarlo",
+          "texto": "🔍 8 MESES BUSCANDO",
+          "final": "✅ ¡ENCONTRADO!",
+          "ancho": 720,
+          "fin_en": "encontraron"
+        }
+      ],
+      "flash": {
+        "palabra": "encontraron",
+        "color": "#ffffff",
+        "fuerza": 0.3
+      },
+      "resumen": "La imagen pack.png del paquete de texturas de Minecraft (modificada el 8 de noviembre de 2010, Alpha 1.2.2) mostraba un mundo cuya semilla nadie conocía; usando las nubes y la cascada, la comunidad de SalC1 y Minecraft@Home la encontró en 2020 tras 8 meses de búsqueda (3257840388504953787)",
+      "fuentes": [
+        "https://www.pcgamer.com/the-iconic-minecraft-world-of-the-packpng-image-has-been-found",
+        "https://gamerant.com/minecraft-pack-png-seed-found/",
+        "https://primagames.com/gaming/minecraft-fans-have-discovered-the-iconic-pack-png-seed"
+      ]
+    }
+  ],
+  "imagenes": {
+    "hook": {
+      "prompt": "A blocky voxel landscape made of cubes at golden hour with cube mountains, a tall waterfall and flat rectangular blocky clouds, a giant glowing magnifying glass floating over it, mysterious atmosphere, no characters, no text, no logos, sharp focus",
+      "encuadre": {
+        "o": "50% 100%",
+        "s0": 1.22,
+        "s1": 1.3,
+        "ty0": 0,
+        "ty1": 0
+      }
+    },
+    "panorama": {
+      "prompt": "A wide blocky voxel world made of cubes seen from a hilltop, cube shaped trees, a calm lake and cube mountains under a bright blue sky, soft dreamy light like a game menu background, no characters, no text, no logos, sharp focus",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "titulo": {
+      "prompt": "A single golden glowing dice made of stone cubes resting on a dark cave floor of square blocks, magical sparkles around it, dramatic spotlight, no characters, no text, no logos, sharp focus",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "pack": {
+      "prompt": "A retro blocky voxel landscape made of cubes with a tall waterfall pouring from a square cliff into a pond, flat white rectangular blocky clouds in a blue sky, old 2010 video game look, no characters, no text, no logos, sharp focus",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    }
+  },
+  "archivo": "teylor_minecraft_tardaron_10_anos.mp4"
+}

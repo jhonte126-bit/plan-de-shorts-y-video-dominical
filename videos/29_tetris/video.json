@@ -1,0 +1,306 @@
+{
+  "numero": 29,
+  "slug": "tetris",
+  "juego": "Tetris",
+  "emoji": "🧱",
+  "retro": true,
+  "parte_2": false,
+  "titulo": "5 secretos de Tetris que casi nadie conoce 🧱",
+  "descripcion": "En 1993 un cosmonauta llevó Tetris a la estación espacial Mir, el Tetris de Game Boy venía con la consola y vendió más de 30 millones de copias, en 2014 lo jugaron en un rascacielos de 29 pisos, en Oxford lo estudian para reducir recuerdos traumáticos y en 2023 un niño de 13 años fue el primero en ganarle al Tetris de NES. ¿Cuál no sabías? Comenta el número 👇 #tetris #retro #secretosgamer #shorts #gaming",
+  "etiquetas": [
+    "tetris",
+    "secretos de tetris",
+    "curiosidades tetris",
+    "tetris game boy",
+    "tetris nes",
+    "juegos retro",
+    "videojuegos clásicos",
+    "secretos gamer",
+    "teylor gamers"
+  ],
+  "comentario_fijado": "¿Hasta qué nivel has llegado en Tetris? 👇 Y dime de qué juego quieres los próximos 5 secretos.",
+  "color": "#8b5cf6",
+  "tempo": 1.04,
+  "gancho": {
+    "texto_pantalla": "El primer juego en el espacio fue Tetris",
+    "resaltar": [
+      "espacio"
+    ],
+    "promesa": "EL ÚLTIMO ES EL MEJOR 👀",
+    "tam": 108
+  },
+  "lineas": [
+    "El primer juego en el espacio fue Tetris.",
+    "Uno. En mil novecientos noventa y tres, un cosmonauta llevó un Game Boy con Tetris a la estación espacial Mir.",
+    "Dos. El Tetris de Game Boy venía con la consola y vendió más de treinta millones de copias.",
+    "Tres. En dos mil catorce, jugaron Tetris en un rascacielos de veintinueve pisos en Filadelfia.",
+    "Cuatro. En Oxford vieron que jugar Tetris tras un trauma puede reducir los recuerdos que vuelven sin querer.",
+    "Y cinco, el mejor: en dos mil veintitrés, Willis Gibson, de trece años, fue el primero en ganarle al Tetris de NES: lo hizo colgarse en el nivel ciento cincuenta y siete.",
+    "¿Cuál no sabías? Comenta el número y sígueme."
+  ],
+  "guion_legible": [
+    "El primer juego en el espacio fue Tetris.",
+    "Uno. En 1993, un cosmonauta llevó un Game Boy con Tetris a la estación espacial Mir.",
+    "Dos. El Tetris de Game Boy venía con la consola y vendió más de 30 millones de copias.",
+    "Tres. En 2014, jugaron Tetris en un rascacielos de 29 pisos en Filadelfia.",
+    "Cuatro. En Oxford vieron que jugar Tetris tras un trauma puede reducir los recuerdos que vuelven sin querer.",
+    "Y cinco, el mejor: en 2023, Willis Gibson, de 13 años, fue el primero en ganarle al Tetris de NES: lo hizo colgarse en el nivel 157.",
+    "¿Cuál no sabías? Comenta el número y sígueme."
+  ],
+  "correcciones": {
+    "Alexander": "Aleksandr",
+    "Alexánder": "Aleksandr",
+    "Serébrov": "Serebrov",
+    "Serebrov,": "Serebrov",
+    "Gameboy": "Game Boy",
+    "Nes": "NES",
+    "Nes.": "NES.",
+    "Willys": "Willis",
+    "Gibbson": "Gibson",
+    "Tetrix": "Tetris"
+  },
+  "resaltar": [
+    "tetris",
+    "espacio",
+    "1993",
+    "cosmonauta",
+    "game",
+    "boy",
+    "mir",
+    "consola",
+    "30",
+    "millones",
+    "2014",
+    "rascacielos",
+    "29",
+    "pisos",
+    "filadelfia",
+    "oxford",
+    "reducir",
+    "recuerdos",
+    "2023",
+    "13",
+    "primero",
+    "ganarle",
+    "157",
+    "mejor",
+    "sígueme",
+    "trauma",
+    "colgarse",
+    "venía"
+  ],
+  "pausas": {
+    "entre_lineas": 0.32,
+    "dentro": 0.16,
+    "inicio": 0.04
+  },
+  "secretos": [
+    {
+      "titulo": "EN EL ESPACIO",
+      "color": "#8b5cf6",
+      "imagen": "espacio",
+      "pildoras": [
+        [
+          "Julio de 1993 📅",
+          "1993"
+        ],
+        [
+          "Estación espacial Mir 🛰️",
+          "espacial"
+        ]
+      ],
+      "vis": {
+        "tipo": "insignia",
+        "palabra": "game boy",
+        "texto": "🚀 TETRIS EN ÓRBITA"
+      },
+      "resumen": "En 1993 el cosmonauta Aleksandr Serebrov llevó un Game Boy con Tetris a la estación Mir (misión Soyuz TM-17, lanzada el 1 de julio de 1993); se considera la primera vez que se jugó un videojuego en el espacio",
+      "fuentes": [
+        "https://en.wikipedia.org/wiki/Aleksandr_Serebrov",
+        "https://en.wikipedia.org/wiki/Soyuz_TM-17",
+        "https://eighty20.co.za/fact-a-day/gaming-out-of-this-world/"
+      ]
+    },
+    {
+      "titulo": "30 MILLONES",
+      "color": "#22c55e",
+      "imagen": "ventas",
+      "pildoras": [
+        [
+          "Venía con la consola 🎁",
+          "venía"
+        ],
+        [
+          "El Tetris más vendido 🏆",
+          "copias"
+        ]
+      ],
+      "vis": {
+        "tipo": "contador",
+        "palabra": "vendió",
+        "desde": 2,
+        "hasta": 30,
+        "antes": "🎮 +",
+        "despues": " MILLONES",
+        "dur": 0.8,
+        "ancho": 620
+      },
+      "resumen": "El Tetris de Game Boy (1989) venía incluido con la consola y vendió unos 35 millones de copias, la versión de Tetris más vendida; Guinness lo registra como el juego de puzles más vendido (30,26 millones)",
+      "fuentes": [
+        "https://www.guinnessworldrecords.com.br/world-records/88169-best-selling-puzzle-videogame",
+        "https://en.wikipedia.org/wiki/Tetris",
+        "https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_video_games"
+      ]
+    },
+    {
+      "titulo": "RASCACIELOS",
+      "color": "#38bdf8",
+      "imagen": "edificio",
+      "pildoras": [
+        [
+          "Abril de 2014 📅",
+          "2014"
+        ],
+        [
+          "Edificio Cira Centre 🏙️",
+          "filadelfia"
+        ]
+      ],
+      "vis": {
+        "tipo": "contador",
+        "palabra": "rascacielos",
+        "desde": 2,
+        "hasta": 29,
+        "antes": "🏢 ",
+        "despues": " PISOS",
+        "dur": 0.7,
+        "ancho": 520
+      },
+      "resumen": "El 5 de abril de 2014, un equipo de la Universidad Drexel convirtió las luces de la fachada del Cira Centre (29 pisos, Filadelfia) en una pantalla para jugar Tetris",
+      "fuentes": [
+        "https://www.polygon.com/2014/4/6/5586856/skyscraper-tetris-video/",
+        "https://www.independent.ie/business/technology/giant-tetris-fans-play-super-size-game-on-side-of-skyscraper/30162683.html",
+        "https://www.geeky-gadgets.com/worlds-largest-tetris-game-played-on-a-skyscraper-video-07-04-2014/"
+      ]
+    },
+    {
+      "titulo": "AYUDA A LA MENTE",
+      "color": "#f472b6",
+      "imagen": "mente",
+      "pildoras": [
+        [
+          "Estudios de Oxford 🧠",
+          "oxford"
+        ],
+        [
+          "Menos recuerdos malos 💭",
+          "reducir"
+        ]
+      ],
+      "vis": {
+        "tipo": "insignia",
+        "palabra": "trauma",
+        "texto": "🧩 + 🧠 = 😌"
+      },
+      "resumen": "Investigadores de Oxford (Emily Holmes) encontraron que jugar Tetris poco después de una experiencia traumática reduce los recuerdos intrusivos (flashbacks); ensayos posteriores con personal sanitario dieron resultados parecidos",
+      "fuentes": [
+        "https://www.slashgear.com/oxford-study-links-preventing-ptsd-to-playing-tetris-02225626/",
+        "https://www.dunfermlinepress.com/news/national/25867648.playing-tetris-can-help-tackle-memories-trauma-trial-finds/",
+        "https://www.wyff4.com/article/tetris-could-be-used-as-a-form-of-therapy-researchers-say/9206351"
+      ]
+    },
+    {
+      "titulo": "NIÑO DE 13 AÑOS",
+      "color": "#facc15",
+      "imagen": "record",
+      "pildoras": [
+        [
+          "Diciembre de 2023 📅",
+          "2023"
+        ],
+        [
+          "Nivel 157 💥",
+          "colgarse"
+        ]
+      ],
+      "vis": {
+        "tipo": "insignia",
+        "palabra": "ganarle",
+        "texto": "🏆 PRIMERO EN 34 AÑOS"
+      },
+      "flash": {
+        "palabra": "colgarse",
+        "color": "#ffffff",
+        "fuerza": 0.32
+      },
+      "resumen": "El 21 de diciembre de 2023, Willis Gibson (Blue Scuti), de 13 años, fue el primero en 'ganarle' al Tetris de NES (1989): llegó al nivel 157 y el juego se colgó, después de unos 38 minutos",
+      "fuentes": [
+        "https://en.wikipedia.org/wiki/Willis_Gibson",
+        "https://en.wikipedia.org/wiki/Tetris_(NES_video_game)",
+        "https://gaming.hwupgrade.it/news/videogames/tetris-l-incredibile-impresa-di-un-13enne-ha-battuto-il-gioco-mandandolo-in-crash_123062.html"
+      ]
+    }
+  ],
+  "imagenes": {
+    "hook": {
+      "prompt": "A gray retro handheld video game console with a glowing green screen floating in outer space in front of planet Earth, stars, cinematic, no text, no logos, sharp focus",
+      "encuadre": {
+        "o": "50% 100%",
+        "s0": 1.22,
+        "s1": 1.3,
+        "ty0": 0,
+        "ty1": 0
+      }
+    },
+    "espacio": {
+      "prompt": "An astronaut seen from behind floating in a cramped 1990s space station cabin holding a small gray handheld game console, Earth visible through a round window, cinematic, no text, no logos, sharp focus",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "ventas": {
+      "prompt": "A huge glowing mountain of small gray retro handheld game consoles, green and purple light, dark background, no text, no logos, sharp focus",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "edificio": {
+      "prompt": "A tall glass skyscraper at night with its windows lit up as giant colorful square pixels like a video game screen, city skyline, cinematic, no text, no logos, sharp focus",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "mente": {
+      "prompt": "A glowing human brain made of colorful neon square blocks fitting together, dark blue background, soft light, no text, no logos, sharp focus",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "record": {
+      "prompt": "A teenage gamer seen from behind sitting on the floor in front of an old CRT television with a glitching screen full of colorful pixel noise, dark room, dramatic glow, cinematic, no text, no logos, sharp focus",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    }
+  }
+}

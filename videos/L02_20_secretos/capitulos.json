@@ -1,0 +1,150 @@
+[
+ {
+  "t": 0,
+  "k": "intro"
+ },
+ {
+  "t": 20.509,
+  "k": "f1",
+  "n": 20,
+  "juego": "Stumble Guys",
+  "titulo": "Un equipo de 9 personas"
+ },
+ {
+  "t": 63.933,
+  "k": "f2",
+  "n": 19,
+  "juego": "Clash of Clans",
+  "titulo": "Lo empezaron cinco personas"
+ },
+ {
+  "t": 97.751,
+  "k": "f3",
+  "n": 18,
+  "juego": "EA Sports FC",
+  "titulo": "Ultimate Team era de pago"
+ },
+ {
+  "t": 140.461,
+  "k": "f4",
+  "n": 17,
+  "juego": "The Legend of Zelda",
+  "titulo": "Un cartucho con pila"
+ },
+ {
+  "t": 185.781,
+  "k": "f5",
+  "n": 16,
+  "juego": "Minecraft",
+  "titulo": "Las luciérnagas borradas"
+ },
+ {
+  "t": 218.542,
+  "k": "f6",
+  "n": 15,
+  "juego": "Among Us",
+  "titulo": "Se iba a llamar SpaceMafia"
+ },
+ {
+  "t": 251.687,
+  "k": "f7",
+  "n": 14,
+  "juego": "Free Fire",
+  "titulo": "Alok es un DJ real"
+ },
+ {
+  "t": 292.963,
+  "k": "f8",
+  "n": 13,
+  "juego": "Tetris",
+  "titulo": "El primer juego en el espacio"
+ },
+ {
+  "t": 333.93,
+  "k": "f9",
+  "n": 12,
+  "juego": "Roblox",
+  "titulo": "Le pagó la universidad"
+ },
+ {
+  "t": 372.143,
+  "k": "f10",
+  "n": 11,
+  "juego": "Clash of Clans",
+  "titulo": "El anuncio más visto"
+ },
+ {
+  "t": 403.569,
+  "k": "f11",
+  "n": 10,
+  "juego": "GTA 5",
+  "titulo": "Convertirte en animal"
+ },
+ {
+  "t": 435.128,
+  "k": "f12",
+  "n": 9,
+  "juego": "Free Fire",
+  "titulo": "Prohibido, pero vivo"
+ },
+ {
+  "t": 469.625,
+  "k": "f13",
+  "n": 8,
+  "juego": "Tetris",
+  "titulo": "Tetris para la mente"
+ },
+ {
+  "t": 506.285,
+  "k": "f14",
+  "n": 7,
+  "juego": "Among Us",
+  "titulo": "Una congresista en Twitch"
+ },
+ {
+  "t": 538.57,
+  "k": "f15",
+  "n": 6,
+  "juego": "Donkey Kong",
+  "titulo": "Nació de máquinas sin vender"
+ },
+ {
+  "t": 579.855,
+  "k": "f16",
+  "n": 5,
+  "juego": "EA Sports FC",
+  "titulo": "Adiós al nombre FIFA"
+ },
+ {
+  "t": 615.599,
+  "k": "f17",
+  "n": 4,
+  "juego": "Minecraft",
+  "titulo": "Iban a ser rubíes"
+ },
+ {
+  "t": 645.554,
+  "k": "f18",
+  "n": 3,
+  "juego": "GTA 5",
+  "titulo": "El récord de los mil millones"
+ },
+ {
+  "t": 682.914,
+  "k": "f19",
+  "n": 2,
+  "juego": "Donkey Kong",
+  "titulo": "El abogado llamado Kirby"
+ },
+ {
+  "t": 716.004,
+  "k": "f20",
+  "n": 1,
+  "juego": "Tetris",
+  "titulo": "Un chico le ganó a Tetris"
+ },
+ {
+  "t": 752.885,
+  "k": "outro"
+ }
+]

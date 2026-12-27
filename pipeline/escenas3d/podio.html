@@ -1,0 +1,89 @@
+<!doctype html><html><body style="margin:0;background:#000;overflow:hidden"><canvas id="c" width="1080" height="1920"></canvas>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import * as T from 'three';
+import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
+import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+import {EffectComposer} from 'three/addons/postprocessing/EffectComposer.js';
+import {RenderPass} from 'three/addons/postprocessing/RenderPass.js';
+import {UnrealBloomPass} from 'three/addons/postprocessing/UnrealBloomPass.js';
+import {OutputPass} from 'three/addons/postprocessing/OutputPass.js';
+let sem=7;const R=()=>{sem=(sem*16807)%2147483647;return sem/2147483647;};
+const r=new T.WebGLRenderer({canvas:document.getElementById('c'),antialias:true,preserveDrawingBuffer:true});
+r.setSize(1080,1920,false);r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;r.toneMapping=T.ACESFilmicToneMapping;r.toneMappingExposure=.62;
+const s=new T.Scene();s.background=new T.Color('#0a0618');s.fog=new T.Fog('#12082a',19,38);
+s.environment=new T.PMREMGenerator(r).fromScene(new RoomEnvironment(),0.04).texture;s.environmentIntensity=0.28;
+const cam=new T.PerspectiveCamera(36,1080/1920,0.1,100);cam.position.set(1.9,4.6,18.2);cam.lookAt(.15,3.75,0);
+// piso reflectante oscuro
+const piso=new T.Mesh(new T.PlaneGeometry(80,80),new T.MeshStandardMaterial({color:'#160d33',metalness:.85,roughness:.28}));piso.rotation.x=-Math.PI/2;piso.receiveShadow=true;s.add(piso);
+// podio dorado de tres escalones con borde de neón
+const oro=new T.MeshPhysicalMaterial({color:'#e0a21c',metalness:.9,roughness:.27,clearcoat:.6});
+const neon=(c,i=3)=>new T.MeshStandardMaterial({color:c,emissive:c,emissiveIntensity:i});
+function esc(x,h,w,c){const m=new T.Mesh(new RoundedBoxGeometry(w,h,2.3,5,.09),oro);m.position.set(x,h/2,0);m.castShadow=m.receiveShadow=true;s.add(m);
+ const b=new T.Mesh(new T.BoxGeometry(w-.24,.07,.05),neon(c));b.position.set(x,h-.2,1.16);s.add(b);const b2=b.clone();b2.position.y=.2;s.add(b2);}
+esc(0,2.0,2.5,'#ffd21f');esc(-2.4,1.15,2.3,'#a855f7');esc(2.4,.8,2.3,'#22d3ee');
+// cubo protagonista con cara
+const cara=document.createElement('canvas');cara.width=cara.height=1024;const g=cara.getContext('2d');
+g.fillStyle='#ffe11a';g.fillRect(0,0,1024,1024);g.strokeStyle='#fff7b0';g.lineWidth=46;g.strokeRect(70,70,884,884);
+g.fillStyle='#1b1405';g.beginPath();g.ellipse(350,430,64,104,0,0,7);g.ellipse(674,430,64,104,0,0,7);g.fill();
+g.fillStyle='#fff';g.beginPath();g.arc(374,390,24,0,7);g.arc(698,390,24,0,7);g.fill();
+g.fillStyle='#1b1405';g.beginPath();g.moveTo(290,600);g.quadraticCurveTo(512,640,734,600);g.quadraticCurveTo(700,840,512,840);g.quadraticCurveTo(324,840,290,600);g.fill();
+g.fillStyle='#ff5a6e';g.beginPath();g.ellipse(512,790,120,44,0,0,7);g.fill();
+const tx=new T.CanvasTexture(cara);tx.colorSpace=T.SRGBColorSpace;tx.anisotropy=8;
+const cubo=new T.Group();
+const cu=new T.Mesh(new RoundedBoxGeometry(2.2,2.2,2.2,8,.2),new T.MeshPhysicalMaterial({color:'#ffd60a',emissive:'#ffa800',emissiveIntensity:.22,roughness:.3,clearcoat:1}));cu.castShadow=true;cubo.add(cu);
+const f=new T.Mesh(new T.PlaneGeometry(1.86,1.86),new T.MeshStandardMaterial({map:tx,emissive:'#ffffff',emissiveMap:tx,emissiveIntensity:.3,roughness:.6}));f.position.z=1.106;cubo.add(f);
+const negro=new T.MeshPhysicalMaterial({color:'#17130a',roughness:.35,clearcoat:1});
+function tubo(p,q,m,rad=.1){const c=new T.CatmullRomCurve3([p,p.clone().lerp(q,.5).add(m),q]);const t=new T.Mesh(new T.TubeGeometry(c,24,rad,12),negro);t.castShadow=true;cubo.add(t);}
+const V=(x,y,z)=>new T.Vector3(x,y,z);
+[-1,1].forEach(k=>{tubo(V(k*.5,-1.05,.1),V(k*.56,-1.72,.15),V(k*.05,0,.02));const p=new T.Mesh(new T.SphereGeometry(.27,24,16),negro);p.scale.set(1,.62,1.45);p.position.set(k*.58,-1.78,.3);p.castShadow=true;cubo.add(p);
+ tubo(V(k*1.08,.05,.1),V(k*1.75,1.2,.25),V(k*.28,-.12,0));const m=new T.Mesh(new T.SphereGeometry(.26,24,16),new T.MeshPhysicalMaterial({color:'#ffffff',roughness:.4,clearcoat:1}));m.position.set(k*1.78,1.36,.27);m.castShadow=true;cubo.add(m);});
+s.add(cubo);
+// casco militar genérico en el escalón de abajo
+const verde=new T.MeshStandardMaterial({color:'#5d7040',roughness:.72,metalness:.1,side:T.DoubleSide});
+const casco=new T.Group();const cp=new T.Mesh(new T.SphereGeometry(.86,48,32,0,Math.PI*2,0,Math.PI/2),verde);cp.scale.set(1,.95,1.12);
+const ala=new T.Mesh(new T.TorusGeometry(.89,.075,14,64),verde);ala.rotation.x=Math.PI/2;ala.scale.set(1.02,1.16,1);
+const cinta=new T.Mesh(new T.CylinderGeometry(.875,.885,.13,64,1,true),new T.MeshStandardMaterial({color:'#222a17',roughness:.9,side:2}));cinta.position.y=.13;cinta.scale.set(1,1,1.12);
+casco.add(cp,ala,cinta);casco.traverse(o=>{o.castShadow=true;});s.add(casco);
+// confeti: sale cuando el cubo toma el primer lugar
+const cols=['#ffd21f','#a855f7','#22d3ee','#ff4d6d','#ffffff','#facc15'],CONF=[];
+for(let i=0;i<260;i++){const c=cols[Math.floor(R()*6)];const m=new T.Mesh(new T.PlaneGeometry(.1+R()*.09,.16+R()*.12),new T.MeshStandardMaterial({color:c,emissive:c,emissiveIntensity:.5,side:2,roughness:.4}));
+ const an=R()*Math.PI*2,v=2+R()*4.5;CONF.push({m,vx:Math.cos(an)*v*.75,vz:Math.sin(an)*v*.5-.6,vy:5+R()*7,rx:R()*6,ry:R()*6,wx:(R()-.5)*9,wy:(R()-.5)*9,ph:R()*6,lluvia:i>=130,x0:(R()-.5)*12,z0:(R()-.5)*8-1.5,y0:9+R()*9,d:R()*.5});m.visible=false;s.add(m);}
+// haces de luz de estadio + público de cubitos al fondo
+[[-4.6,'#a855f7',.32],[-1.7,'#ffd21f',.13],[1.7,'#ffd21f',-.13],[4.6,'#22d3ee',-.32]].forEach(([x,c,z])=>{const m=new T.Mesh(new T.ConeGeometry(1.7,15,40,1,true),new T.MeshBasicMaterial({color:c,transparent:true,opacity:.035,side:2,blending:T.AdditiveBlending,depthWrite:false,fog:false}));m.position.set(x,7.2,-6);m.rotation.z=z;s.add(m);});
+const cg=new RoundedBoxGeometry(.5,.5,.5,3,.08);for(let f0=0;f0<7;f0++)for(let i=0;i<26;i++){const c=['#a855f7','#22d3ee','#ec4899','#facc15'][Math.floor(R()*4)];const m=new T.Mesh(cg,new T.MeshStandardMaterial({color:c,emissive:c,emissiveIntensity:.12+R()*.3,roughness:.5}));m.position.set((i-12.5)*.74+(f0%2)*.37,.5+f0*.62+R()*.18,-8-f0*.85);m.rotation.y=(R()-.5)*.5;s.add(m);}
+const PUB=[];s.traverse(o=>{if(o.geometry===cg)PUB.push([o,o.position.y,R()*6]);});
+const k=new T.SpotLight('#ffe9b0',430,46,.42,.6);k.position.set(-3.5,12.5,9);k.target=cubo;k.castShadow=true;k.shadow.mapSize.set(2048,2048);k.shadow.bias=-.0004;s.add(k);
+const l1=new T.PointLight('#a855f7',120,22);l1.position.set(-6,4,3);s.add(l1);const l2=new T.PointLight('#22d3ee',120,22);l2.position.set(6,3.6,3);s.add(l2);const l3=new T.PointLight('#ffb700',60,14);l3.position.set(0,6.4,-3);s.add(l3);
+const co=new EffectComposer(r);co.setSize(1080,1920);co.addPass(new RenderPass(s,cam));co.addPass(new UnrealBloomPass(new T.Vector2(1080,1920),.3,.5,.92));co.addPass(new OutputPass());
+// brazos articulados: se guardan para saludar
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),sm=x=>{x=cl(x);return x*x*(3-2*x);};
+const TS=parseFloat(new URLSearchParams(location.search).get('salto')||'0.01'); // segundo en que el cubo toma el 1.er lugar
+window.cuadro=t=>{
+ const D=.62,u=cl((t-(TS-.22))/D),on=u>=1,dt=t-(TS-.22+D);
+ // rebote al ritmo (2 por segundo), con estirar y aplastar
+ const b=Math.abs(Math.sin(t*Math.PI*2)),alto=on?.42:.2,y0=.8+1.95,y1=2.0+1.95;
+ let x=2.35*(1-sm(u)),y=y0+(y1-y0)*sm(u)+Math.sin(u*Math.PI)*2.1,giro=0,sq=1;
+ if(u>0&&u<1){giro=-Math.PI*2*sm(u);sq=1.1;}else{y+=b*alto;sq=.94+.09*b;}
+ if(on&&dt<.25)sq=.8+.2*sm(dt/.25);
+ cubo.position.set(x,y-(1-sq)*1.4,.1);cubo.scale.set(1/Math.sqrt(sq),sq,1/Math.sqrt(sq));
+ cubo.rotation.set(-.04,(on?.13:-.28)+.12*Math.sin(t*3.1),giro+.05*Math.sin(t*Math.PI*2));
+ // casco: empieza en el primer lugar y cae rodando al escalón que dejó el cubo
+ const w=cl((t-(TS-.05))/.7),hx=2.42*sm(w),hy=2.12+(.94-2.12)*sm(w)+Math.sin(w*Math.PI)*.75;
+ casco.position.set(hx,hy,.25+Math.sin(w*Math.PI)*1.7);casco.rotation.set(.12,.5+w*5.9,-.16*w-(w>0&&w<1?Math.sin(w*Math.PI)*.9:0)+(w>=1?.05*Math.sin(t*9)*Math.exp(-(t-TS-.65)*3):0));
+ // confeti
+ const c=t-(TS+.38);CONF.forEach(q=>{const m=q.m;if(c<0){m.visible=false;return;}m.visible=true;
+  if(q.lluvia){const yy=q.y0-(c+q.d)*3.1;m.position.set(q.x0+.4*Math.sin(c*2+q.ph),((yy%12)+12)%12,q.z0);if(yy>12)m.visible=false;}
+  else{const a=Math.min(c,6),f=1-Math.exp(-1.7*a);m.position.set(q.vx*f/1.1,4+q.vy*f/1.7-1.1*a*a*.55+.0,q.vz*f/1.1+.6);if(m.position.y<.05){m.position.y=.05;}}
+  if(m.position.z>1.3&&Math.abs(m.position.x)<1.2&&m.position.y<5.2&&m.position.y>2.4)m.visible=false;
+  m.rotation.set(q.rx+c*q.wx,q.ry+c*q.wy,q.ph);});
+ // público saltando y luz que sube con el triunfo
+ PUB.forEach(([o,y,ph])=>{o.position.y=y+(on?.24:.07)*Math.abs(Math.sin(t*Math.PI*2+ph));});
+ r.toneMappingExposure=.5+.14*sm((t-TS)/.4)+(on?.22*Math.exp(-dt*5):0);
+ // cámara: sigue al cubo, luego se acerca al ganador
+ const pan=1.25*(1-sm((t-TS+.1)/.7)),z=18.6-1.7*sm((t-TS)/2.2),sh=on?.12*Math.exp(-dt*7)*Math.sin(dt*70):0;
+ cam.position.set(1.9*(1-.5*sm((t-TS)/3))+pan,4.6+sh,z);cam.lookAt(.15+pan,3.1+1.25*sm((t-TS+.25)/.8)+sh,0);
+ co.render();};
+window.cuadro(parseFloat(new URLSearchParams(location.search).get('t')||'2.2'));
+document.title='listo';
+</script></body></html>

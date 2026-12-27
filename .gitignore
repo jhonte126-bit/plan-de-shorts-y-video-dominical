@@ -1,0 +1,36 @@
+# Claves y configuración privada
+.env*
+*.pem
+*.key
+credentials*.json
+
+# Paquetes instalados y archivos temporales
+node_modules/
+__pycache__/
+*.pyc
+*.log
+
+# Resultados que se generan con el pipeline (pesan unos 9 GB)
+*.mp4
+*.wav
+*.mp3
+videos/**/seq/
+videos/**/*_seq/
+videos/**/raw/
+videos/**/pv/
+videos/**/bg/
+videos/**/old_v1/
+videos/*/events.json
+videos/*/words.json
+videos/*/safezone.json
+videos/*/body_*.json
+videos/*/tr_*.json
+videos/*/parts.txt
+videos/*/partes.txt
+videos/*/list.txt
+
+# Enlaces firmados y números internos de los servicios
+videos/*/url.txt
+videos/*/sid_*.txt
+up*.sh
+videos/*/voz_raw_in

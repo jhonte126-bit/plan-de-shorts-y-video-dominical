@@ -1,0 +1,303 @@
+{
+  "numero": 30,
+  "slug": "plants_vs_zombies",
+  "juego": "Plants vs Zombies",
+  "emoji": "🧟",
+  "retro": false,
+  "parte_2": false,
+  "titulo": "5 secretos de Plants vs Zombies que casi nadie conoce 🧟",
+  "descripcion": "Plants vs Zombies tuvo un zombi bailarín que imitaba a Michael Jackson, y en 2010 lo cambiaron por uno de disco. Al principio, las plantas iban a pelear contra extraterrestres. Laura Shigihara hizo toda la música y canta «Zombies on Your Lawn». EA compró PopCap por 750 millones de dólares. Y a su creador, George Fan, lo despidieron un día después de anunciar Plants vs Zombies 2. ¿Cuál no sabías? Comenta el número 👇 #plantsvszombies #pvz #secretosgamer #shorts #gaming",
+  "etiquetas": [
+    "plants vs zombies",
+    "pvz",
+    "secretos de plants vs zombies",
+    "curiosidades plants vs zombies",
+    "plantas contra zombis",
+    "pvz replanted",
+    "george fan",
+    "secretos gamer",
+    "teylor gamers"
+  ],
+  "comentario_fijado": "¿Cuál es tu planta favorita de Plants vs Zombies? 🌻👇 Y dime de qué juego quieres los próximos 5 secretos.",
+  "color": "#22c55e",
+  "tempo": 1.04,
+  "gancho": {
+    "texto_pantalla": "Este zombi de Plants vs Zombies fue borrado",
+    "resaltar": [
+      "borrado"
+    ],
+    "promesa": "EL ÚLTIMO ES EL MEJOR 👀",
+    "tam": 104
+  },
+  "lineas": [
+    "Este zombi de Plants vs Zombies fue borrado.",
+    "Uno. El zombi bailarín imitaba a Michael Jackson, y en dos mil diez, tras una queja, lo cambiaron por uno de disco.",
+    "Dos. Al principio no había zombis: las plantas peleaban contra extraterrestres.",
+    "Tres. Laura Shigihara hizo toda la música y también canta Zombies on Your Lawn.",
+    "Cuatro. En dos mil once, EA compró el estudio del juego por setecientos cincuenta millones de dólares.",
+    "Y cinco, el mejor: en dos mil doce despidieron a su creador, George Fan, un día después de anunciar Plants vs Zombies dos.",
+    "¿Cuál no sabías? Comenta el número y sígueme."
+  ],
+  "guion_legible": [
+    "Este zombi de Plants vs Zombies fue borrado.",
+    "Uno. El zombi bailarín imitaba a Michael Jackson, y en 2010, tras una queja, lo cambiaron por uno de disco.",
+    "Dos. Al principio no había zombis: las plantas peleaban contra extraterrestres.",
+    "Tres. Laura Shigihara hizo toda la música y también canta Zombies on Your Lawn.",
+    "Cuatro. En 2011, EA compró el estudio del juego por 750 millones de dólares.",
+    "Y cinco, el mejor: en 2012 despidieron a su creador, George Fan, un día después de anunciar Plants vs Zombies 2.",
+    "¿Cuál no sabías? Comenta el número y sígueme."
+  ],
+  "correcciones": {
+    "zombie": "zombi",
+    "zombies": "zombis",
+    "Shigijara": "Shigihara"
+  },
+  "resaltar": [
+    "zombi",
+    "borrado",
+    "bailarín",
+    "michael",
+    "jackson",
+    "2010",
+    "queja",
+    "disco",
+    "principio",
+    "plantas",
+    "extraterrestres",
+    "laura",
+    "shigihara",
+    "música",
+    "canta",
+    "2011",
+    "ea",
+    "750",
+    "millones",
+    "dólares",
+    "2012",
+    "despidieron",
+    "creador",
+    "george",
+    "fan",
+    "día",
+    "después",
+    "2",
+    "mejor",
+    "sígueme"
+  ],
+  "pausas": {
+    "entre_lineas": 0.32,
+    "dentro": 0.16,
+    "inicio": 0.04
+  },
+  "secretos": [
+    {
+      "titulo": "EL ZOMBI BORRADO",
+      "color": "#a855f7",
+      "imagen": "bailarin",
+      "pildoras": [
+        [
+          "Julio de 2010 📅",
+          "2010"
+        ],
+        [
+          "Ahora es de disco 🪩",
+          "disco"
+        ]
+      ],
+      "vis": {
+        "tipo": "tachar",
+        "palabra": "imitaba",
+        "texto": "🕺 ZOMBI BAILARÍN",
+        "tachar_en": "queja",
+        "nuevo": "🪩 ZOMBI DE DISCO",
+        "nuevo_en": "disco",
+        "ancho": 700
+      },
+      "resumen": "El zombi bailarín de Plants vs Zombies imitaba a Michael Jackson en Thriller; en julio de 2010, tras una queja de los herederos del cantante, PopCap lo cambió por un zombi de disco",
+      "fuentes": [
+        "https://www.gamesradar.com/plants-vs-zombies-forced-to-remove-michael-jackson-lookalike-zombie",
+        "https://www.engadget.com/2010/07/27/popcap-removes-michael-jackson-lookalike-from-plants-vs-zombies/",
+        "https://www.nbcnews.com/id/wbna38438062"
+      ]
+    },
+    {
+      "titulo": "EXTRATERRESTRES",
+      "color": "#38bdf8",
+      "imagen": "aliens",
+      "pildoras": [
+        [
+          "Iba a ser otro juego 🐟",
+          "principio"
+        ]
+      ],
+      "vis": {
+        "tipo": "tachar",
+        "palabra": "zombis",
+        "texto": "🧟 ZOMBIS",
+        "tachar_en": "peleaban",
+        "nuevo": "👽 EXTRATERRESTRES",
+        "nuevo_en": "extraterrestres",
+        "ancho": 700
+      },
+      "resumen": "Plants vs Zombies empezó como una secuela de Insaniquarium (2001), de George Fan, y los enemigos iban a ser los extraterrestres de ese juego; se cambiaron por zombis y nació un juego nuevo",
+      "fuentes": [
+        "https://kotaku.com/plants-vs-aliens-no-thats-not-right-5513155",
+        "https://www.pcgamer.com/plants-vs-zombies-turns-10-creator-shows-original-designs",
+        "https://gamesradar.com/plants-vs-zombies-10-year-anniversary"
+      ]
+    },
+    {
+      "titulo": "LA CANCIÓN",
+      "color": "#f472b6",
+      "imagen": "cancion",
+      "pildoras": [
+        [
+          "Compositora del juego 🎹",
+          "música"
+        ]
+      ],
+      "vis": {
+        "tipo": "insignia",
+        "palabra": "canta",
+        "texto": "🎤 ZOMBIES ON YOUR LAWN"
+      },
+      "resumen": "Laura Shigihara compuso la música de Plants vs Zombies y escribió y canta «Zombies on Your Lawn», que PopCap lanzó en un video el 1 de abril de 2009 para promocionar el juego",
+      "fuentes": [
+        "https://en.wikipedia.org/wiki/Laura_Shigihara",
+        "https://www.gameinformer.com/b/news/archive/2010/06/24/zombies-on-your-lawn-performed-live.aspx",
+        "https://mobygames.com/person/371415"
+      ]
+    },
+    {
+      "titulo": "750 MILLONES",
+      "color": "#facc15",
+      "imagen": "compra",
+      "pildoras": [
+        [
+          "Julio de 2011 📅",
+          "2011"
+        ],
+        [
+          "Compró PopCap 🏢",
+          "estudio"
+        ]
+      ],
+      "vis": {
+        "tipo": "contador",
+        "palabra": "compró",
+        "desde": 10,
+        "hasta": 750,
+        "antes": "💰 $",
+        "despues": " MILLONES",
+        "dur": 0.9,
+        "ancho": 700
+      },
+      "resumen": "El 12 de julio de 2011 Electronic Arts anunció la compra de PopCap Games, el estudio de Plants vs Zombies, por unos 750 millones de dólares (más hasta 550 millones según resultados)",
+      "fuentes": [
+        "https://news.ea.com/press-releases/press-releases-details/2011/EA-to-Acquire-PopCap-Games/default.aspx",
+        "https://www.engadget.com/2011-07-12-ea-buying-popcap-games-for-750-million.html",
+        "https://www.pcgamer.com/popcap-bought-by-ea-for-750-million-zombies-happy-to-serve/"
+      ]
+    },
+    {
+      "titulo": "DESPEDIDO",
+      "color": "#ef4444",
+      "imagen": "despedido",
+      "pildoras": [
+        [
+          "Agosto de 2012 📅",
+          "2012"
+        ],
+        [
+          "Su creador 🌻",
+          "creador"
+        ]
+      ],
+      "vis": [
+        {
+          "tipo": "insignia",
+          "palabra": "despidieron",
+          "texto": "📦 DESPEDIDO"
+        },
+        {
+          "tipo": "insignia",
+          "palabra": "día",
+          "texto": "📅 UN DÍA DESPUÉS"
+        }
+      ],
+      "flash": {
+        "palabra": "despidieron",
+        "color": "#ffffff",
+        "fuerza": 0.3
+      },
+      "resumen": "El 21 de agosto de 2012, un día después de que PopCap anunciara Plants vs Zombies 2, la empresa despidió a unas 50 personas en Norteamérica; entre ellas estaba George Fan, creador del juego, quien lo confirmó en 2017",
+      "fuentes": [
+        "https://www.gameinformer.com/b/news/archive/2012/08/21/layoffs-at-popcap-games.aspx",
+        "https://gamedeveloper.com/business/-em-plants-vs-zombies-em-creator-may-not-be-around-for-its-sequel",
+        "https://ibtimes.com/pvz-creator-george-fan-confirms-rumor-ea-fired-him-2618431"
+      ]
+    }
+  ],
+  "imagenes": {
+    "hook": {
+      "prompt": "A cartoon green zombie in a shiny disco outfit dancing alone on a suburban front lawn at night under a spotlight, sunflowers and pea plants in the grass, playful spooky cartoon style, vibrant colors, no text, no logos, sharp focus",
+      "encuadre": {
+        "o": "50% 100%",
+        "s0": 1.22,
+        "s1": 1.3,
+        "ty0": 0,
+        "ty1": 0
+      }
+    },
+    "bailarin": {
+      "prompt": "A cartoon green zombie with a 1970s disco afro wig and sparkly outfit dancing under a disco ball on a front lawn, colorful lights, playful cartoon style, no text, no logos, sharp focus",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "aliens": {
+      "prompt": "Cute cartoon green aliens with big eyes landing a small flying saucer on a garden lawn full of angry pea plants and sunflowers, night sky, playful cartoon style, no text, no logos, sharp focus",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "cancion": {
+      "prompt": "A shiny vintage silver microphone on a stand in the center of the frame, surrounded by smiling cartoon sunflowers and glowing pink and gold music notes floating in the air, warm stage spotlight, night garden, playful 3D cartoon style",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "compra": {
+      "prompt": "A huge glowing pile of gold coins and green dollar bills in the center of the frame with cartoon sunflowers and pea plants growing on top of it, tall glass office towers behind at sunset, playful 3D cartoon style",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "despedido": {
+      "prompt": "A cardboard box in the center of the frame on an empty office desk at dusk, a small potted sunflower and a desk lamp inside the box, a closed laptop next to it, sad lonely atmosphere, warm window light, 3D cartoon style",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    }
+  }
+}

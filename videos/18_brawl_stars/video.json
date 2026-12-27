@@ -1,0 +1,288 @@
+{
+  "numero": 18,
+  "slug": "brawl_stars",
+  "juego": "Brawl Stars",
+  "emoji": "⭐",
+  "retro": false,
+  "parte_2": false,
+  "titulo": "5 secretos de Brawl Stars que casi nadie conoce ⭐",
+  "descripcion": "Brawl Stars empezó como un juego del espacio, lo probaron un año y medio antes de lanzarlo, NAVI ganó 450 mil dólares en el mundial de Tokio, multiplicó sus ganancias por casi nueve y antes se jugaba con el celular vertical. ¿Cuál no sabías? Comenta el número 👇 #brawlstars #secretosgamer #shorts #gaming",
+  "etiquetas": [
+    "brawl stars",
+    "secretos de brawl stars",
+    "curiosidades brawl stars",
+    "brawl stars world finals",
+    "navi brawl stars",
+    "supercell",
+    "brawl stars beta",
+    "secretos gamer",
+    "teylor gamers"
+  ],
+  "comentario_fijado": "¿Cuál fue tu primer brawler favorito? 👇 Y dime de qué juego quieres los próximos 5 secretos.",
+  "color": "#a855f7",
+  "tempo": 1.04,
+  "gancho": {
+    "texto_pantalla": "Brawl Stars empezó como un juego del espacio",
+    "resaltar": [
+      "juego del espacio"
+    ],
+    "promesa": "EL ÚLTIMO ES EL MEJOR 👀",
+    "tam": 112
+  },
+  "lineas": [
+    "Brawl Stars empezó como un juego del espacio.",
+    "Uno. Viajabas entre planetas, y su nombre en clave era Laser.",
+    "Dos. Lo probaron un año y medio en pocos países antes de lanzarlo en todo el mundo.",
+    "Tres. En noviembre, NAVI ganó el mundial en Tokio y se llevó cuatrocientos cincuenta mil dólares.",
+    "Cuatro. En dos mil veintitrés tuvo su peor momento, y en solo ocho meses multiplicó sus ganancias por casi nueve.",
+    "Y cinco, el mejor: antes se jugaba con el celular vertical, y cuando lo pasaron a horizontal, muchos jugadores se enojaron.",
+    "¿Cuál no sabías? Comenta el número y sígueme."
+  ],
+  "guion_legible": [
+    "Brawl Stars empezó como un juego del espacio.",
+    "Uno. Viajabas entre planetas, y su nombre en clave era Laser.",
+    "Dos. Lo probaron un año y medio en pocos países antes de lanzarlo en todo el mundo.",
+    "Tres. En noviembre, NAVI ganó el mundial en Tokio y se llevó 450.000 dólares.",
+    "Cuatro. En 2023 tuvo su peor momento, y en solo 8 meses multiplicó sus ganancias por casi 9.",
+    "Y cinco, el mejor: antes se jugaba con el celular vertical, y cuando lo pasaron a horizontal, muchos jugadores se enojaron.",
+    "¿Cuál no sabías? Comenta el número y sígueme."
+  ],
+  "resaltar": [
+    "brawl",
+    "stars",
+    "espacio",
+    "planetas",
+    "clave",
+    "laser",
+    "probaron",
+    "año",
+    "medio",
+    "mundo",
+    "navi",
+    "mundial",
+    "tokio",
+    "dólares",
+    "peor",
+    "momento",
+    "ganancias",
+    "nueve",
+    "vertical",
+    "horizontal",
+    "enojaron",
+    "mejor",
+    "sígueme"
+  ],
+  "pausas": {
+    "entre_lineas": 0.32,
+    "dentro": 0.16,
+    "inicio": 0.04
+  },
+  "secretos": [
+    {
+      "titulo": "LASER",
+      "color": "#a855f7",
+      "imagen": "planetas",
+      "pildoras": [
+        [
+          "Empezó en 2014 🛠️",
+          "viajabas"
+        ],
+        [
+          "Era de ciencia ficción 👽",
+          "clave"
+        ]
+      ],
+      "vis": {
+        "tipo": "insignia",
+        "palabra": "nombre",
+        "texto": "🚀 PROYECTO LASER"
+      },
+      "resumen": "Brawl Stars tuvo el nombre en clave Laser (Project Laser): era de ciencia ficción, con planetas entre los que se viajaba; el desarrollo empezó en 2014",
+      "fuentes": [
+        "https://apps.apple.com/ca/story/id1441952052",
+        "https://tvtropes.org/pmwiki/pmwiki.php/Trivia/BrawlStars",
+        "https://tcrf.net/Brawl_Stars"
+      ]
+    },
+    {
+      "titulo": "A PRUEBA",
+      "color": "#22c55e",
+      "imagen": "laboratorio",
+      "pildoras": [
+        [
+          "Canadá, junio de 2017 🇨🇦",
+          "año"
+        ],
+        [
+          "Global: diciembre 2018 🌍",
+          "mundo"
+        ]
+      ],
+      "vis": {
+        "tipo": "contador",
+        "palabra": "probaron",
+        "desde": 0,
+        "hasta": 18,
+        "antes": "🧪 ",
+        "despues": " MESES",
+        "dur": 1.0
+      },
+      "resumen": "Brawl Stars estuvo unos 18 meses en lanzamiento de prueba (desde junio de 2017 en Canadá) antes del lanzamiento mundial del 12 de diciembre de 2018",
+      "fuentes": [
+        "https://supercell.com/en/news/brawl-stars-goes-global/7099/",
+        "https://toucharcade.com/2017/06/15/brawl-stars-has-soft-launched-on-the-canadian-app-store-android-version-coming-soon",
+        "https://tcrf.net/Brawl_Stars/Version_Differences/Beta_Softlaunch"
+      ]
+    },
+    {
+      "titulo": "CAMPEONES",
+      "color": "#facc15",
+      "imagen": "estadio",
+      "pildoras": [
+        [
+          "Final 4 a 3 contra FUT 🏆",
+          "ganó"
+        ],
+        [
+          "7.000 fans en Tokio 🏟️",
+          "tokio"
+        ]
+      ],
+      "vis": {
+        "tipo": "contador",
+        "palabra": "llevó",
+        "desde": 0,
+        "hasta": 450000,
+        "antes": "💰 $",
+        "dur": 1.2,
+        "ancho": 720
+      },
+      "flash": {
+        "palabra": "llevó",
+        "color": "#fde68a",
+        "fuerza": 0.5
+      },
+      "resumen": "NAVI ganó el Mundial de Brawl Stars 2026 (World Finals) en Tokio el 22 de noviembre de 2026, 4-3 contra FUT Esports, y se llevó 450.000 dólares",
+      "fuentes": [
+        "https://www.invenglobal.com/articles/28995/navi-beat-fut-4-3-to-win-the-brawl-stars-world-finals-2026",
+        "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/29/team-navi-crowned-brawl-stars-world-champions-as-7000-fans-celebrate-historic-world-finals-in-tokyo",
+        "https://insider-gaming.com/navi-wins-brawl-stars-world-finals-2026/"
+      ]
+    },
+    {
+      "titulo": "EL REGRESO",
+      "color": "#38bdf8",
+      "imagen": "cohete",
+      "pildoras": [
+        [
+          "Su peor año: 2023 📉",
+          "momento"
+        ],
+        [
+          "Jun 2023 → feb 2024 📈",
+          "meses"
+        ]
+      ],
+      "vis": {
+        "tipo": "insignia",
+        "palabra": "multiplicó",
+        "texto": "📈 ×8,8 GANANCIAS"
+      },
+      "resumen": "Brawl Stars tocó fondo en 2023 y entre junio de 2023 y febrero de 2024 multiplicó sus ingresos por 8,8 (y sus jugadores diarios por 3,9), según Supercell",
+      "fuentes": [
+        "https://mobilegamer.biz/supercell-explains-brawl-stars-big-comeback-from-an-all-time-low-to-8-8x-revenue/",
+        "https://www.pocketgamer.biz/game-analysis-how-brawl-stars-achieved-an-incredible-comeback",
+        "https://www.pocketgamer.biz/news/83919/brawl-stars-has-already-earned-more-in-2024-than-the-entirety-of-2023/"
+      ]
+    },
+    {
+      "titulo": "EL GIRO",
+      "color": "#ef4444",
+      "imagen": "celulares",
+      "pildoras": [
+        [
+          "Así era en 2017 📱",
+          "celular"
+        ],
+        [
+          "Cambió en marzo de 2018 🔄",
+          "horizontal"
+        ]
+      ],
+      "vis": {
+        "tipo": "tachar",
+        "palabra": "vertical",
+        "texto": "📱 VERTICAL",
+        "tachar_en": "horizontal"
+      },
+      "resumen": "En su beta Brawl Stars se jugaba en vertical; Supercell lo cambió a horizontal en marzo de 2018 y gran parte de la comunidad se enojó",
+      "fuentes": [
+        "https://supercell.com/en/news/brawl-stars-goes-global/7099/",
+        "https://toucharcade.com/2018/03/13/brawl-stars-landscape-update-angers-community",
+        "https://www.deconstructoroffun.com/blog/2018/5/11/bs"
+      ]
+    }
+  ],
+  "imagenes": {
+    "hook": {
+      "prompt": "A colorful cartoon rocket ship flying between bright stylized planets in a vibrant purple galaxy, glowing stars, playful 3D render, no text",
+      "encuadre": {
+        "o": "50% 45%",
+        "s0": 1.04,
+        "s1": 1.12,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "planetas": {
+      "prompt": "Several colorful stylized cartoon planets floating in a vibrant purple and yellow galaxy, a desert planet with cactus, glowing laser beams crossing space, playful 3D render",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "laboratorio": {
+      "prompt": "A smartphone glowing on a table in a playful cartoon science lab, surrounded by bubbling colorful test tubes and beakers, purple and green light, 3D render",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "estadio": {
+      "prompt": "A giant golden trophy on a stage inside a huge esports arena at night, purple and yellow spotlights, golden confetti falling, silhouettes of a huge cheering crowd",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "cohete": {
+      "prompt": "A glowing green arrow rocketing upward through the clouds like a rocket, gold coins exploding around it, bright blue sky, vibrant cartoon 3D style, no text",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "celulares": {
+      "prompt": "Two smartphones on a bright yellow background, one standing upright and one lying sideways, both screens glowing with colorful light, playful 3D render, no text",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    }
+  }
+}

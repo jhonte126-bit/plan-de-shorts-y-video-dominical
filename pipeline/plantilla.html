@@ -1,0 +1,335 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!--
+  Plantilla de los Shorts de TEYLOR GAMERS (1080x1920).
+  No se edita por video: los datos llegan desde render.js (window.VIDEO = video.json, window.TIMING = timing.json).
+
+  Zona segura (la interfaz de YouTube tapa lo demás):
+    - todo el texto entre y=290 e y=1300
+    - en la mitad de abajo (y > 900) nada a la derecha de x=888 (botones de like, comentar, compartir)
+  render.js --check mide cada texto y falla si alguno se sale.
+-->
+<style>
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#070a14;font-family:'Inter',sans-serif;color:#fff}
+#bg{position:absolute;left:0;top:0}
+#stage{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.box{position:absolute;text-align:center}
+.t{display:inline-block}
+.o{-webkit-text-stroke:var(--sw,14px) #000;paint-order:stroke fill;filter:drop-shadow(0 8px 10px rgba(0,0,0,.55))}
+</style></head>
+<body><canvas id="bg" width="1080" height="1920"></canvas><div id="imgs" style="position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden"></div><canvas id="fx" width="1080" height="1920" style="position:absolute;left:0;top:0"></canvas><div id="stage"></div>
+<script>
+const V = window.VIDEO, T = window.TIMING;
+const LINES = T.lines, TOTAL = T.total, NS = V.secretos.length;
+const SAFE = {top: 290, bottom: 1300, rightLow: 888, mid: 900};
+const CX_LOW = 468;           // centro del texto en la mitad de abajo (deja libre la columna de botones)
+const AMARILLO = '#ffd54f';
+// formato de un solo dato: "formato":"uno" + "serie":{"nombre":"NUNCA HAGAS ESTO EN MINECRAFT","n":1,"rotulo":"SUSCRÍBETE para el #2"} + "cierre":{"pregunta":"¿LO<br><b>SABÍAS?</b>","respuesta":"SÍ o NO 👇"}
+// los "secretos" son entonces los momentos de la misma historia: sin número gigante, sin barra partida y sin barrido de color
+const UNO = V.formato==='uno', SERIE = V.serie||{};
+
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const lerp=(a,b,m)=>a+(b-a)*m;
+const easeOut=x=>1-Math.pow(1-clamp(x),3);
+const suave=x=>{x=clamp(x);return x*x*(3-2*x);}; // avance parejo (línea de tiempo)
+const easeBack=(x,c1=1.70158)=>{x=clamp(x);const c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2);};
+const easeSoft=x=>easeBack(x,0.9); // rebote corto (~4%) para que nada se salga de la zona segura
+const hex=h=>{h=String(h);if(h.length===4)h='#'+h[1]+h[1]+h[2]+h[2]+h[3]+h[3];return [parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16)];};
+const mix=(a,b,m)=>{const A=hex(a),B=hex(b);return `rgb(${A.map((v,i)=>Math.round(lerp(v,B[i],m))).join(',')})`;};
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+
+// --- tiempos de cada palabra (vienen de la transcripción) ---
+window.MISSING = [];
+function tokens(li){const l=LINES[li];if(!l.tok){l.tok=[];const re=/\S+/g;let m;while((m=re.exec(l.t)))l.tok.push(m.index);}return l.tok;}
+function timeAt(li,idx){const tok=tokens(li);let k=0;for(let i=0;i<tok.length;i++){if(tok[i]<=idx)k=i;}return LINES[li].w[k];}
+function wordTime(li,word){
+ const i=LINES[li].t.toLowerCase().indexOf(String(word).toLowerCase());
+ if(i<0){window.MISSING.push(`línea ${li}: "${word}"`);return LINES[li].s;}
+ return timeAt(li,i);
+}
+
+// --- subtítulos: máx. 3 palabras o 20 letras por bloque; no en el gancho ni en el cierre ---
+const CHUNKS=[];
+LINES.forEach((l,li)=>{if(li===0||li===LINES.length-1)return;
+ const re=/\S+/g;let m;const words=[];while((m=re.exec(l.t)))words.push({w:m[0],i:m.index});
+ let cur=[];const flush=()=>{if(cur.length){CHUNKS.push({li,start:timeAt(li,cur[0].i),text:cur.map(x=>x.w).join(' '),words:cur.map(x=>({w:x.w,t:timeAt(li,x.i)}))});cur=[];}};
+ words.forEach(x=>{const len=cur.map(y=>y.w).join(' ').length+x.w.length+1;if(cur.length&&len>20)flush();cur.push(x);if(cur.length>=3||/[.,:?!]$/.test(x.w))flush();});flush();});
+CHUNKS.forEach((c,i)=>{const nxt=CHUNKS[i+1];const lineEnd=LINES[c.li].s+LINES[c.li].d+0.25;c.end=nxt&&nxt.li===c.li?nxt.start:lineEnd;});
+const KEYW=(V.resaltar||[]).map(k=>k.toLowerCase());
+const norm=w=>w.toLowerCase().replace(/[.,:;?¿!¡"“”]/g,'');
+function paint(text){return text.split(' ').map(w=>{const n=norm(w);const hot=/\d/.test(n)||KEYW.some(k=>k.length>2&&n.startsWith(k));return hot?`<span style="color:${AMARILLO}">${esc(w)}</span>`:esc(w);}).join(' ');}
+// subtítulos tipo karaoke: cada palabra salta cuando se dice; las que faltan se ven tenues
+function paintKaraoke(ch,t){return ch.words.map(x=>{const n=norm(x.w);const hot=/\d/.test(n)||KEYW.some(k=>k.length>2&&n.startsWith(k));
+ // la palabra que se dice salta hacia arriba y crece un poco; poco crecimiento + margen para que no tape los espacios
+ const d=t-x.t;const said=d>=0;const k=said?1-easeOut(Math.min(1,d/0.2)):0;const s=1+0.09*k;const up=-16*k;const op=said?1:0.42;
+ return `<span style="display:inline-block;margin:0 0.07em;transform:translateY(${up.toFixed(1)}px) scale(${s.toFixed(3)});opacity:${op};color:${hot?AMARILLO:'#fff'}">${esc(x.w)}</span>`;}).join(' ');}
+
+// --- escenas ---
+const SC=[{k:'intro',s:0,e:LINES[1].s,col:V.color,sec:V.gancho.secuencia}];
+V.secretos.forEach((x,i)=>SC.push({k:'f'+(i+1),s:LINES[i+1].s,e:LINES[i+2].s,col:x.color,n:i+1,g:x.titulo,gs:x.tam||150,img:x.imagen,sec:x.secuencia,
+ P:(x.pildoras||[]).map(p=>[p[0],wordTime(i+1,p[1])]),vis:x.vis?(Array.isArray(x.vis)?x.vis:[x.vis]):[],flash:x.flash||null}));
+// cierre animado (opcional): "cierre": {"secuencia":{"carpeta":"img/cierre_seq","n":90,"brillo":1.06},"sonidos":[...],"motivo":"...","bucle":true}
+const CI=V.cierre||{};
+SC.push({k:'outro',s:LINES[NS+1].s,e:TOTAL,col:V.color,sec:CI.secuencia});
+const BUCLE=0.3; // segundos que dura el paso del final al primer cuadro (cierre.bucle)
+const PROMESA_T=V.gancho.promesa_t||0.9;
+// duración de la barra de búsqueda: hasta la palabra "fin_en" si existe (así el ¡ENCONTRADO! cae justo cuando se dice)
+function durB(li,v){return v.fin_en?Math.max(0.6,wordTime(li,v.fin_en)-wordTime(li,v.palabra)):(v.dur||1.8);}
+
+// --- eventos para los efectos de sonido (sfx.py) ---
+const POPS=[PROMESA_T],COINS=[],TICKS=[];
+SC.forEach(sc=>{(sc.P||[]).forEach(p=>POPS.push(p[1]));
+ (sc.vis||[]).forEach(v=>{const li=sc.n;const tv=wordTime(li,v.palabra);POPS.push(tv);
+  if(v.tipo==='contador')COINS.push(tv+(v.dur||1.2));
+  if(v.tipo==='busqueda')COINS.push(tv+durB(li,v));
+  if(v.tipo==='linea_tiempo'){const du=durB(li,v);COINS.push(tv+du);let last=v.desde;
+   for(let k=1;k<=Math.round(du*30);k++){const y=Math.round(lerp(v.desde,v.hasta,suave(k/(du*30))));if(y!==last){TICKS.push(tv+k/30);last=y;}}}
+  if(v.tipo==='tachar'&&v.tachar_en)POPS.push(wordTime(li,v.tachar_en));
+  if(v.tipo==='tachar'&&v.nuevo_en)COINS.push(wordTime(li,v.nuevo_en));});});
+// golpes y clics de las escenas 3D: segundos desde que empieza el gancho o el secreto
+const PUNOS=[],SONIDOS=[];[V.gancho,...V.secretos,CI].forEach((x,i)=>{const s0=i?LINES[i].s:0;(x.golpes||[]).forEach(g=>PUNOS.push(+(s0+g).toFixed(3)));(x.clics||[]).forEach(g=>TICKS.push(+(s0+g).toFixed(3)));(x.sonidos||[]).forEach(([g,n,v])=>SONIDOS.push([+(s0+g).toFixed(3),n,v||1]));});
+window.EVENTS={punos:PUNOS,sonidos:SONIDOS,hits:[0],scenes:SC.slice(1).map(s=>s.s),pops:POPS.sort((a,b)=>a-b),coins:COINS,ticks:TICKS,outro:SC[SC.length-1].s+0.9,total:TOTAL,bucle:CI.bucle?TOTAL-BUCLE:null};
+
+// --- golpes de cámara y explosiones de partículas (todo depende solo de t: cada frame se puede dibujar suelto) ---
+const BURSTS=[];
+SC.forEach(sc=>{if(!sc.n)return;sc.B=[];
+ BURSTS.push({t:sc.s+0.06,x:540,y:531,col:sc.col,n:30});
+ (sc.P||[]).forEach(p=>sc.B.push(p[1]));
+ sc.vis.forEach(v=>{const tv=wordTime(sc.n,v.palabra);sc.B.push(tv);BURSTS.push({t:tv,x:540,y:UNO?650:760,col:v.color||sc.col,n:28});
+  if(v.tipo==='contador')BURSTS.push({t:tv+(v.dur||1.2),x:540,y:UNO?650:760,col:AMARILLO,n:36});
+  if(v.tipo==='busqueda'){const tb=tv+durB(sc.n,v);sc.B.push(tb);BURSTS.push({t:tb,x:540,y:UNO?650:760,col:'#22c55e',n:56});}
+  if(v.tipo==='linea_tiempo'){const tb=tv+durB(sc.n,v);sc.B.push(tb);BURSTS.push({t:tb,x:540,y:UNO?650:760,col:AMARILLO,n:56});}
+  if(v.tipo==='tachar'&&v.tachar_en){const tt=wordTime(sc.n,v.tachar_en);sc.B.push(tt);BURSTS.push({t:tt,x:540,y:UNO?650:760,col:'#ef4444',n:28});}
+  if(v.tipo==='tachar'&&v.nuevo_en){const tn=wordTime(sc.n,v.nuevo_en);sc.B.push(tn);BURSTS.push({t:tn,x:540,y:UNO?650:760,col:AMARILLO,n:44});}});
+ if(sc.flash){const tf=wordTime(sc.n,sc.flash.palabra);sc.B.push(tf);BURSTS.push({t:tf,x:540,y:820,col:sc.flash.color||'#ffffff',n:44});}});
+BURSTS.push({t:SC[SC.length-1].s+0.05,x:540,y:520,col:AMARILLO,n:40});
+const fx=document.getElementById('fx').getContext('2d');
+const CONF=['#ffd54f','#e53935','#4fc3f7','#81c784','#f48fb1','#ffffff'];
+function dot(x,y,rad,r,g,b,a){const gr=fx.createRadialGradient(x,y,0,x,y,rad);gr.addColorStop(0,`rgba(255,255,255,${a})`);gr.addColorStop(0.25,`rgba(${r},${g},${b},${a*0.9})`);gr.addColorStop(1,`rgba(${r},${g},${b},0)`);fx.fillStyle=gr;fx.fillRect(x-rad,y-rad,rad*2,rad*2);}
+function drawFx(t,sc,lt){
+ fx.clearRect(0,0,1080,1920);fx.globalCompositeOperation='lighter';
+ const [r,g,b]=hex(sc.col);const sd=(sc.n||0)*7;
+ // chispas que suben con vaivén, del color de cada secreto
+ for(let i=0;i<44;i++){const sp=55+rnd(i+11+sd)*150,life=2200;const y=2020-((rnd(i+21)*life+t*sp)%life);
+  const x=rnd(i+31)*1080+38*Math.sin(t*(0.5+rnd(i+41))+i);const tw=0.5+0.5*Math.sin(t*(2+rnd(i+61)*3)+i);
+  const a=(0.18+0.5*tw)*clamp(y/360)*clamp((1920-y)/200);dot(x,y,7+rnd(i+51)*16,r,g,b,a);}
+ // explosiones de partículas y anillo en cada dato
+ BURSTS.forEach((B,bi)=>{const dt=t-B.t;if(dt<0||dt>0.9)return;const [R,G,Bb]=hex(B.col);const a=1-dt/0.9;
+  for(let i=0;i<B.n;i++){const ang=rnd(bi*97+i)*Math.PI*2,v=360+rnd(bi*53+i+7)*640,k=dt*(1-0.45*dt);
+   dot(B.x+Math.cos(ang)*v*k,B.y+Math.sin(ang)*v*k+300*dt*dt,8+rnd(bi*31+i)*12,R,G,Bb,a);}
+  const ra=1-dt/0.45;if(ra>0){fx.strokeStyle=`rgba(${R},${G},${Bb},${(ra*0.85).toFixed(3)})`;fx.lineWidth=3+12*ra;fx.beginPath();fx.arc(B.x,B.y,50+dt*760,0,7);fx.stroke();}});
+ // destello de color al entrar cada secreto
+ if(sc.n&&!UNO&&lt<0.42){const a=(1-lt/0.42)*0.6;const gr=fx.createRadialGradient(540,820,0,540,820,1150);gr.addColorStop(0,`rgba(${r},${g},${b},${a})`);gr.addColorStop(1,`rgba(${r},${g},${b},0)`);fx.fillStyle=gr;fx.fillRect(0,0,1080,1920);}
+ // transición de velocidad al entrar cada secreto (va con el whoosh de sfx.py): barrido de color + líneas de velocidad
+ if(sc.n&&!UNO&&lt<0.36){const p=lt/0.36,fa=1-p;const x0=-800+p*2700;
+  const gw=fx.createLinearGradient(x0-280,0,x0+280,0);gw.addColorStop(0,`rgba(${r},${g},${b},0)`);gw.addColorStop(0.5,`rgba(${r},${g},${b},${(0.6*fa).toFixed(3)})`);gw.addColorStop(1,`rgba(${r},${g},${b},0)`);
+  fx.save();fx.transform(1,0,-0.45,1,0,0);fx.fillStyle=gw;fx.fillRect(-1400,0,3800,1920);fx.restore();
+  for(let i=0;i<26;i++){const y=rnd(i+sd+301)*1920,len=240+rnd(i+sd+401)*560,h=5+rnd(i+sd+451)*9;const v=0.9+rnd(i+sd+501)*0.9;
+   const x=-len+((p*v+rnd(i+sd+551)*0.35)%1.25)*(1080+len*1.6);const w=i%3?`rgba(255,255,255,${(0.7*fa).toFixed(3)})`:`rgba(${r},${g},${b},${(0.8*fa).toFixed(3)})`;
+   const gl=fx.createLinearGradient(x,0,x+len,0);gl.addColorStop(0,'rgba(0,0,0,0)');gl.addColorStop(1,w);fx.fillStyle=gl;fx.fillRect(x,y,len,h);}}
+ // barrido de luz diagonal cada 3,2 s
+ const ph=((lt+1.4)%3.2)/0.9;if(ph<1){const x0=-500+ph*2100;const gr=fx.createLinearGradient(x0-170,0,x0+170,0);gr.addColorStop(0,'rgba(255,255,255,0)');gr.addColorStop(0.5,'rgba(255,255,255,0.11)');gr.addColorStop(1,'rgba(255,255,255,0)');
+  fx.save();fx.transform(1,0,-0.32,1,0,0);fx.fillStyle=gr;fx.fillRect(-800,0,3200,1920);fx.restore();}
+ fx.globalCompositeOperation='source-over';
+ // confeti en el cierre
+ if(sc.k==='outro'){for(let i=0;i<80;i++){const y=-60+rnd(i+9)*500+lt*(240+rnd(i+5)*300);if(y>1980)continue;
+  fx.save();fx.translate(rnd(i+13)*1080+34*Math.sin(lt*3+i),y);fx.rotate(lt*(2+rnd(i)*5)+i);fx.globalAlpha=0.92;fx.fillStyle=CONF[i%CONF.length];fx.fillRect(-10,-6,20,12);fx.restore();}}
+}
+
+// --- fondo ---
+const bg=document.getElementById('bg').getContext('2d');
+function rnd(i){const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x);}
+function drawBg(t,col,col2,m){
+ const g=bg.createLinearGradient(0,0,0,1920);g.addColorStop(0,'#070a14');g.addColorStop(1,'#0d1224');bg.fillStyle=g;bg.fillRect(0,0,1080,1920);
+ const c=mix(col,col2,m);const rg=bg.createRadialGradient(540,820,40,540,820,900);rg.addColorStop(0,c.replace('rgb','rgba').replace(')',',0.42)'));rg.addColorStop(1,'rgba(0,0,0,0)');bg.fillStyle=rg;bg.fillRect(0,0,1080,1920);
+ bg.strokeStyle='rgba(255,255,255,0.045)';bg.lineWidth=2;const off=(t*30)%60;
+ for(let x=0;x<=1080;x+=60){bg.beginPath();bg.moveTo(x,0);bg.lineTo(x,1920);bg.stroke();}
+ for(let y=-60+off;y<=1920;y+=60){bg.beginPath();bg.moveTo(0,y);bg.lineTo(1080,y);bg.stroke();}
+ for(let i=0;i<34;i++){const sz=10+rnd(i)*26;const x=rnd(i+50)*1080;const sp=30+rnd(i+90)*90;const y=1920-((rnd(i+7)*1920+t*sp)%2100);
+  bg.fillStyle=c.replace('rgb','rgba').replace(')',`,${0.10+rnd(i+3)*0.25})`);bg.fillRect(Math.round(x/6)*6,Math.round(y/6)*6,sz,sz);}
+}
+
+// --- imágenes ---
+const IMGS={intro:window.BASE+'img/hook.jpg',outro:CI.secuencia?window.BASE+'img/cierre.jpg':(V.imagenes&&V.imagenes.outro)?window.BASE+'img/outro.jpg':window.ASSETS+'outro.jpg'};
+SC.forEach(sc=>{if(sc.img)IMGS[sc.k]=window.BASE+'img/'+sc.img+'.jpg';});
+const ENC={};SC.forEach(sc=>{const key=sc.k==='intro'?'hook':sc.img;const e=key&&V.imagenes&&V.imagenes[key]&&V.imagenes[key].encuadre;if(e)ENC[sc.k]=e;});
+const imgEls={};
+// tamaños automáticos: el gancho cabe en 440 px de alto (máx. 4 líneas) y cada título cabe en una sola línea de 960 px
+const FIT={hook:V.gancho.tam||112,titulos:{},ins:{}};
+function medir(html,css){const s=document.createElement('span');s.className='t o';s.style.cssText='position:absolute;left:-5000px;top:0;'+css;s.innerHTML=html;document.body.appendChild(s);const r=s.getBoundingClientRect();s.remove();return r;}
+function ajustar(){
+ const ht=esc(V.gancho.texto_pantalla.toUpperCase());
+ while(FIT.hook>78){const r=medir(ht,`--sw:16px;font-size:${FIT.hook}px;font-weight:900;line-height:1.06;max-width:920px;display:inline-block`);if(r.height<=440)break;FIT.hook-=4;}
+ SC.forEach(sc=>{if(!sc.g)return;let fs=sc.gs;while(fs>64){const r=medir(esc(sc.g),`font-size:${fs}px;font-weight:900;line-height:1;letter-spacing:2px;white-space:nowrap`);if(r.width<=880)break;fs-=4;}FIT.titulos[sc.k]=fs;});
+ // Insignias: el recuadro crece con el texto (hasta 900) y, si no cabe, la letra se achica.
+ SC.forEach(sc=>(sc.vis||[]).forEach((v,j)=>{if(v.tipo!=='insignia'||v.ancho)return;let fs=v.tam||70,w=0;
+  while(true){w=medir(esc(v.texto),`font-family:Inter;font-size:${fs}px;font-weight:900;white-space:nowrap;-webkit-text-stroke:0`).width;if(w+100<=900||fs<=44)break;fs-=4;}
+  FIT.ins[sc.k+'_'+j]={w:Math.max(560,Math.min(900,Math.ceil(w+100))),fs};}));
+}
+// tamaño del titular del formato de un solo dato: una línea de 940 px como máximo
+const TIT={};function titular(x){if(!TIT[x]){let fs=96;while(fs>50&&medir(esc(x),`font-size:${fs}px;font-weight:900;white-space:nowrap`).width>930)fs-=2;TIT[x]=fs;}return TIT[x];}
+let CRT=null;
+function crt(){if(!V.retro)return;const z=document.getElementById('imgs');
+ const l=document.createElement('div');l.style.cssText='position:absolute;left:0;top:0;width:1080px;height:1920px;background:repeating-linear-gradient(to bottom,rgba(0,0,0,.26) 0px,rgba(0,0,0,.26) 3px,rgba(0,0,0,0) 3px,rgba(0,0,0,0) 7px);box-shadow:inset 0 0 220px rgba(0,0,0,.75)';
+ const b=document.createElement('div');b.style.cssText='position:absolute;left:0;width:1080px;height:220px;background:linear-gradient(to bottom,rgba(255,255,255,0),rgba(255,255,255,.07),rgba(255,255,255,0))';
+ z.appendChild(l);z.appendChild(b);CRT=b;}
+window.ready=document.fonts.ready.then(()=>ajustar()).then(()=>Promise.all(Object.entries(IMGS).map(([k,src])=>{const w=document.createElement('div');w.style.cssText='position:absolute;left:0;top:0;width:1080px;height:1920px;opacity:0';
+ const im=document.createElement('img');im.src=src;im.style.cssText='position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover;transform-origin:50% 55%';
+ const sh=document.createElement('div');sh.style.cssText='position:absolute;left:0;top:0;width:1080px;height:1920px;background:linear-gradient(to bottom,rgba(7,10,20,.80) 0%,rgba(7,10,20,.45) 17%,rgba(7,10,20,.10) 34%,rgba(7,10,20,.10) 46%,rgba(7,10,20,.55) 58%,rgba(7,10,20,.85) 72%,rgba(7,10,20,.95) 100%)';
+ // en el gancho no hay subtítulos abajo: la sombra es más suave para que se vea bien el protagonista desde el primer cuadro
+ if(k==='intro')sh.style.background='linear-gradient(to bottom,rgba(7,10,20,.80) 0%,rgba(7,10,20,.42) 18%,rgba(7,10,20,.30) 38%,rgba(7,10,20,.02) 48%,rgba(7,10,20,.02) 70%,rgba(7,10,20,.55) 86%,rgba(7,10,20,.85) 100%)';
+ // secuencia.accion='abajo': la acción pasa debajo de los subtítulos (y 1190-1750), así que ahí casi no se oscurece
+ const q3=k!=='intro'&&(SC.find(x=>x.k===k)||{}).sec;if(q3&&q3.accion==='abajo')sh.style.background='linear-gradient(to bottom,rgba(7,10,20,.72) 0%,rgba(7,10,20,.46) 20%,rgba(7,10,20,.42) 52%,rgba(7,10,20,.30) 59%,rgba(7,10,20,.02) 64%,rgba(7,10,20,.02) 88%,rgba(7,10,20,.45) 100%)';
+ if(UNO&&q3)sh.style.background='linear-gradient(to bottom,rgba(7,10,20,.74) 0%,rgba(7,10,20,.50) 22%,rgba(7,10,20,.16) 31%,rgba(7,10,20,.02) 37%,rgba(7,10,20,.02) 56%,rgba(7,10,20,.34) 64%,rgba(7,10,20,.02) 73%,rgba(7,10,20,.02) 88%,rgba(7,10,20,.45) 100%)';
+ if(k==='outro'&&CI.secuencia)sh.style.background='linear-gradient(to bottom,rgba(7,10,20,.74) 0%,rgba(7,10,20,.42) 22%,rgba(7,10,20,.22) 34%,rgba(7,10,20,.02) 40%,rgba(7,10,20,.02) 88%,rgba(7,10,20,.45) 100%)';
+ w.appendChild(im);w.appendChild(sh);document.getElementById('imgs').appendChild(w);imgEls[k]={w,im};return im.decode();}))).then(()=>crt());
+// Fondo animado: secretos[i].secuencia = {"carpeta":"img/record_seq","n":261} -> 0001.jpg... a 30 fps (ver escenas3d/). La cámara queda fija.
+window.PEND=[];
+function secuencia(sc,e,lt){const q=sc.sec;if(!q)return false;const n=Math.max(1,Math.min(q.n,Math.floor(lt*30+1e-4)+1));
+ if(e.nq!==n){e.nq=n;e.im.src=window.BASE+q.carpeta+'/'+String(n).padStart(4,'0')+'.jpg';window.PEND.push(e.im.decode());}return true;}
+function drawImgs(sc,lt,fade,t){for(const [k,e] of Object.entries(imgEls)){if(k!==sc.k){e.w.style.opacity=0;continue;}
+ const esSec=secuencia(sc,e,lt);
+ const dur=sc.e-sc.s,p=clamp(lt/dur);const c=ENC[k]||(esSec?{o:'50% 50%',s0:1,s1:1,ty0:0,ty1:0}:{o:'50% 50%',s0:1.0,s1:1.1,ty0:0,ty1:-20});
+ let sx=0,sy=0,punch=0,blur=0,op=clamp(lt/0.18)*fade;
+ if(sc.k==='intro'){ // gancho: imagen visible desde el frame 0, con golpe de zoom y sacudida
+  op=fade;punch=0.16*(1-easeOut(lt/0.55));const a=16*(1-clamp(lt/0.6));sx=a*Math.sin(lt*61);sy=a*Math.cos(lt*47);}
+ else{ // cada secreto entra con zoom, desenfoque y sacudida
+  const z=UNO?0.45:1;punch=0.24*z*(1-easeOut(lt/0.5));blur=14*z*(1-easeOut(lt/0.32));const a=15*z*(1-clamp(lt/0.32));sx=a*Math.sin(lt*71);sy=a*Math.cos(lt*53);}
+ // golpe de cámara en cada dato (píldoras, contador, tachado, destello)
+ (sc.B||[]).forEach(bt=>{const d=t-bt;if(d>=0&&d<0.3){const f=1-d/0.3;punch+=0.04*f;sx+=8*f*Math.sin(d*95);sy+=8*f*Math.cos(d*77);}});
+ // cámara viva: vaivén suave y un poco de giro
+ const ph=(sc.n||0)*1.3;sx+=16*Math.sin(lt*0.55+ph);const rot=0.7*Math.sin(lt*0.8+ph);
+ if(UNO)op=1; // formato "uno": corte directo, sin pasar por negro entre escenas
+ e.w.style.opacity=op.toFixed(3);e.im.style.transformOrigin=c.o;e.im.style.filter=(blur>0.3?`blur(${blur.toFixed(1)}px) `:'')+(esSec?`brightness(${sc.sec.brillo||1.3})`:'')||'none';
+ e.im.style.transform=`translate(${sx.toFixed(1)}px,${(c.ty0+(c.ty1-c.ty0)*p+sy).toFixed(2)}px) rotate(${rot.toFixed(3)}deg) scale(${(c.s0+(c.s1-c.s0)*p+punch+0.05).toFixed(4)})`;}}
+
+// --- piezas de texto (cada texto va en un .t para que el chequeo lo pueda medir) ---
+function bloque(top,cx,w,inner,extra=''){return `<div class="box" style="top:${top}px;left:${cx-w/2}px;width:${w}px;${extra}">${inner}</div>`;}
+function pildora(top,cx,w,texto,bgc,col,fs,tr='',op=1){return bloque(top,cx,w,`<span class="t" style="max-width:${w-60}px;transform:${tr};opacity:${op};background:${bgc};color:${col};font-size:${fs}px;font-weight:900;padding:${Math.round(fs*0.28)}px ${Math.round(fs*0.6)}px;border-radius:${Math.round(fs*0.3)}px;line-height:1.15">${texto}</span>`);}
+
+// --- animaciones de cada secreto (SVG 960x560 en x=60, y=630; la caja queda en y≈760) ---
+function box(y,col,inner,m,w=600){return `<g transform="translate(480 ${y}) scale(${(m*0.9).toFixed(3)})"><rect x="${-w/2}" y="-64" width="${w}" height="128" rx="22" fill="rgba(5,8,16,.88)" stroke="${col}" stroke-width="5"/>${inner}</g>`;}
+function svgTxt(s,fill,glow,size=68,x=0){return `<text class="t" x="${x}" y="${Math.round(size*0.38)}" font-size="${size}" font-weight="900" fill="${fill}" text-anchor="middle" font-family="Inter" style="filter:drop-shadow(0 0 12px ${glow})">${s}</text>`;}
+function vis(sc,lt){
+ // sc.vis es una lista: cada animación se queda hasta que empieza la siguiente
+ const L=sc.vis||[];const li=sc.n;let j=-1,tc=0;
+ L.forEach((x,i)=>{const t0=wordTime(li,x.palabra)-sc.s;if(lt>=t0){j=i;tc=t0;}});
+ if(j<0)return '';const v=L[j];const col=v.color||sc.col;
+ const m=easeBack((lt-tc)/0.35);let o='';
+ if(v.tipo==='contador'){const f=easeOut((lt-tc)/(v.dur||1.2));const n=Math.round(lerp(v.desde||0,v.hasta,f)).toLocaleString('es-CO');
+  o=box(130,col,svgTxt(esc((v.antes||'')+n+(v.despues||'')),'#fff',col,v.tam||66),m,v.ancho||640);}
+ else if(v.tipo==='insignia'){const fi=FIT.ins[sc.k+'_'+j]||{};o=box(130,col,svgTxt(esc(v.texto),'#fff',col,fi.fs||v.tam||70),m,v.ancho||fi.w||560);}
+ else if(v.tipo==='tachar'){const te=v.tachar_en?wordTime(li,v.tachar_en)-sc.s:1e9;const gone=lt>=te;const sx=gone?easeOut((lt-te)/0.3):0;
+  let inner=svgTxt(esc(v.texto),gone?'#9ca3af':'#fff',col,v.tam||68);const hw=(v.ancho||560)/2-40;
+  if(gone)inner+=`<line x1="${-hw}" y1="0" x2="${(-hw+2*hw*sx).toFixed(1)}" y2="0" stroke="#ef4444" stroke-width="14" stroke-linecap="round"/>`;
+  // opcional {"nuevo": "TEXTO", "nuevo_en": "palabra"}: el texto tachado sale por arriba y entra el nuevo con rebote
+  const tn=(v.nuevo&&v.nuevo_en)?wordTime(li,v.nuevo_en)-sc.s:1e9;
+  if(lt>=tn){const f=easeOut((lt-tn)/0.25),a=easeBack((lt-tn)/0.4);
+   inner=`<g transform="translate(0 ${(-110*f).toFixed(1)})" opacity="${(1-f).toFixed(3)}">${inner}</g><g transform="scale(${a.toFixed(3)})">${svgTxt(esc(v.nuevo),AMARILLO,col,v.tam_nuevo||v.tam||68)}</g>`;}
+  o=box(130,col,inner,m,v.ancho||560);}
+ // {"tipo":"busqueda","palabra":"...","texto":"🔍 BUSCANDO","final":"✅ ¡ENCONTRADO!","dur":1.8}: una barra se llena
+ // de 0 a 100 % con el porcentaje corriendo y, al llegar, la caja se pone verde y salta el texto final
+ else if(v.tipo==='busqueda'){const dur=durB(li,v),W=v.ancho||700,f=easeOut(clamp((lt-tc)/dur)),done=lt>=tc+dur;
+  const bw=W-120,x0=-bw/2,c2=done?'#22c55e':col;let inner='';
+  if(!done){inner+=svgTxt(esc(v.texto||'🔍 BUSCANDO'),'#fff',col,v.tam||44,0).replace('y="','transform="translate(0 -26)" y="');
+   inner+=`<rect x="${x0}" y="14" width="${bw}" height="26" rx="13" fill="rgba(255,255,255,.16)"/><rect x="${x0}" y="14" width="${(bw*f).toFixed(1)}" height="26" rx="13" fill="${col}"/>`;
+   const blink=0.55+0.45*Math.sin((lt-tc)*18);inner+=`<rect x="${(x0+bw*f-6).toFixed(1)}" y="8" width="12" height="38" rx="6" fill="#fff" opacity="${blink.toFixed(2)}"/>`;
+   inner+=svgTxt(Math.round(lerp(v.desde||0,v.hasta||100,f))+'%','#fff',col,30,0).replace('y="','transform="translate(0 -84)" y="');}
+  else{const a=easeBack((lt-tc-dur)/0.4);inner=`<g transform="scale(${a.toFixed(3)})">${svgTxt(esc(v.final||'✅ ¡ENCONTRADO!'),AMARILLO,'#22c55e',v.tam_final||62)}</g>`;}
+  o=box(130,c2,inner,m,W);}
+ // {"tipo":"linea_tiempo","palabra":"...","desde":2017,"hasta":2023,"texto":"⏳ CASI 7 AÑOS","fin_en":"..."}: una línea
+ // va del año inicial al final con el año corriendo arriba (tic de reloj por año) y, al llegar, salta el texto
+ else if(v.tipo==='linea_tiempo'){const dur=durB(li,v),W=v.ancho||780,H=190,f=suave((lt-tc)/dur),done=lt>=tc+dur;
+  const x0=-W/2+150,x1=W/2-150,xh=x0+(x1-x0)*f,cE=done?AMARILLO:col;
+  let inner=`<rect x="${-W/2}" y="${-H/2}" width="${W}" height="${H}" rx="24" fill="rgba(5,8,16,.88)" stroke="${cE}" stroke-width="5"/>`;
+  inner+=`<rect x="${x0}" y="38" width="${x1-x0}" height="16" rx="8" fill="rgba(255,255,255,.18)"/><rect x="${x0}" y="38" width="${(xh-x0).toFixed(1)}" height="16" rx="8" fill="${col}"/>`;
+  inner+=`<circle cx="${x0}" cy="46" r="17" fill="${col}"/><circle cx="${x1}" cy="46" r="${done?(17+6*(1-clamp((lt-tc-dur)/0.3))).toFixed(1):17}" fill="${done?AMARILLO:'rgba(255,255,255,.28)'}"/>`;
+  if(!done)inner+=`<circle cx="${xh.toFixed(1)}" cy="46" r="${(13+4*Math.sin((lt-tc)*16)).toFixed(1)}" fill="#fff" style="filter:drop-shadow(0 0 10px ${col})"/>`;
+  inner+=`<g transform="translate(${-W/2+75} 46)">${svgTxt(String(v.desde),'#fff',col,38)}</g><g transform="translate(${W/2-75} 46)">${svgTxt(String(v.hasta),done?AMARILLO:'#9ca3af',col,38)}</g>`;
+  if(!done)inner+=`<g transform="translate(0 -38)">${svgTxt(String(Math.round(lerp(v.desde,v.hasta,f))),'#fff',col,64)}</g>`;
+  else{const a=easeBack((lt-tc-dur)/0.4);inner+=`<g transform="translate(0 -38) scale(${a.toFixed(3)})">${svgTxt(esc(v.texto||''),AMARILLO,col,v.tam||56)}</g>`;}
+  o=`<g transform="translate(480 150) scale(${(m*0.9).toFixed(3)})">${inner}</g>`;}
+ return `<svg width="960" height="560" viewBox="0 0 960 560" style="position:absolute;left:60px;top:${UNO?520:630}px;overflow:visible">${o}</svg>`;
+}
+
+function render(t){
+ let si=SC.findIndex(s=>t>=s.s&&t<s.e); if(si<0)si=SC.length-1; const sc=SC[si]; const lt=t-sc.s;
+ const tr=clamp(lt/0.35); const prev=SC[Math.max(0,si-1)];
+ drawBg(t,prev.col,sc.col,si===0?1:tr);
+ const last=si===SC.length-1;const fadeOut=last?1:clamp((sc.e-t)/0.2); const pop=easeBack(lt/0.4);
+ drawImgs(sc,lt,last?1:clamp((sc.e-t)/0.25),t);
+ drawFx(t,sc,lt);
+ if(CRT)CRT.style.top=(((t*240)%2300)-220).toFixed(1)+'px';
+ let h='';
+ // barra de progreso (5 secretos) y aviso de IA, ya dentro de la zona segura
+ if(UNO)h+=`<div style="position:absolute;left:60px;top:292px;width:960px;height:10px;border-radius:5px;background:rgba(255,255,255,.18)"><div style="width:${(100*clamp(t/TOTAL)).toFixed(2)}%;height:100%;border-radius:5px;background:${V.color}"></div></div>`;
+ else{const BW=(960-(NS-1)*16)/NS;for(let i=0;i<NS;i++){const x=60+i*(BW+16);let f=0;if(si>i+1)f=1;else if(si===i+1)f=clamp(lt/(sc.e-sc.s));const col=SC[i+1].col;
+  h+=`<div style="position:absolute;left:${x}px;top:292px;width:${BW.toFixed(1)}px;height:12px;border-radius:6px;background:rgba(255,255,255,.18)"><div style="width:${(f*100).toFixed(1)}%;height:100%;border-radius:6px;background:${col}"></div></div>`;}}
+ if(UNO){h+=bloque(322,230,340,`<span class="t" style="font-size:23px;font-weight:700;color:rgba(255,255,255,.82);text-shadow:0 2px 6px #000;white-space:nowrap">${esc(V.aviso_imagenes||'Imágenes hechas con IA')}</span>`);
+  if(SERIE.rotulo){const lat=1+0.05*Math.max(0,Math.sin(t*2.1))**8;h+=bloque(312,790,460,`<span class="t" style="transform:scale(${lat.toFixed(3)});background:#e53935;color:#fff;font-size:27px;font-weight:900;padding:7px 18px;border-radius:12px;line-height:1.15;white-space:nowrap">🔔 ${esc(SERIE.rotulo)}</span>`);}}
+ else h+=bloque(314,540,960,`<span class="t" style="font-size:24px;font-weight:700;color:rgba(255,255,255,.8);text-shadow:0 2px 6px #000">${esc(V.aviso_imagenes||'Imágenes ilustrativas creadas con IA')}</span>`);
+ let g='';
+ if(sc.k==='intro'){
+  // frame 0: imagen + etiqueta + frase del gancho ya visibles (sin aparecer desde cero)
+  if(UNO)g+=pildora(372,540,960,esc(`${SERIE.nombre} #${SERIE.n}`),V.color,'#fff',36);
+  else g+=pildora(356,540,960,esc(V.etiqueta||`${NS} SECRETOS DE ${V.juego.toUpperCase()}`),V.color,'#fff',38);
+  const hs=1+0.03*(1-easeOut(lt/0.5));const hot=(V.gancho.resaltar||[]).map(x=>x.toLowerCase());
+  let txt=esc(V.gancho.texto_pantalla.toUpperCase());hot.forEach(k=>{const K=esc(k.toUpperCase());txt=txt.split(K).join(`<span style="color:${AMARILLO}">${K}</span>`);});
+  g+=bloque(UNO?466:450,540,920,`<span class="t o" style="--sw:16px;font-size:${FIT.hook}px;font-weight:900;line-height:1.06;transform:scale(${hs.toFixed(3)})">${txt}</span>`);
+  if(lt>=PROMESA_T){const a=easeSoft((lt-PROMESA_T)/0.4);g+=pildora(UNO?1186:990,CX_LOW,800,esc(V.gancho.promesa||'EL ÚLTIMO ES EL MEJOR 👀'),AMARILLO,'#111',50,`rotate(-3deg) scale(${a.toFixed(3)})`,clamp(a).toFixed(2));}
+ } else if(sc.k==='outro'){
+  const a1=easeBack(lt/0.45),a2=easeSoft((lt-0.35)/0.4),a3=easeSoft((lt-0.7)/0.45);const pulse=1+Math.max(0,Math.sin((lt-1.1)*Math.PI*2.2))*0.05;
+  g+=bloque(400,540,960,`<span class="t o" style="font-size:${CI.tam||108}px;font-weight:900;line-height:1.05;transform:scale(${a1.toFixed(3)})">${CI.pregunta?CI.pregunta.replace('<b>',`<span style="color:${AMARILLO}">`).replace('</b>','</span>'):`¿CUÁL NO<br><span style="color:${AMARILLO}">SABÍAS?</span>`}</span>`);
+  g+=pildora(UNO?1096:990,CX_LOW,800,CI.respuesta?esc(CI.respuesta):`Comenta ${Array.from({length:NS-1},(_,i)=>i+1).join(', ')} o ${NS} 👇`,'#fff','#111',52,`scale(${a2.toFixed(3)})`,clamp(a2).toFixed(2));
+  if(!UNO)g+=pildora(1120,CX_LOW,800,'SÍGUEME','#e53935','#fff',62,`scale(${(a3*pulse).toFixed(3)})`,clamp(a3).toFixed(2));
+  // motivo para seguir el canal, debajo del botón
+  if(CI.motivo){const a4=easeSoft((lt-1.0)/0.4);g+=pildora(UNO?1210:1236,CX_LOW,800,esc(CI.motivo),UNO?'#e53935':'rgba(7,10,20,.82)','#fff',UNO?46:34,`scale(${a4.toFixed(3)})`,clamp(a4).toFixed(2));}
+ } else {
+  // número gigante que cae de golpe al empezar el secreto y luego se va
+  if(!UNO&&lt<0.8){const sIn=easeOut(lt/0.2);const sc2=lt<0.2?lerp(2.6,1,sIn):1+0.3*easeOut((lt-0.5)/0.3);const op=lt<0.5?clamp(lt/0.08):1-clamp((lt-0.5)/0.3);
+   g+=bloque(640,540,600,`<span class="t o" style="--sw:20px;font-size:300px;font-weight:900;line-height:1;color:${sc.col};transform:scale(${sc2.toFixed(3)}) rotate(${(-8*(1-sIn)).toFixed(2)}deg);opacity:${op.toFixed(3)}">${sc.n}</span>`);}
+  if(UNO)g+=pildora(372,540,960,esc(`${SERIE.nombre} #${SERIE.n}`),V.color,'#fff',36);
+  else g+=pildora(372,540,960,`SECRETO #${sc.n}`,sc.col,'#111',44,`scale(${easeSoft(lt/0.4).toFixed(3)})`);
+  // un solo dato: el titular cambia con cada píldora; el centro de la pantalla queda libre para la animación
+  if(UNO){let q=null;(sc.P||[]).forEach(p=>{if(lt>=p[1]-sc.s)q=p;});const tx=q?q[0]:sc.g,dt=q?lt-(q[1]-sc.s):lt,ap=easeBack(dt/0.32);
+   g+=bloque(462,540,960,`<span class="t o" style="font-size:${titular(tx)}px;font-weight:900;line-height:1.05;white-space:nowrap;color:${q?'#fff':AMARILLO};transform:scale(${(0.72+0.28*ap).toFixed(3)}) rotate(${(-3*(1-clamp(ap))).toFixed(2)}deg)">${esc(tx)}</span>`);
+   g+=vis(sc,lt);}
+  else{
+  // título letra por letra, cayendo con rebote
+  const gs=FIT.titulos[sc.k]||sc.gs;
+  const letras=[...sc.g].map((ch,i)=>{if(ch===' ')return ' ';const d=lt-0.1-i*0.03;const a=easeBack(d/0.3);
+   return `<span style="display:inline-block;transform:translateY(${(-70*(1-clamp(a))).toFixed(1)}px) scale(${(0.3+0.7*a).toFixed(3)});opacity:${clamp(d/0.1).toFixed(2)}">${esc(ch)}</span>`;}).join('');
+  g+=bloque(456+(150-gs)/2,540,1000,`<span class="t o" style="font-size:${gs}px;font-weight:900;line-height:1;letter-spacing:2px;white-space:pre">${letras}</span>`);
+  g+=vis(sc,lt);
+  let cur=null;(sc.P||[]).forEach(p=>{if(lt>=p[1]-sc.s)cur=p;});
+  if(cur){const pa=easeSoft((lt-(cur[1]-sc.s))/0.4);g+=pildora(990,CX_LOW,800,esc(cur[0]),'#fff','#111',46,`rotate(${(-7*(1-clamp(pa))).toFixed(2)}deg) scale(${pa.toFixed(3)})`,clamp(pa).toFixed(2));}
+  else if(sc.n===1&&!UNO){g+=pildora(990,CX_LOW,800,esc(V.gancho.promesa||'EL ÚLTIMO ES EL MEJOR 👀'),AMARILLO,'#111',50,'rotate(-3deg)');}
+  }
+ }
+ h+=`<div style="position:absolute;left:0;top:0;width:1080px;height:1920px;opacity:${fadeOut.toFixed(3)}">${g}</div>`;
+ // destellos opcionales: {"flash": {"palabra": "...", "color": "#ffffff", "fuerza": 0.6}}
+ if(sc.flash){const tf=wordTime(sc.n,sc.flash.palabra)-sc.s;if(lt>=tf&&lt<tf+0.5){const f=clamp((lt-tf)/0.08)*(1-clamp((lt-tf-0.08)/0.42));
+  h+=`<div style="position:absolute;left:0;top:0;width:1080px;height:1920px;background:${sc.flash.color||'#fff'};opacity:${(f*(sc.flash.fuerza||0.55)).toFixed(3)}"></div>`;}}
+ // subtítulos grandes con borde negro, dentro de la zona segura
+ const ch=CHUNKS.find(c=>t>=c.start&&t<c.end);
+ if(ch){const cp=easeBack((t-ch.start)/0.16);
+  if(UNO&&ch.top===undefined)ch.top=medir(ch.words.map(x=>`<span style="display:inline-block;margin:0 0.07em">${esc(x.w)}</span>`).join(' '),'font-size:74px;font-weight:900;line-height:1.08;max-width:800px;display:inline-block;text-align:center').height>100?1122:1198;
+  h+=bloque(UNO?ch.top:1110,CX_LOW,800,`<span class="t o" style="--sw:13px;font-size:74px;font-weight:900;line-height:1.08;transform:scale(${(0.88+0.12*cp).toFixed(3)})">${paintKaraoke(ch,t)}</span>`);}
+ // guía de zona segura (solo en vistas previas con --guia)
+ if(window.GUIA){const z='position:absolute;background:rgba(255,0,0,.28)';
+  h+=`<div style="${z};left:0;top:0;width:1080px;height:${SAFE.top}px"></div><div style="${z};left:0;top:${SAFE.bottom}px;width:1080px;height:${1920-SAFE.bottom}px"></div><div style="${z};left:${SAFE.rightLow}px;top:${SAFE.mid}px;width:${1080-SAFE.rightLow}px;height:${SAFE.bottom-SAFE.mid}px"></div>`;}
+ document.getElementById('stage').innerHTML=h;
+}
+window.SAFE=SAFE;
+window.render=render;
+window.ready.then(()=>render(0));
+
+// si hay fondo animado, render espera a que el cuadro esté cargado antes de la foto
+// cierre.bucle: en los últimos 0,3 s la cámara se acerca de golpe y cae justo en el primer cuadro, así el Short se repite sin corte
+{const _r=window.render;const lente=(s,b)=>{document.body.style.transformOrigin='540px 860px';document.body.style.transform=s===1?'':`scale(${s.toFixed(4)})`;document.body.style.filter=b>0.3?`blur(${b.toFixed(1)}px)`:'';};
+ window.render=t=>{window.PEND=[];const q=CI.bucle?(t-(TOTAL-BUCLE))/BUCLE:-1;
+  if(q<-1e-6){lente(1,0);_r(t);}
+  else if(q<0.5){const k=clamp(q*2);lente(1+0.6*k*k,18*k);_r(t);}
+  else{const k=1-easeOut((q-0.5)*2);lente(1+0.5*k,18*k);_r(0);}
+  return Promise.all(window.PEND).then(()=>undefined);};}
+</script></body></html>

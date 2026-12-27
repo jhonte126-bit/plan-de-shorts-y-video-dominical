@@ -1,0 +1,296 @@
+{
+  "numero": 27,
+  "slug": "gta_5",
+  "juego": "GTA 5",
+  "emoji": "🚗",
+  "retro": false,
+  "parte_2": false,
+  "titulo": "5 secretos de GTA 5 que casi nadie conoce 🚗",
+  "descripcion": "GTA 5 costó 265 millones de dólares, tiene plantas escondidas que te convierten en un animal, salió en PS3, PS4 y PS5, vendió más de 200 millones de copias y su récord de mil millones de dólares en 3 días duró 13 años, hasta que GTA 6 lo rompió en un solo día. ¿Cuál no sabías? Comenta el número 👇 #gta5 #secretosgamer #shorts #gaming",
+  "etiquetas": [
+    "gta 5",
+    "secretos de gta 5",
+    "curiosidades gta 5",
+    "gta v",
+    "gta 6",
+    "grand theft auto",
+    "rockstar games",
+    "secretos gamer",
+    "teylor gamers"
+  ],
+  "comentario_fijado": "¿Michael, Franklin o Trevor? 👇 Y dime de qué juego quieres los próximos 5 secretos.",
+  "color": "#22c55e",
+  "tempo": 1.04,
+  "gancho": {
+    "texto_pantalla": "GTA 5 costó 265 millones de dólares",
+    "resaltar": [
+      "265"
+    ],
+    "promesa": "EL ÚLTIMO ES EL MEJOR 👀",
+    "tam": 108
+  },
+  "lineas": [
+    "GTA 5 costó doscientos sesenta y cinco millones de dólares.",
+    "Uno. Contando la publicidad, en dos mil trece fue el juego más caro de la historia.",
+    "Dos. En el mapa hay plantas escondidas que, si las comes, te convierten en un animal, como un perro o hasta un tiburón.",
+    "Tres. Salió en tres generaciones de PlayStation: la tres, la cuatro y la cinco.",
+    "Cuatro. Ya vendió más de doscientos millones de copias, y solo Minecraft ha vendido más.",
+    "Y cinco, el mejor: ganó mil millones de dólares en solo tres días, y ese récord duró trece años, hasta que GTA 6 lo rompió en un solo día.",
+    "¿Cuál no sabías? Comenta el número y sígueme."
+  ],
+  "guion_legible": [
+    "GTA 5 costó 265 millones de dólares.",
+    "Uno. Contando la publicidad, en 2013 fue el juego más caro de la historia.",
+    "Dos. En el mapa hay plantas escondidas que, si las comes, te convierten en un animal, como un perro o hasta un tiburón.",
+    "Tres. Salió en tres generaciones de PlayStation: la 3, la 4 y la 5.",
+    "Cuatro. Ya vendió más de 200 millones de copias, y solo Minecraft ha vendido más.",
+    "Y cinco, el mejor: ganó mil millones de dólares en solo tres días, y ese récord duró 13 años, hasta que GTA 6 lo rompió en un solo día.",
+    "¿Cuál no sabías? Comenta el número y sígueme."
+  ],
+  "correcciones": {
+    "playstation": "PlayStation",
+    "Playstation": "PlayStation",
+    "GTAV": "GTA 5",
+    "V": "5",
+    "VI": "6"
+  },
+  "resaltar": [
+    "gta",
+    "265",
+    "millones",
+    "publicidad",
+    "2013",
+    "caro",
+    "historia",
+    "generaciones",
+    "playstation",
+    "vendió",
+    "copias",
+    "minecraft",
+    "mil",
+    "días",
+    "récord",
+    "duró",
+    "años",
+    "rompió",
+    "día",
+    "mejor",
+    "sígueme",
+    "plantas",
+    "escondidas",
+    "animal",
+    "perro",
+    "tiburón",
+    "1000"
+  ],
+  "pausas": {
+    "entre_lineas": 0.32,
+    "dentro": 0.16,
+    "inicio": 0.04
+  },
+  "secretos": [
+    {
+      "titulo": "EL MÁS CARO",
+      "color": "#22c55e",
+      "imagen": "caro",
+      "pildoras": [
+        [
+          "Incluye la publicidad 📺",
+          "publicidad"
+        ],
+        [
+          "Septiembre de 2013 📅",
+          "2013"
+        ]
+      ],
+      "vis": {
+        "tipo": "insignia",
+        "palabra": "caro",
+        "texto": "💸 265 MILLONES"
+      },
+      "resumen": "GTA V costó unos 265 millones de dólares entre desarrollo y publicidad (dato publicado por The Scotsman en 2013), el juego más caro hecho hasta entonces; el récord anterior era Star Wars: The Old Republic (200 millones)",
+      "fuentes": [
+        "https://www.ibtimes.com/gta-5-costs-265-million-develop-market-making-it-most-expensive-video-game-ever-produced-report",
+        "https://www.latintimes.com/gta-5-costs-265-million-develop-and-market-making-grand-theft-auto-v-most-expensive-video-game-ever"
+      ]
+    },
+    {
+      "titulo": "PLANTA MÁGICA",
+      "color": "#f59e0b",
+      "imagen": "planta",
+      "pildoras": [
+        [
+          "Llegaron en PS4 🌵",
+          "plantas"
+        ],
+        [
+          "Perro, pájaro o tiburón 🦈",
+          "tiburón"
+        ]
+      ],
+      "vis": {
+        "tipo": "insignia",
+        "palabra": "animal",
+        "texto": "🌵 ➜ 🐕 🦈"
+      },
+      "resumen": "En la versión mejorada de GTA V (PS4, Xbox One y PC, 2014) hay plantas escondidas (peyote); al comerlas, el personaje se vuelve un animal por un rato: un perro, un pájaro o, bajo el agua, un tiburón",
+      "fuentes": [
+        "https://s.ign.com/wikis/gta-5/Peyote",
+        "https://gtagossip.com/blog/find-every-peyote-plant-in-gta-v/",
+        "https://gta.fandom.com/wiki/Peyote_Plants"
+      ]
+    },
+    {
+      "titulo": "TRES CONSOLAS",
+      "color": "#38bdf8",
+      "imagen": "consolas",
+      "pildoras": [
+        [
+          "PS3 en 2013 🎮",
+          "playstation"
+        ],
+        [
+          "PS5 en 2022 🚀",
+          "cinco"
+        ]
+      ],
+      "vis": {
+        "tipo": "insignia",
+        "palabra": "generaciones",
+        "texto": "🎮 PS3 · PS4 · PS5"
+      },
+      "resumen": "GTA V salió en PS3 y Xbox 360 (17 de septiembre de 2013), en PS4 y Xbox One (18 de noviembre de 2014) y en PS5 y Xbox Series (15 de marzo de 2022)",
+      "fuentes": [
+        "https://www.the-sun.com/lifestyle/tech-old/2915235/gta-5-ps5-xbox-series-x-release-date/",
+        "https://gamefaqs.gamespot.com/boards/264564-xbox-series-x/79884013",
+        "https://gtaforums.com/topic/975478-gta-online-coming-to-playstation-5-and-xbox-series-xs-march-2022/",
+        "https://guinnessworldrecords.de/world-records/105330-fastest-entertainment-property-to-gross-1-billion"
+      ]
+    },
+    {
+      "titulo": "200 MILLONES",
+      "color": "#a855f7",
+      "imagen": "ventas",
+      "pildoras": [
+        [
+          "Más de 215 millones 📊",
+          "vendió"
+        ],
+        [
+          "Minecraft va primero ⛏️",
+          "minecraft"
+        ]
+      ],
+      "vis": {
+        "tipo": "contador",
+        "palabra": "copias",
+        "desde": 0,
+        "hasta": 200,
+        "antes": "💿 +",
+        "despues": " MILLONES",
+        "dur": 0.8,
+        "ancho": 620
+      },
+      "resumen": "Take-Two informó más de 215 millones de copias de GTA V en mayo de 2025 y más de 220 millones en noviembre de 2025; es el segundo juego más vendido de la historia, detrás de Minecraft",
+      "fuentes": [
+        "https://gta6news.gg/how-many-copies-of-gta-5-have-been-sold-in-2025/",
+        "https://www.gamingamigos.com/post/take-two-q1-2026-earnings",
+        "https://www.gamingamigos.com/post/take-two-q2-fy26-results"
+      ]
+    },
+    {
+      "titulo": "RÉCORD DE 13 AÑOS",
+      "color": "#facc15",
+      "imagen": "record",
+      "pildoras": [
+        [
+          "Récord Guinness 2013 🏆",
+          "días"
+        ],
+        [
+          "GTA 6: noviembre 2026 🔥",
+          "rompió"
+        ]
+      ],
+      "vis": {
+        "tipo": "insignia",
+        "palabra": "duró",
+        "texto": "🏆 RÉCORD DE 13 AÑOS"
+      },
+      "flash": {
+        "palabra": "solo día",
+        "color": "#fde68a",
+        "fuerza": 0.45
+      },
+      "resumen": "Guinness: GTA V fue lo más rápido del entretenimiento en llegar a 1.000 millones de dólares (3 días, 20 de septiembre de 2013); GTA VI rompió ese récord en 1 día (19 de noviembre de 2026, unos 3.790 millones según Take-Two)",
+      "fuentes": [
+        "https://guinnessworldrecords.de/world-records/105330-fastest-entertainment-property-to-gross-1-billion",
+        "https://www.guinnessworldrecords.jp/world-records/105330-fastest-entertainment-property-to-gross-1-billion",
+        "https://indastreetsradio.com/news/gta-vi-earns-3-79-billion-in-one-day-biggest-entertainment-launch-ever-102",
+        "https://gofredericksburg.com/posts/gta-vi-just-made-379-billion-in-one-day-the-biggest-entertainment-launch-ever"
+      ]
+    }
+  ],
+  "imagenes": {
+    "hook": {
+      "prompt": "A sprawling sunny coastal city with palm trees and skyscrapers at golden hour seen from a hilltop, a fast sports car on a winding road in the foreground, cinematic, vivid colors, sharp focus",
+      "encuadre": {
+        "o": "50% 45%",
+        "s0": 1.04,
+        "s1": 1.12,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "caro": {
+      "prompt": "A gigantic pile of green dollar bills and stacks of gold coins overflowing on a black table, bright golden spotlight from above, close-up, rich and vivid, sharp focus",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "consolas": {
+      "prompt": "Three generic black video game consoles of different sizes standing side by side on a glossy shelf, blue neon backlight, no logos, product photo, sharp focus",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "ventas": {
+      "prompt": "A huge mountain of shiny video game discs and plastic game cases spilling across a warehouse floor, dramatic purple spotlights, sharp focus",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "record": {
+      "prompt": "A shining golden trophy on a podium with fireworks exploding over a night city skyline, gold confetti, cinematic, sharp focus",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "planta": {
+      "prompt": "Close-up of a single small glowing green cactus plant in the desert at night, magical sparkles rising from it, purple sky, dreamlike, sharp focus",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    }
+  }
+}

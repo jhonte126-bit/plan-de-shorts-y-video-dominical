@@ -1,0 +1,419 @@
+{
+ "numero": 37,
+ "slug": "gta_6_portal",
+ "juego": "GTA 6",
+ "emoji": "🌀",
+ "retro": false,
+ "parte_2": true,
+ "correcciones": {
+  "Lucy": "Loosy"
+ },
+ "imagenes": {},
+ "formato": "profundo",
+ "archivo": "teylor_gta_6_portal_2002.mp4",
+ "etiqueta": "3 SECRETOS DE GTA 6",
+ "titulo": "El secreto de GTA 6 que te lleva al año 2002 🌀",
+ "descripcion": "En el edificio Haymarket de Ocean Beach, de noche, un globo rojo junto a un ascensor dañado avisa de un susto: un payaso asesino, homenaje a It de Stephen King. Si te quedas en mar abierto, un perro en moto de agua te rescata; todo apunta a Loosy, una golden de Florida que se hizo viral, aunque Rockstar no lo ha confirmado. Y un portal te lleva al Vice City de 2002: hay que visitar 12 subestaciones en orden y sin viaje rápido, y sales con la camisa de Tommy Vercetti. ¿Cuál no sabías? Comenta el número 👇 #gta6 #gtavi #vicecity #shorts #gaming",
+ "etiquetas": [
+  "gta 6",
+  "gta 6 secretos",
+  "secretos de gta 6",
+  "portal gta 6",
+  "gta 6 vice city portal",
+  "tommy vercetti",
+  "gta 6 easter eggs",
+  "payaso gta 6",
+  "secretos gamer",
+  "teylor gamers"
+ ],
+ "comentario_fijado": "¿Jugaste el Vice City original en PlayStation 2? 🌴👇 Dime qué secreto de GTA 6 quieres que investigue.",
+ "color": "#a855f7",
+ "tempo": 1.08,
+ "gancho": {
+  "texto_pantalla": "GTA 6 esconde un portal al año 2002",
+  "resaltar": [
+   "portal",
+   "2002"
+  ],
+  "promesa": "EL PORTAL ES EL 3 🌀",
+  "tam": 108,
+  "secuencia": {
+   "carpeta": "img/hook_seq",
+   "n": 92,
+   "brillo": 1.06
+  },
+  "sonidos": [
+   [
+    0.0,
+    "rayo",
+    0.7
+   ],
+   [
+    0.75,
+    "rayo",
+    0.6
+   ],
+   [
+    1.25,
+    "portal",
+    1
+   ],
+   [
+    1.76,
+    "retro",
+    0.7
+   ]
+  ]
+ },
+ "lineas": [
+  "GTA seis esconde un portal al dos mil dos.",
+  "Uno. En un edificio de Ocean Beach, de noche, hay un globo rojo junto a un ascensor dañado. Si te subes al de al lado, se apaga la luz y aparece un payaso asesino. Es un homenaje a It, de Stephen King. Si ves el globo, piénsalo dos veces.",
+  "Dos. Si te quedas botado en mar abierto, espera unos minutos. Llega un perro en moto de agua y te lleva a una isla escondida. Todo apunta a que es Loosy, una perra de Florida que se hizo viral por lo mismo. Rockstar no lo ha confirmado.",
+  "Y tres, el mejor: el portal. Tienes que visitar doce subestaciones eléctricas, en orden y sin viaje rápido. Sus letras forman un truco del Vice City original. Al cruzar, todo se ve como en la PlayStation dos. Y sales de ahí con la camisa de Tommy Vercetti.",
+  "¿Cuál no sabías? Comenta el número y sígueme."
+ ],
+ "guion_legible": [
+  "GTA 6 esconde un portal al 2002.",
+  "Uno. En un edificio de Ocean Beach, de noche, hay un globo rojo junto a un ascensor dañado. Si te subes al de al lado, se apaga la luz y aparece un payaso asesino. Es un homenaje a It, de Stephen King. Si ves el globo, piénsalo dos veces.",
+  "Dos. Si te quedas botado en mar abierto, espera unos minutos. Llega un perro en moto de agua y te lleva a una isla escondida. Todo apunta a que es Loosy, una perra de Florida que se hizo viral por lo mismo. Rockstar no lo ha confirmado.",
+  "Y tres, el mejor: el portal. Tienes que visitar 12 subestaciones eléctricas, en orden y sin viaje rápido. Sus letras forman un truco del Vice City original. Al cruzar, todo se ve como en la PlayStation 2. Y sales de ahí con la camisa de Tommy Vercetti.",
+  "¿Cuál no sabías? Comenta el número y sígueme."
+ ],
+ "resaltar": [
+  "portal",
+  "2002",
+  "noche",
+  "globo",
+  "rojo",
+  "ascensor",
+  "apaga",
+  "payaso",
+  "asesino",
+  "king",
+  "mar",
+  "abierto",
+  "perro",
+  "moto",
+  "isla",
+  "loosy",
+  "florida",
+  "viral",
+  "12",
+  "orden",
+  "letras",
+  "truco",
+  "cruzar",
+  "playstation",
+  "camisa",
+  "vercetti"
+ ],
+ "pausas": {
+  "entre_lineas": 0.3,
+  "dentro": 0.15,
+  "inicio": 0.04
+ },
+ "secretos": [
+  {
+   "titulo": "EL GLOBO ROJO",
+   "color": "#ef4444",
+   "imagen": "payaso",
+   "pildoras": [
+    [
+     "Edificio Haymarket 🏢",
+     "edificio"
+    ]
+   ],
+   "vis": [
+    {
+     "tipo": "insignia",
+     "palabra": "payaso",
+     "texto": "🤡 ¡CORRE!"
+    },
+    {
+     "tipo": "insignia",
+     "palabra": "homenaje",
+     "texto": "📖 HOMENAJE A IT"
+    }
+   ],
+   "resumen": "En GTA 6, de noche, en el edificio Haymarket de Ocean Beach, un globo rojo junto a un ascensor dañado anuncia un susto: en el ascensor de al lado aparece un payaso asesino, homenaje a It de Stephen King",
+   "fuentes": [
+    "https://www.dexerto.com/wikis/gta-6/easter-eggs/pennywise-killer-clown-easter-egg/",
+    "https://www.dreadcentral.com/gaming/598700/gta-6-pennywise-clown-elevator/",
+    "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   ],
+   "secuencia": {
+    "carpeta": "img/payaso_seq",
+    "n": 410,
+    "accion": "abajo",
+    "brillo": 1.06
+   },
+   "sonidos": [
+    [
+     0.3,
+     "rayo",
+     0.25
+    ],
+    [
+     2.95,
+     "estira",
+     0.5
+    ],
+    [
+     4.5,
+     "niega",
+     0.6
+    ],
+    [
+     5.0,
+     "ascensor",
+     0.8
+    ],
+    [
+     6.94,
+     "apagon",
+     1
+    ],
+    [
+     7.2,
+     "rayo",
+     0.35
+    ],
+    [
+     7.77,
+     "susto",
+     0.7
+    ],
+    [
+     8.14,
+     "susto",
+     1
+    ],
+    [
+     8.95,
+     "papel",
+     0.8
+    ],
+    [
+     12.3,
+     "estira",
+     0.6
+    ],
+    [
+     12.95,
+     "globo",
+     1
+    ]
+   ]
+  },
+  {
+   "titulo": "EL PERRO RESCATISTA",
+   "color": "#22d3ee",
+   "imagen": "perro",
+   "pildoras": [
+    [
+     "Lejos de la costa 🌊",
+     "abierto"
+    ]
+   ],
+   "vis": [
+    {
+     "tipo": "insignia",
+     "palabra": "isla",
+     "texto": "🏝️ ISLA ESCONDIDA"
+    },
+    {
+     "tipo": "insignia",
+     "palabra": "confirmado",
+     "texto": "🤐 SIN CONFIRMAR"
+    }
+   ],
+   "resumen": "En GTA 6, si te quedas en mar abierto unos minutos, un perro en moto de agua te rescata y te lleva a una isla; todo apunta a Loosy, una golden retriever de Fort Lauderdale que se hizo viral, aunque Rockstar no lo ha confirmado",
+   "fuentes": [
+    "https://rockstarintel.com/gta-vis-jet-ski-dog-exclusive-interview-with-real-life-inspiration-owner/",
+    "https://earlygame.com/news/gaming/gta-6-jet-ski-dog-based-on-true-story",
+    "https://vicecitytimes.com/news/gta-6-easter-eggs-found-so-far/"
+   ],
+   "secuencia": {
+    "carpeta": "img/perro_seq",
+    "n": 389,
+    "accion": "abajo",
+    "brillo": 1.06
+   },
+   "sonidos": [
+    [
+     0.4,
+     "agua",
+     0.9
+    ],
+    [
+     3.2,
+     "lancha",
+     0.7
+    ],
+    [
+     4.25,
+     "ladrido",
+     0.8
+    ],
+    [
+     4.75,
+     "agua",
+     0.45
+    ],
+    [
+     5.1,
+     "lancha",
+     0.9
+    ],
+    [
+     6.82,
+     "idea",
+     0.35
+    ],
+    [
+     8.92,
+     "globo",
+     0.4
+    ],
+    [
+     10.45,
+     "ladrido",
+     0.6
+    ],
+    [
+     11.65,
+     "niega",
+     0.7
+    ]
+   ],
+   "clics": [
+    2.25,
+    2.37,
+    2.49,
+    2.61,
+    2.73,
+    2.85,
+    2.97,
+    3.09,
+    3.21,
+    9.5,
+    9.64,
+    9.78,
+    9.92,
+    10.06,
+    10.2
+   ]
+  },
+  {
+   "titulo": "EL PORTAL AL 2002",
+   "color": "#a855f7",
+   "imagen": "portal",
+   "pildoras": [
+    [
+     "12 paradas, en orden ⚡",
+     "visitar"
+    ]
+   ],
+   "vis": [
+    {
+     "tipo": "insignia",
+     "palabra": "truco",
+     "texto": "⌨️ LIFE IS PASSING ME BY"
+    },
+    {
+     "tipo": "insignia",
+     "palabra": "playstation",
+     "texto": "🎮 GRÁFICOS DE 2002"
+    },
+    {
+     "tipo": "insignia",
+     "palabra": "camisa",
+     "texto": "🌴 ¡DESBLOQUEADA!"
+    }
+   ],
+   "resumen": "GTA 6 tiene un portal al Vice City de 2002: hay que visitar 12 subestaciones en orden y sin viaje rápido; sus letras forman el truco LIFE IS PASSING ME BY del juego original; al cruzar se ve como en PS2 y se gana la camisa de Tommy Vercetti y una moto",
+   "fuentes": [
+    "https://www.videogameschronicle.com/guide/gta-6-vice-city-retro-easter-egg-walkthrough-rewards/",
+    "https://www.pushsquare.com/guides/gta-6-vice-city-easter-egg-walkthrough",
+    "https://dotesports.com/gta/news/gta-6-portal-vice-city-easter-egg-tommy-vercetti-time-travel"
+   ],
+   "secuencia": {
+    "carpeta": "img/portal_seq",
+    "n": 428,
+    "accion": "abajo",
+    "brillo": 1.06
+   },
+   "sonidos": [
+    [
+     0.45,
+     "rayo",
+     0.6
+    ],
+    [
+     1.38,
+     "portal",
+     1
+    ],
+    [
+     5.55,
+     "niega",
+     0.7
+    ],
+    [
+     6.38,
+     "retro",
+     0.5
+    ],
+    [
+     7.38,
+     "retro",
+     0.8
+    ],
+    [
+     8.9,
+     "rayo",
+     0.4
+    ],
+    [
+     9.4,
+     "portal",
+     1
+    ],
+    [
+     9.95,
+     "retro",
+     0.6
+    ],
+    [
+     11.5,
+     "portal",
+     0.5
+    ],
+    [
+     12.36,
+     "idea",
+     0.9
+    ],
+    [
+     12.95,
+     "motor",
+     0.6
+    ]
+   ],
+   "clics": [
+    2.75,
+    2.96,
+    3.18,
+    3.4,
+    3.61,
+    3.83,
+    4.04,
+    4.25,
+    4.47,
+    4.69,
+    4.9,
+    5.12
+   ]
+  }
+ ]
+}

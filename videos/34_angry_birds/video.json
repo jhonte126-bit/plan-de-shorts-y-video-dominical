@@ -1,0 +1,399 @@
+{
+ "numero": 34,
+ "slug": "angry_birds",
+ "juego": "Angry Birds",
+ "emoji": "🐦",
+ "retro": false,
+ "parte_2": false,
+ "correcciones": {},
+ "imagenes": {},
+ "archivo": "teylor_angry_birds_5_secretos.mp4",
+ "titulo": "5 secretos de Angry Birds que casi nadie conoce 🐦",
+ "descripcion": "En 2014, documentos filtrados por Edward Snowden citaban a Angry Birds como ejemplo de las apps de las que la NSA y su par británica buscaban sacar datos; Rovio negó haber colaborado. En 2012, el astronauta Don Pettit lanzó un peluche de Angry Birds dentro de la Estación Espacial con una cuerda elástica. Todo empezó con un dibujo de pájaros furiosos sin patas ni alas. En 2023, Rovio quitó el clásico de Google Play porque afectaba a sus otros juegos. Y uno de sus creadores supo que sería un éxito cuando su mamá quemó el pavo de Navidad por estar jugando. ¿Cuál no sabías? Comenta el número 👇 #angrybirds #secretosgamer #shorts #gaming",
+ "etiquetas": [
+  "angry birds",
+  "angry birds secretos",
+  "secretos de angry birds",
+  "rovio",
+  "angry birds clasico",
+  "curiosidades de angry birds",
+  "juegos de celular",
+  "secretos gamer",
+  "teylor gamers"
+ ],
+ "comentario_fijado": "¿Hasta qué nivel llegaste en Angry Birds? 🐦👇 Y dime qué juego de celular quieres que investigue.",
+ "color": "#f43f5e",
+ "tempo": 1.08,
+ "gancho": {
+  "texto_pantalla": "Unos espías querían tus datos de Angry Birds",
+  "resaltar": [
+   "espías"
+  ],
+  "promesa": "EL 5 ES DE NAVIDAD 🎄",
+  "tam": 104,
+  "secuencia": {
+   "carpeta": "img/hook_seq",
+   "n": 93,
+   "brillo": 1.1
+  },
+  "sonidos": [
+   [
+    0.2,
+    "resortera"
+   ],
+   [
+    0.62,
+    "madera",
+    1.2
+   ],
+   [
+    1.0,
+    "explosion",
+    0.35
+   ]
+  ]
+ },
+ "lineas": [
+  "Unos espías querían tus datos de Angry Birds.",
+  "Uno. En dos mil catorce, documentos filtrados mostraron que la NSA buscaba datos en apps como Angry Birds. Rovio negó haber ayudado.",
+  "Dos. Un astronauta lanzó un peluche de Angry Birds en la Estación Espacial, usando una cuerda elástica como resortera.",
+  "Tres. Todo empezó con un dibujo: pájaros furiosos sin patas ni alas. El juego lo inventaron después.",
+  "Cuatro. En dos mil veintitrés, quitaron el clásico de Google Play. Costaba un dólar y afectaba a sus otros juegos.",
+  "Y cinco, el mejor: la mamá del creador quemó el pavo de Navidad por estar jugando. Ahí él supo que sería un éxito.",
+  "¿Cuál no sabías? Comenta el número y sígueme."
+ ],
+ "resaltar": [
+  "espías",
+  "datos",
+  "2014",
+  "nsa",
+  "negó",
+  "astronauta",
+  "peluche",
+  "espacial",
+  "resortera",
+  "dibujo",
+  "furiosos",
+  "patas",
+  "alas",
+  "2023",
+  "quitaron",
+  "clásico",
+  "dólar",
+  "mamá",
+  "quemó",
+  "pavo",
+  "navidad",
+  "éxito"
+ ],
+ "pausas": {
+  "entre_lineas": 0.28,
+  "dentro": 0.14,
+  "inicio": 0.04
+ },
+ "secretos": [
+  {
+   "titulo": "ESPÍAS EN LAS APPS",
+   "color": "#ef4444",
+   "imagen": "espia",
+   "pildoras": [
+    [
+     "Documentos filtrados 📄",
+     "documentos"
+    ]
+   ],
+   "vis": [
+    {
+     "tipo": "insignia",
+     "palabra": "nsa",
+     "texto": "🕵️ BUSCABAN DATOS"
+    },
+    {
+     "tipo": "insignia",
+     "palabra": "negó",
+     "texto": "🙅 ROVIO LO NEGÓ"
+    }
+   ],
+   "resumen": "Documentos de Snowden publicados el 27 de enero de 2014 (Guardian, NYT, ProPublica) citaban a Angry Birds como ejemplo de app 'que filtra' datos que la NSA y el GCHQ buscaban aprovechar; Rovio negó haber colaborado",
+   "fuentes": [
+    "https://www.euronews.com/2014/01/28/spy-agencies-look-at-apps-like-angry-birds-for-user-data",
+    "https://www.washingtontimes.com/news/2014/jan/27/report-spies-use-smartphone-apps-to-track-people/",
+    "https://gamedeveloper.com/business/-i-angry-birds-i-rovio-we-have-not-colluded-with-the-nsa-"
+   ],
+   "secuencia": {
+    "carpeta": "img/espia_seq",
+    "n": 246,
+    "accion": "abajo",
+    "brillo": 1.1
+   },
+   "sonidos": [
+    [
+     0.9,
+     "papel"
+    ],
+    [
+     6.45,
+     "niega"
+    ]
+   ],
+   "clics": [
+    3.4,
+    3.56,
+    3.72,
+    3.88,
+    4.04,
+    4.2,
+    4.36,
+    4.52,
+    4.68,
+    4.84,
+    5.0,
+    5.16,
+    5.32,
+    5.48,
+    5.64,
+    5.8,
+    5.96,
+    6.12
+   ]
+  },
+  {
+   "titulo": "RESORTERA ESPACIAL",
+   "color": "#38bdf8",
+   "imagen": "espacio",
+   "pildoras": [
+    [
+     "Don Pettit, 2012 🚀",
+     "astronauta"
+    ]
+   ],
+   "vis": [
+    {
+     "tipo": "insignia",
+     "palabra": "estación",
+     "texto": "🛰️ ¡EN EL ESPACIO!"
+    }
+   ],
+   "resumen": "En marzo de 2012 el astronauta Don Pettit lanzó un peluche de Angry Birds dentro de la Estación Espacial Internacional usando una cuerda elástica como resortera, en un video para anunciar Angry Birds Space",
+   "fuentes": [
+    "https://space.com/14843-angry-birds-space-game-astronaut.html",
+    "https://www.collectspace.com/news/news-030812a.html",
+    "https://techcrunch.com/2012/03/08/rovio-goes-gravity-free-with-angry-birds-space-video/"
+   ],
+   "secuencia": {
+    "carpeta": "img/espacio_seq",
+    "n": 198,
+    "accion": "abajo",
+    "brillo": 1.1
+   },
+   "sonidos": [
+    [
+     0.5,
+     "estira"
+    ],
+    [
+     1.2,
+     "resortera"
+    ],
+    [
+     4.45,
+     "estira"
+    ],
+    [
+     5.25,
+     "resortera",
+     1.2
+    ]
+   ]
+  },
+  {
+   "titulo": "NACIÓ DE UN DIBUJO",
+   "color": "#f59e0b",
+   "imagen": "dibujo",
+   "pildoras": [],
+   "vis": [
+    {
+     "tipo": "insignia",
+     "palabra": "patas",
+     "texto": "✏️ SIN PATAS NI ALAS"
+    }
+   ],
+   "resumen": "Angry Birds nació en 2009 de una imagen de Jaakko Iisalo con pájaros enojados sin patas ni alas visibles; gustaron tanto que el juego se diseñó después, a partir de ellos",
+   "fuentes": [
+    "https://www.wired.com/story/how-rovio-made-angry-birds-a-winner/",
+    "https://en.wikipedia.org/wiki/Angry_Birds_(video_game)"
+   ],
+   "secuencia": {
+    "carpeta": "img/dibujo_seq",
+    "n": 192,
+    "accion": "abajo",
+    "brillo": 1.1
+   },
+   "sonidos": [
+    [
+     0.25,
+     "lapiz",
+     1.4
+    ],
+    [
+     0.8,
+     "lapiz",
+     1.4
+    ],
+    [
+     1.35,
+     "lapiz",
+     1.4
+    ],
+    [
+     2.15,
+     "lapiz"
+    ],
+    [
+     3.2,
+     "lapiz"
+    ],
+    [
+     4.4,
+     "idea",
+     0.8
+    ],
+    [
+     4.8,
+     "madera",
+     0.7
+    ],
+    [
+     5.75,
+     "resortera",
+     0.8
+    ]
+   ]
+  },
+  {
+   "titulo": "LO QUITARON",
+   "color": "#22c55e",
+   "imagen": "tienda",
+   "pildoras": [
+    [
+     "Febrero de 2023 📅",
+     "2023"
+    ]
+   ],
+   "vis": [
+    {
+     "tipo": "insignia",
+     "palabra": "dólar",
+     "texto": "💵 SOLO 1 DÓLAR"
+    }
+   ],
+   "resumen": "El 23 de febrero de 2023 Rovio quitó Rovio Classics: Angry Birds (1 dólar, sin anuncios ni compras) de Google Play por su 'impacto en el resto de sus juegos'",
+   "fuentes": [
+    "https://9to5google.com/2023/02/22/angry-birds-classic-android/",
+    "https://www.nme.com/news/gaming-news/angry-birds-to-be-delisted-because-its-still-too-popular-3402754",
+    "https://www.axios.com/2023/03/06/rovio-classics-angry-birds-delsting-return"
+   ],
+   "secuencia": {
+    "carpeta": "img/tienda_seq",
+    "n": 198,
+    "accion": "abajo",
+    "brillo": 1.1
+   },
+   "sonidos": [
+    [
+     1.95,
+     "cohete",
+     0.5
+    ],
+    [
+     3.95,
+     "moneda",
+     1.2
+    ],
+    [
+     4.85,
+     "moneda",
+     0.7
+    ],
+    [
+     5.15,
+     "moneda",
+     0.6
+    ],
+    [
+     5.45,
+     "moneda",
+     0.5
+    ]
+   ]
+  },
+  {
+   "titulo": "EL PAVO QUEMADO",
+   "color": "#facc15",
+   "imagen": "pavo",
+   "pildoras": [],
+   "vis": [
+    {
+     "tipo": "insignia",
+     "palabra": "quemó",
+     "texto": "🔥 ¡SE QUEMÓ EL PAVO!"
+    },
+    {
+     "tipo": "insignia",
+     "palabra": "supo",
+     "texto": "⭐ ¡ESTE ES!"
+    }
+   ],
+   "resumen": "Niklas Hed, de Rovio, contó a Wired que supo que Angry Birds sería un éxito cuando su mamá, que no jugaba a nada, quemó el pavo de Navidad distraída con el juego",
+   "fuentes": [
+    "https://www.wired.com/story/how-rovio-made-angry-birds-a-winner/",
+    "https://www.netflix.com/tudum/articles/angry-birds-game-movies-tv-show-franchise"
+   ],
+   "secuencia": {
+    "carpeta": "img/pavo_seq",
+    "n": 228,
+    "accion": "abajo",
+    "brillo": 1.1
+   },
+   "sonidos": [
+    [
+     0.1,
+     "cascabel"
+    ],
+    [
+     2.68,
+     "explosion",
+     0.8
+    ],
+    [
+     2.9,
+     "fuego"
+    ],
+    [
+     4.0,
+     "fuego",
+     0.8
+    ],
+    [
+     5.6,
+     "idea",
+     1.1
+    ],
+    [
+     6.3,
+     "cascabel",
+     1.2
+    ]
+   ]
+  }
+ ],
+ "guion_legible": [
+  "Unos espías querían tus datos de Angry Birds.",
+  "Uno. En 2014, documentos filtrados mostraron que la NSA buscaba datos en apps como Angry Birds. Rovio negó haber ayudado.",
+  "Dos. Un astronauta lanzó un peluche de Angry Birds en la Estación Espacial, usando una cuerda elástica como resortera.",
+  "Tres. Todo empezó con un dibujo: pájaros furiosos sin patas ni alas. El juego lo inventaron después.",
+  "Cuatro. En 2023, quitaron el clásico de Google Play. Costaba 1 dólar y afectaba a sus otros juegos.",
+  "Y cinco, el mejor: la mamá del creador quemó el pavo de Navidad por estar jugando. Ahí él supo que sería un éxito.",
+  "¿Cuál no sabías? Comenta el número y sígueme."
+ ]
+}

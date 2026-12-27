@@ -1,0 +1,468 @@
+{
+ "numero": 41,
+ "slug": "arbol_brookhaven",
+ "juego": "Brookhaven",
+ "emoji": "🌳",
+ "formato": "uno",
+ "archivo": "teylor_brookhaven_misterio_1.mp4",
+ "serie": {
+  "nombre": "MISTERIOS DE BROOKHAVEN",
+  "n": 1,
+  "rotulo": "SUSCRÍBETE para el #2"
+ },
+ "titulo": "Brookhaven: este árbol esconde un código 🌳",
+ "descripcion": "En el campamento de Brookhaven (Roblox) hay un árbol raro que apareció en julio de 2026. Si cuentas sus partes sale 4359: cuatro ramas, tres átomos, cinco raíces y nueve rocas. Ese código se escribe en la sala secreta de la Agencia, debajo de la planta nuclear (se entra con la tarjeta azul). No regala premios: enciende las pantallas y queda esperando otra clave, que los jugadores todavía no encuentran. ¿Qué crees que fabrican ahí? 👇 Misterios de Brookhaven #1. #roblox #brookhaven #shorts",
+ "etiquetas": [
+  "brookhaven",
+  "roblox",
+  "brookhaven rp",
+  "secretos de brookhaven",
+  "misterios de brookhaven",
+  "agencia brookhaven",
+  "codigo 4359 brookhaven",
+  "arbol brookhaven",
+  "planta nuclear brookhaven",
+  "secretos de roblox",
+  "roblox español",
+  "teylor gamers"
+ ],
+ "comentario_fijado": "¿Qué crees que fabrican ahí abajo? 👇🌳 El código es 4359 y necesitas la tarjeta azul para entrar. El lunes va el misterio #2.",
+ "color": "#7c3aed",
+ "musica": {
+  "estilo": "espacial",
+  "compases": 14,
+  "brillos": []
+ },
+ "resumen": "En el campamento de Brookhaven hay un árbol cuyas partes (4 ramas, 3 átomos, 5 raíces, 9 rocas) forman el código 4359, que enciende las pantallas de la sala de la Agencia bajo la planta nuclear y las deja esperando otra clave",
+ "fuentes": [
+  "https://solve.bhmystery.com/lore/quests/a28_boot_sequence/",
+  "https://www.youtube.com/watch?v=JHQM2CJx5f4"
+ ],
+ "resaltar": [
+  "brookhaven",
+  "árbol",
+  "código",
+  "campamento",
+  "cuatro",
+  "tres",
+  "cinco",
+  "nueve",
+  "secreta",
+  "planta",
+  "nuclear",
+  "sistema",
+  "producción",
+  "pausa",
+  "clave",
+  "jugadores"
+ ],
+ "retro": false,
+ "imagenes": {},
+ "correcciones": {},
+ "tempo": 1.14,
+ "gancho": {
+  "texto_pantalla": "Este árbol es un código",
+  "resaltar": [
+   "código"
+  ],
+  "promesa": "CUENTA SUS PARTES 👀",
+  "tam": 118,
+  "sonidos": [
+   [
+    0.02,
+    "portal",
+    0.5
+   ],
+   [
+    1.49,
+    "idea",
+    0.8
+   ],
+   [
+    1.5,
+    "globo",
+    0.5
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/hook_seq",
+   "n": 69,
+   "brillo": 1.06
+  }
+ },
+ "lineas": [
+  "Este árbol de Brookhaven esconde un código.",
+  "Está en el campamento. Cuenta sus partes: cuatro ramas, tres átomos, cinco raíces, nueve rocas.",
+  "Ahora baja a la sala secreta, debajo de la planta nuclear, y escribe: cuatro, tres, cinco, nueve.",
+  "Las pantallas se encienden: sistema en línea, producción en pausa, esperando la siguiente clave.",
+  "¿Producción de qué? No lo dice. Y los jugadores todavía no encuentran la clave que sigue.",
+  "¿Qué crees que es? El lunes va el número dos. Sígueme."
+ ],
+ "pausas": {
+  "entre_lineas": 0.18,
+  "dentro": 0.12,
+  "inicio": 0.04
+ },
+ "cierre": {
+  "pregunta": "¿QUÉ CREES<br><b>QUE ES?</b>",
+  "respuesta": "Comenta tu teoría 👇",
+  "tam": 112,
+  "motivo": "El lunes va el #2 🔔",
+  "bucle": true,
+  "sonidos": [
+   [
+    0.05,
+    "globo",
+    0.4
+   ],
+   [
+    0.2,
+    "globo",
+    0.4
+   ],
+   [
+    0.35,
+    "globo",
+    0.4
+   ],
+   [
+    1.5,
+    "moneda",
+    0.8
+   ],
+   [
+    1.52,
+    "globo",
+    0.6
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/cierre_seq",
+   "n": 98,
+   "brillo": 1.06
+  }
+ },
+ "secretos": [
+  {
+   "titulo": "CUENTA SUS PARTES",
+   "color": "#22c55e",
+   "imagen": "partes",
+   "pildoras": [
+    [
+     "En el campamento 🏕️",
+     "campamento"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.1,
+     "aire",
+     0.5
+    ],
+    [
+     2.0,
+     "globo",
+     0.35
+    ],
+    [
+     2.15,
+     "globo",
+     0.35
+    ],
+    [
+     2.3,
+     "globo",
+     0.35
+    ],
+    [
+     2.45,
+     "globo",
+     0.35
+    ],
+    [
+     2.72,
+     "moneda",
+     0.6
+    ],
+    [
+     2.94,
+     "idea",
+     0.3
+    ],
+    [
+     3.11,
+     "idea",
+     0.3
+    ],
+    [
+     3.28,
+     "idea",
+     0.3
+    ],
+    [
+     3.6,
+     "moneda",
+     0.6
+    ],
+    [
+     3.84,
+     "madera",
+     0.35
+    ],
+    [
+     3.97,
+     "madera",
+     0.35
+    ],
+    [
+     4.1,
+     "madera",
+     0.35
+    ],
+    [
+     4.23,
+     "madera",
+     0.35
+    ],
+    [
+     4.36,
+     "madera",
+     0.35
+    ],
+    [
+     4.56,
+     "moneda",
+     0.6
+    ],
+    [
+     4.86,
+     "bloque",
+     0.35
+    ],
+    [
+     4.93,
+     "bloque",
+     0.35
+    ],
+    [
+     5.0,
+     "bloque",
+     0.35
+    ],
+    [
+     5.07,
+     "bloque",
+     0.35
+    ],
+    [
+     5.14,
+     "bloque",
+     0.35
+    ],
+    [
+     5.21,
+     "bloque",
+     0.35
+    ],
+    [
+     5.28,
+     "bloque",
+     0.35
+    ],
+    [
+     5.35,
+     "bloque",
+     0.35
+    ],
+    [
+     5.42,
+     "bloque",
+     0.35
+    ],
+    [
+     5.52,
+     "moneda",
+     0.9
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/partes_seq",
+    "n": 179,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "ESCRIBE EL CÓDIGO",
+   "color": "#38bdf8",
+   "imagen": "teclado",
+   "pildoras": [
+    [
+     "Lleva la tarjeta azul 🟦",
+     "sala"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.42,
+     "ascensor",
+     0.8
+    ],
+    [
+     2.2,
+     "bloque",
+     0.5
+    ],
+    [
+     2.86,
+     "aire",
+     0.5
+    ],
+    [
+     3.55,
+     "idea",
+     0.2
+    ],
+    [
+     3.55,
+     "bloque",
+     0.7
+    ],
+    [
+     4.07,
+     "bloque",
+     0.7
+    ],
+    [
+     4.72,
+     "bloque",
+     0.7
+    ],
+    [
+     5.38,
+     "bloque",
+     0.8
+    ],
+    [
+     5.43,
+     "moneda",
+     0.9
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/teclado_seq",
+    "n": 185,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "SE ENCIENDE",
+   "color": "#4ade80",
+   "imagen": "pantallas",
+   "pildoras": [
+    [
+     "¡Funciona! ⚡",
+     "encienden"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.62,
+     "rayo",
+     0.5
+    ],
+    [
+     1.22,
+     "idea",
+     0.7
+    ],
+    [
+     2.12,
+     "apagon",
+     0.4
+    ],
+    [
+     2.14,
+     "globo",
+     0.4
+    ],
+    [
+     3.22,
+     "telefono",
+     0.6
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/pantallas_seq",
+    "n": 141,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "NADIE LO SABE",
+   "color": "#f43f5e",
+   "imagen": "fabrica",
+   "pildoras": [
+    [
+     "Falta otra clave 🔑",
+     "encuentran"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.02,
+     "bloque",
+     1.0
+    ],
+    [
+     0.62,
+     "bloque",
+     1.0
+    ],
+    [
+     1.18,
+     "rugido",
+     0.35
+    ],
+    [
+     2.5,
+     "fallo",
+     0.7
+    ],
+    [
+     3.02,
+     "fallo",
+     0.7
+    ],
+    [
+     3.46,
+     "fallo",
+     0.8
+    ]
+   ],
+   "clics": [
+    1.6,
+    1.7,
+    1.8,
+    1.9,
+    2.0,
+    2.1,
+    2.2,
+    2.3,
+    2.4
+   ],
+   "secuencia": {
+    "carpeta": "img/fabrica_seq",
+    "n": 120,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  }
+ ]
+}

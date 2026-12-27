@@ -1,0 +1,821 @@
+{
+ "numero": 101,
+ "slug": "20_secretos",
+ "juego": "Videojuegos",
+ "imagenes": {
+  "isla": {
+   "prompt": "A tropical battle island seen from above at sunset, small parachutes falling from the sky, palm trees, wooden crates, a glowing smartphone lying on the sand in the foreground, no people, vibrant colors",
+   "encuadre": {
+    "o": "50% 50%",
+    "s0": 1.0,
+    "s1": 1.1,
+    "ty0": 0,
+    "ty1": -20
+   }
+  },
+  "oof": {
+   "prompt": "An old beige computer from the year 2000 on a dark desk, glowing green screen, cartoon sound waves bursting out of its speakers, colorful toy building blocks scattered around, night, no text",
+   "encuadre": {
+    "o": "50% 50%",
+    "s0": 1.0,
+    "s1": 1.1,
+    "ty0": 0,
+    "ty1": -20
+   }
+  },
+  "balon": {
+   "prompt": "A glowing soccer ball on fire lying on the sand of a tropical battle island, golden sparks, palm trees, dramatic sunset sky, no people, cinematic",
+   "encuadre": {
+    "o": "50% 50%",
+    "s0": 1.0,
+    "s1": 1.1,
+    "ty0": 0,
+    "ty1": -20
+   }
+  },
+  "vaquero": {
+   "prompt": "An old wild west saloon interior at night, a cowboy hat resting on a wooden table next to a whiskey glass, a dusty bathtub in the corner, warm lantern light, flies in the air, no people",
+   "encuadre": {
+    "o": "50% 50%",
+    "s0": 1.0,
+    "s1": 1.1,
+    "ty0": 0,
+    "ty1": -20
+   }
+  },
+  "guion": {
+   "prompt": "A gigantic tower of paper script pages stacked on a wooden desk in a wild west town at golden sunset, pages flying in the wind, a desert road and wooden buildings in the background, no people",
+   "encuadre": {
+    "o": "50% 50%",
+    "s0": 1.0,
+    "s1": 1.1,
+    "ty0": 0,
+    "ty1": -20
+   }
+  },
+  "pizzeria": {
+   "prompt": "A dark abandoned 1980s pizza restaurant hallway at night, checkered floor, party hats and balloons on the floor, an old wall telephone hanging, a flickering ceiling light, eerie, no people, no characters",
+   "encuadre": {
+    "o": "50% 50%",
+    "s0": 1.0,
+    "s1": 1.1,
+    "ty0": 0,
+    "ty1": -20
+   }
+  },
+  "servidores": {
+   "prompt": "A dark data center full of server racks with flashing red error lights, Halloween pumpkins with candles on the floor, smoke, eerie atmosphere, no people",
+   "encuadre": {
+    "o": "50% 50%",
+    "s0": 1.0,
+    "s1": 1.1,
+    "ty0": 0,
+    "ty1": -20
+   }
+  },
+  "jardin": {
+   "prompt": "A magical glowing garden of colorful plants and giant fruits growing on a floating island at night, fireflies, stars, cute stylized 3D render, no people",
+   "encuadre": {
+    "o": "50% 50%",
+    "s0": 1.0,
+    "s1": 1.1,
+    "ty0": 0,
+    "ty1": -20
+   }
+  },
+  "outro_h": {
+   "prompt": "A cozy gamer room at night with neon purple and cyan lights, an empty gaming chair, a glowing monitor, game controllers on a desk, posters without text, no people",
+   "encuadre": {
+    "o": "50% 50%",
+    "s0": 1.0,
+    "s1": 1.1,
+    "ty0": 0,
+    "ty1": -20
+   }
+  }
+ },
+ "largo": true,
+ "color": "#ffd54f",
+ "tempo": 1.0,
+ "titulo": "20 secretos de videojuegos que casi nadie conoce",
+ "lineas": [
+  "Un episodio de Pokémon mandó a cientos de niños al hospital. Un agujero negro se tragó Fortnite entero. Y un youtuber caminó catorce años para llegar al borde del mundo de Minecraft. Estos son veinte secretos de videojuegos que casi nadie conoce, contados del veinte al uno. Algunos te van a sonar, pero la mayoría no. El número uno es el mejor, así que quédate hasta el final.",
+  "Número veinte. Brawl Stars antes se jugaba con el celular de pie. Su prueba empezó en Canadá en junio de dos mil diecisiete, y en esa época todo el juego era vertical, como un Short. En marzo de dos mil dieciocho, Supercell lo cambió a horizontal, y muchos jugadores se enojaron. Pero ese no fue su único cambio. Al principio ni siquiera se llamaba Brawl Stars. Su nombre en clave era Laser, y era un juego del espacio, con planetas entre los que viajabas. Supercell lo tuvo a prueba un año y medio, en pocos países, y no lo lanzó en todo el mundo hasta diciembre de dos mil dieciocho. Así que el Brawl Stars que juegas hoy pasó por muchas versiones antes de llegar a tu celular.",
+  "Número diecinueve. Algunos nombres de Pokémon esconden un juego de palabras. Ekans, la serpiente morada, es snake escrito al revés. Y snake significa serpiente en inglés. Su evolución, Arbok, es kobra al revés: cobra, pero con K. Por eso Arbok tiene un dibujo en el cuello, como la capucha abierta de una cobra. Y no son los únicos. Muchísimos nombres de Pokémon mezclan palabras. Bulbasaur, por ejemplo, junta bulb, que significa bulbo, con saurio, como en dinosaurio. La próxima vez que veas a estos dos, lee sus nombres de atrás hacia adelante.",
+  "Número dieciocho. En Clash Royale, el rey que se ríe de ti desespera a cualquiera. En junio de dos mil dieciséis, muchos jugadores pidieron un botón para silenciar esas burlas. Supercell respondió que nunca lo haría. Pero tres meses después, en septiembre de dos mil dieciséis, cambió de opinión y añadió la opción de silenciarlas. Y mientras tanto, el juego rompía récords. Clash Royale ganó más de mil millones de dólares en menos de un año, cinco veces más de lo que había ganado Clash of Clans en el mismo tiempo. Así que, si alguna vez silenciaste a un rival que no paraba de reírse, agradéceselo a los jugadores que insistieron.",
+  "Número diecisiete. Free Fire no lo creó Garena. Lo hizo un pequeño estudio de Vietnam, y Garena lo lanzó al mundo en dos mil diecisiete. Su gran idea fue pensar en los celulares sencillos. Las partidas duran unos diez minutos, y el juego corre hasta en teléfonos que no son caros. Por eso explotó en países donde no todos tienen un celular de alta gama. En dos mil diecinueve fue el juego de celular más descargado del mundo. Y en diciembre de dos mil veinte llegó un personaje muy especial: Chrono, que es nada menos que Cristiano Ronaldo. Así que, si juegas Free Fire en un celular sencillo, lo estás usando justo para lo que fue pensado.",
+  "Número dieciséis. El baile por defecto de Fortnite, el que todos tienen desde el principio, no lo inventó Epic Games. Viene de una serie de televisión llamada Scrubs. En un episodio, el personaje de Turk hace esos mismos pasos. Su actor, Donald Faison, vio el baile en Fortnite y dijo que se lo habían copiado. Así que cada vez que celebras una victoria con ese baile, estás repitiendo los pasos de Turk. Y no es el único caso: varios bailes de Fortnite salieron de videos y series, y algunas de las personas que los crearon llegaron a demandar a Epic.",
+  "Número quince. El famoso oof de Roblox, el sonido de cuando tu personaje se cae a pedazos, no se grabó para Roblox. Venía de un juego de computador del año dos mil llamado Messiah. Roblox lo usó durante muchos años, hasta que en julio de dos mil veintidós lo quitó por un problema con los derechos de ese sonido, y puso uno nuevo. A los jugadores no les gustó nada el cambio. Para muchos, ese sonido era parte de su infancia, y quitarlo se sintió como perder un pedazo de Roblox. En julio de dos mil veinticinco, casi tres años después, el oof volvió.",
+  "Número catorce. Si alguna vez compraste algo en Fortnite sin querer, este secreto te interesa. Epic Games tuvo que devolver doscientos cuarenta y cinco millones de dólares a jugadores de Fortnite. La Comisión Federal de Comercio de Estados Unidos dijo que el juego usaba trucos de diseño, con botones confusos, para que la gente comprara cosas sin querer. Y que cuando alguien reclamaba un cobro ante su banco, Epic podía bloquearle la cuenta. En dos mil veintitrés se cerró el caso, y Epic quedó obligada a pedir permiso claro antes de cobrar cualquier cosa. Los jugadores afectados pudieron pedir que les devolvieran su dinero.",
+  "Número trece. En Supercell, cancelar un juego es motivo de fiesta. Cuando un proyecto no funciona, el equipo lo celebra con champán, para brindar por lo que aprendió. La idea es que fallar rápido no es malo: es la forma de llegar a un juego que sí funcione. Mientras hacían Clash Royale, cancelaron otros nueve juegos. Y Clash Royale casi corre la misma suerte desde antes: nació de un prototipo llamado The Summoners, que Supercell había abandonado antes de lanzar Clash of Clans en dos mil doce. Años después lo sacaron del cajón, lo mezclaron con el mundo de Clash, y así nació Clash Royale.",
+  "Número doce. En Red Dead Redemption dos, Arthur Morgan cambia con el tiempo. Su barba y su pelo crecen en tiempo real mientras juegas, y puedes ir al barbero o afeitarte en el campamento. Si no te bañas, la gente del pueblo comenta tu olor. La carne que cargas en el caballo se pudre con el tiempo. Tu caballo también cambia: mientras más lo cuidas y lo acaricias, más confianza te tiene. Y los cuerpos de los animales se descomponen poco a poco con los días. Pocos juegos se han tomado tan en serio los detalles.",
+  "Número once. Hacer Red Dead Redemption dos fue un trabajo gigante. Salió ocho años después del primer Red Dead Redemption. Su guion tiene unas dos mil páginas, con más de quinientas mil líneas de diálogo. Para comparar, el guion de una película suele tener entre cien y ciento veinte páginas. Y valió la pena: cuando salió, en octubre de dos mil dieciocho, ganó setecientos veinticinco millones de dólares en solo tres días. Eso es más de lo que ganó Avengers: Infinity War en su primer fin de semana en todo el mundo.",
+  "Número diez. Hay una biblioteca dentro de Minecraft que guarda noticias prohibidas. La construyó la organización Reporteros Sin Fronteras en dos mil veinte. En algunos países, los sitios de noticias y las redes sociales están bloqueados o controlados, pero Minecraft no. Así que guardaron artículos de periodistas censurados en libros dentro del juego, de países como Rusia, Egipto, Arabia Saudita, México y Vietnam. Cualquiera puede entrar a ese mapa y leerlos. Es una forma muy creativa de usar un juego: no para ganar, sino para que la información llegue a quien la necesita. Y si ya vas por aquí, comenta cuál te ha sorprendido más hasta ahora.",
+  "Número nueve. En julio de dos mil diecinueve se jugó el primer Mundial de Fortnite, en el estadio Arthur Ashe de Nueva York, el mismo estadio del Abierto de tenis de Estados Unidos. Unos cuarenta millones de jugadores intentaron clasificar, y solo cien llegaron a la final individual. El campeón fue un chico de dieciséis años, Kyle Giersdorf, conocido como Bugha. Se llevó tres millones de dólares. Y lo consiguió jugando el mismo juego que millones de personas tienen gratis en su consola o su computador. Ese día, muchos entendieron que jugar videojuegos también podía ser una carrera.",
+  "Número ocho. Five Nights at Freddy's nació de un fracaso. Su creador, Scott Cawthon, había hecho un juego familiar sobre un castor. Pero la gente dijo que sus personajes parecían robots terroríficos. En vez de rendirse, usó esa crítica a su favor, e hizo un juego de miedo a propósito. Lo hizo él solo. Y él mismo es la voz del chico del teléfono, el que te habla al empezar cada noche. Años después, la película de Five Nights at Freddy's ganó ochenta millones de dólares en su primer fin de semana, aunque ese mismo día ya se podía ver en streaming.",
+  "Número siete. Microsoft no es dueña del final de Minecraft. Cuando derrotas al dragón del End, aparece un largo poema en la pantalla. Lo escribió el autor irlandés Julian Gough. Mojang le pagó por escribirlo, pero él nunca firmó el contrato que le quitaba los derechos. En dos mil catorce, Microsoft compró Minecraft por dos mil quinientos millones de dólares, y ese poema no venía en la compra. En dos mil veintidós, Gough lo liberó: ahora cualquiera puede usarlo gratis. La próxima vez que derrotes al dragón, lee ese poema con calma: tiene toda una historia detrás.",
+  "Número seis. En Halloween de dos mil veintiuno, Roblox se apagó. Del veintiocho al treinta y uno de octubre, nadie en el mundo pudo jugar. Fueron setenta y tres horas sin Roblox, más de tres días seguidos, justo en el fin de semana de Halloween. Para millones de jugadores fue un fin de semana entero sin su juego favorito. Después, Roblox publicó una explicación larga: el problema empezó en uno de sus sistemas internos, y desde ahí arrastró a todo lo demás.",
+  "Número cinco. Un juego que hizo un chico de dieciséis años superó a Fortnite. Se llama Grow a Garden, y es un juego de Roblox muy sencillo: siembras semillas, esperas a que crezcan y vendes lo que cosechas. No tiene combates ni disparos. En junio de dos mil veinticinco llegó a unos veintiún millones seiscientos mil jugadores al mismo tiempo, según Roblox. Eso es más que el récord de Fortnite, que es de unos quince millones. Un juego de jardinería, hecho por un adolescente, le ganó a uno de los juegos más grandes del mundo.",
+  "Número cuatro. La carta de Pokémon más cara de la historia se vendió en febrero de dos mil veintiséis por dieciséis millones cuatrocientos noventa y dos mil dólares. Es la Pikachu Illustrator. En mil novecientos noventa y ocho, en Japón, la revista CoroCoro hizo concursos de dibujo, y esta carta fue el premio para los ganadores. Por eso solo se repartieron treinta y nueve. La que se vendió era del youtuber Logan Paul, y la venta entró al libro Guinness como la carta coleccionable más cara vendida en una subasta.",
+  "Número tres. En octubre de dos mil diecinueve, Fortnite desapareció. Al final de la temporada, un cohete abrió grietas en el cielo, todo el mapa fue absorbido por un agujero negro, y la pantalla quedó negra. No había menú ni partidas: solo un agujero negro girando. Así estuvo más de treinta y seis horas, y millones de personas se quedaron mirándolo. Cuando volvió, había un mapa completamente nuevo: el Capítulo dos. Y unos meses después, en abril de dos mil veinte, Fortnite hizo otro evento histórico: más de doce millones de jugadores vieron al mismo tiempo un concierto de Travis Scott dentro del juego.",
+  "Número dos. En marzo de dos mil once, un youtuber llamado KurtJMac empezó a caminar en Minecraft hacia un lugar llamado las Far Lands, las Tierras Lejanas. Están a más de doce millones de bloques del centro del mapa, donde el terreno se rompe por un error del juego y aparecen paredes gigantes y huecos imposibles. Mojang arregló ese error, así que Kurt siguió jugando en una versión vieja para que las Far Lands siguieran existiendo. Fue avanzando video tras video, durante catorce años y medio. El cuatro de octubre de dos mil veinticinco, por fin llegó. Y en el camino juntó más de quinientos mil dólares para caridad.",
+  "Y el número uno. El dieciséis de diciembre de mil novecientos noventa y siete, en Japón, millones de niños veían un episodio nuevo del anime de Pokémon. En una escena, un ataque eléctrico de Pikachu hace que la pantalla parpadee muy rápido entre rojo y azul. Esos destellos provocaron convulsiones y malestar en muchos espectadores, y más de seiscientos niños terminaron en el hospital. El anime dejó de emitirse durante unos cuatro meses. Ese episodio nunca se volvió a pasar en ningún país. Y Porygon, el Pokémon que daba nombre al capítulo, nunca más tuvo un papel en el anime, aunque el ataque ni siquiera era suyo. Desde entonces, en Japón el anime empieza con un aviso: mira la tele con la luz encendida y lejos de la pantalla.",
+  "Esos fueron los veinte secretos. ¿Cuál no sabías? Comenta el número. Si aprendiste algo nuevo, dale like y suscríbete para más secretos gamer. Nos vemos en el próximo video."
+ ],
+ "pausas": {
+  "entre_lineas": 1.5,
+  "dentro": 0.3,
+  "inicio": 0.04
+ },
+ "correcciones": {
+  "Crono": "Chrono",
+  "Mohgan": "Mojang",
+  "agradáceselo": "agradéceselo",
+  "quedate": "quédate",
+  "computadora": "computador",
+  "vídeo": "video",
+  "vídeos": "videos",
+  "2500": "2.500",
+  "1000": "1.000",
+  "Tenis": "tenis",
+  "short": "Short"
+ },
+ "resaltar": [
+  "Pokémon",
+  "Fortnite",
+  "Minecraft",
+  "Roblox",
+  "Brawl",
+  "Clash",
+  "Supercell",
+  "Epic",
+  "Free",
+  "Red",
+  "Bugha",
+  "Porygon",
+  "Pikachu",
+  "nunca",
+  "millones",
+  "prohibidas",
+  "récord",
+  "gratis"
+ ],
+ "secretos": [
+  {
+   "n": 20,
+   "juego": "Brawl Stars",
+   "titulo": "Antes se jugaba en vertical",
+   "color": "#a855f7",
+   "imagen": "celulares",
+   "vis": {
+    "tipo": "tachar",
+    "palabra": "vertical",
+    "texto": "📱 VERTICAL",
+    "tachar_en": "horizontal"
+   },
+   "pildoras": [
+    [
+     "Prueba en Canadá, 2017 🇨🇦",
+     "Canadá"
+    ],
+    [
+     "Nombre en clave: Laser 🚀",
+     "clave"
+    ],
+    [
+     "Lanzamiento global: dic. 2018 🌍",
+     "diciembre"
+    ]
+   ],
+   "fuentes": [
+    "https://toucharcade.com/2018/03/13/brawl-stars-landscape-update-angers-community",
+    "https://supercell.com/en/news/brawl-stars-goes-global/7099/"
+   ]
+  },
+  {
+   "n": 19,
+   "juego": "Pokémon",
+   "titulo": "Nombres escritos al revés",
+   "color": "#eab308",
+   "imagen": "cobra",
+   "vis": {
+    "tipo": "insignia",
+    "palabra": "Snake",
+    "texto": "EKANS ↔ SNAKE"
+   },
+   "pildoras": [
+    [
+     "Arbok ↔ Kobra 🐍",
+     "evolución"
+    ],
+    [
+     "Bulbasaur = bulb + saurio 🌱",
+     "Bulbasaur"
+    ]
+   ],
+   "fuentes": [
+    "https://bulbapedia.bulbagarden.net/wiki/Ekans_(Pok%C3%A9mon)",
+    "https://pokemondb.net/etymology"
+   ]
+  },
+  {
+   "n": 18,
+   "juego": "Clash Royale",
+   "titulo": "El botón de silencio",
+   "color": "#3b82f6",
+   "imagen": "trono",
+   "vis": {
+    "tipo": "tachar",
+    "palabra": "nunca",
+    "texto": "🔇 «NUNCA»",
+    "tachar_en": "septiembre"
+   },
+   "pildoras": [
+    [
+     "Junio 2016: «nunca» 🙅",
+     "junio"
+    ],
+    [
+     "Septiembre 2016: ya se podía 🔇",
+     "septiembre"
+    ],
+    [
+     "+$1.000 M en menos de un año 💰",
+     "1.000"
+    ]
+   ],
+   "fuentes": [
+    "https://toucharcade.com/2016/09/19/clash-royale-update-adds-emote-mutenew-tournaments-cards-and-more/",
+    "https://www.pocketgamer.biz/clash-royale-grosses-1-billion-in-less-than-a-year"
+   ]
+  },
+  {
+   "n": 17,
+   "juego": "Free Fire",
+   "titulo": "Pensado para celulares sencillos",
+   "color": "#f97316",
+   "imagen": "isla",
+   "vis": {
+    "tipo": "contador",
+    "palabra": "10",
+    "desde": 0,
+    "hasta": 10,
+    "antes": "⏱️ ",
+    "despues": " MINUTOS",
+    "dur": 1.0
+   },
+   "pildoras": [
+    [
+     "Lo creó un estudio de Vietnam 🇻🇳",
+     "Vietnam"
+    ],
+    [
+     "El más descargado en 2019 📲",
+     "descargado"
+    ],
+    [
+     "Chrono = Cristiano Ronaldo ⚽",
+     "Cristiano"
+    ]
+   ],
+   "fuentes": [
+    "https://www.europeangaming.eu/portal/latest-news/2020/12/07/82998/cristiano-ronaldo-joins-the-garena-free-fire-universe/",
+    "https://www.thejakartapost.com/life/2019/12/17/free-fire-pubg-mobile-subway-surfers-most-downloaded-mobile-games-of-2019-report"
+   ]
+  },
+  {
+   "n": 16,
+   "juego": "Fortnite",
+   "titulo": "El baile salió de una serie",
+   "color": "#22d3ee",
+   "imagen": "baile",
+   "vis": {
+    "tipo": "insignia",
+    "palabra": "Scrubs",
+    "texto": "📺 SCRUBS"
+   },
+   "pildoras": [
+    [
+     "Turk hacía esos pasos 🕺",
+     "Turk"
+    ],
+    [
+     "Su actor lo notó 👀",
+     "Faison"
+    ],
+    [
+     "Otros bailes acabaron en juicio ⚖️",
+     "demandar"
+    ]
+   ],
+   "fuentes": [
+    "https://www.pcgamer.com/scrubs-actor-donald-faison-doesnt-seem-happy-that-fortnite-is-using-his-dance",
+    "https://www.gamespot.com/articles/scrubs-star-on-fortnite-using-his-dance-they-jacke/1100-6463351/"
+   ]
+  },
+  {
+   "n": 15,
+   "juego": "Roblox",
+   "titulo": "El «oof» no era de Roblox",
+   "color": "#ef4444",
+   "imagen": "oof",
+   "vis": {
+    "tipo": "insignia",
+    "palabra": "Messiah",
+    "texto": "🎮 MESSIAH (2000)"
+   },
+   "pildoras": [
+    [
+     "Lo quitaron en julio de 2022 ❌",
+     "2022"
+    ],
+    [
+     "Volvió en julio de 2025 ✅",
+     "2025"
+    ]
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Roblox_oof",
+    "https://www.windowscentral.com/gaming/surprise-the-iconic-roblox-oof-sound-is-back-the-beloved-meme-makes-a-comeback-so-good-it-hurts-after-three-years-of-licensing-issues"
+   ]
+  },
+  {
+   "n": 14,
+   "juego": "Fortnite",
+   "titulo": "Compras sin querer",
+   "color": "#10b981",
+   "imagen": "monedas",
+   "vis": {
+    "tipo": "contador",
+    "palabra": "245",
+    "desde": 0,
+    "hasta": 245,
+    "antes": "$",
+    "despues": " MILLONES",
+    "dur": 1.3
+   },
+   "pildoras": [
+    [
+     "Botones confusos 🔘",
+     "confusos"
+    ],
+    [
+     "Caso cerrado en 2023 ⚖️",
+     "2023"
+    ]
+   ],
+   "fuentes": [
+    "https://www.ftc.gov/news-events/news/press-releases/2023/09/ftc-announces-claims-process-fortnite-players-who-were-charged-unwanted-items",
+    "https://www.pbs.org/newshour/nation/fortnite-maker-epic-games-to-settle-ftc-case-pay-520-million-in-penalties-and-refunds"
+   ]
+  },
+  {
+   "n": 13,
+   "juego": "Supercell",
+   "titulo": "Cancelar un juego es fiesta",
+   "color": "#f59e0b",
+   "imagen": "champan",
+   "vis": {
+    "tipo": "contador",
+    "palabra": "nueve",
+    "desde": 0,
+    "hasta": 9,
+    "despues": " JUEGOS CANCELADOS",
+    "dur": 0.9
+   },
+   "pildoras": [
+    [
+     "Brindan con champán 🍾",
+     "champán"
+    ],
+    [
+     "Nació de The Summoners 📦",
+     "Summoners"
+    ]
+   ],
+   "fuentes": [
+    "https://supercell.com/en/news/learning-from-failures/",
+    "https://www.pocketgamer.biz/clash-royale-based-on-a-pre-clans-prototype"
+   ]
+  },
+  {
+   "n": 12,
+   "juego": "Red Dead Redemption 2",
+   "titulo": "Realismo extremo",
+   "color": "#dc2626",
+   "imagen": "vaquero",
+   "vis": {
+    "tipo": "insignia",
+    "palabra": "barba",
+    "texto": "🧔 BARBA EN TIEMPO REAL"
+   },
+   "pildoras": [
+    [
+     "Te dicen si hueles mal 👃",
+     "olor"
+    ],
+    [
+     "La carne se pudre 🥩",
+     "pudre"
+    ],
+    [
+     "Tu caballo te tiene más confianza 🐴",
+     "acaricias"
+    ]
+   ],
+   "fuentes": [
+    "https://www.gamesradar.com/red-dead-redemption-2-maximum-beard-mustache-hair-length",
+    "https://www.gamesradar.com/it-turns-out-corpses-actually-decompose-in-red-dead-redemption-2"
+   ]
+  },
+  {
+   "n": 11,
+   "juego": "Red Dead Redemption 2",
+   "titulo": "Un guion gigante",
+   "color": "#b91c1c",
+   "imagen": "guion",
+   "vis": {
+    "tipo": "contador",
+    "palabra": "2000",
+    "desde": 0,
+    "hasta": 2000,
+    "despues": " PÁGINAS",
+    "dur": 1.2
+   },
+   "pildoras": [
+    [
+     "+500.000 líneas de diálogo 🎙️",
+     "500.000"
+    ],
+    [
+     "$725 M en 3 días 💵",
+     "725"
+    ]
+   ],
+   "fuentes": [
+    "https://www.cnbc.com/2018/10/31/rockstars-red-dead-redemption-2-smashes-avengers-infinity-war.html",
+    "https://www.gamesradar.com/red-dead-redemption-2-has-a-60-hour-story-500000-lines-of-dialogue"
+   ]
+  },
+  {
+   "n": 10,
+   "juego": "Minecraft",
+   "titulo": "La biblioteca sin censura",
+   "color": "#22c55e",
+   "imagen": "biblioteca",
+   "vis": {
+    "tipo": "insignia",
+    "palabra": "Reporteros",
+    "texto": "📚 SIN CENSURA"
+   },
+   "pildoras": [
+    [
+     "Reporteros Sin Fronteras, 2020 📰",
+     "2020"
+    ],
+    [
+     "Noticias de 5 países 🌍",
+     "Rusia"
+    ],
+    [
+     "Comenta cuál te sorprendió 👇",
+     "comenta"
+    ]
+   ],
+   "fuentes": [
+    "https://rsf.org/en/news/rsf-opens-uncensored-library-digital-home-press-freedom-within-global-computer-game",
+    "https://www.minecraft.net/en-us/article/uncensored-library"
+   ]
+  },
+  {
+   "n": 9,
+   "juego": "Fortnite",
+   "titulo": "El primer Mundial",
+   "color": "#eab308",
+   "imagen": "trofeo",
+   "vis": {
+    "tipo": "contador",
+    "palabra": "llevó",
+    "desde": 0,
+    "hasta": 3000000,
+    "antes": "$",
+    "dur": 1.4
+   },
+   "pildoras": [
+    [
+     "Estadio Arthur Ashe, Nueva York 🏟️",
+     "Ashe"
+    ],
+    [
+     "40 millones intentaron clasificar 🎮",
+     "40"
+    ],
+    [
+     "Bugha tenía 16 años 🏆",
+     "Bugha"
+    ]
+   ],
+   "fuentes": [
+    "https://www.espn.com/gaming/story/_/page/FortWC_0428a",
+    "https://www.nbcnews.com/business/business-news/pennsylvania-teenager-wins-3m-fortnite-world-cup-n1035641"
+   ]
+  },
+  {
+   "n": 8,
+   "juego": "Five Nights at Freddy's",
+   "titulo": "Nació de un fracaso",
+   "color": "#ca8a04",
+   "imagen": "pizzeria",
+   "vis": {
+    "tipo": "insignia",
+    "palabra": "castor",
+    "texto": "🦫 UN JUEGO FAMILIAR"
+   },
+   "pildoras": [
+    [
+     "Lo hizo él solo 👤",
+     "solo"
+    ],
+    [
+     "Él es la voz del teléfono 📞",
+     "teléfono"
+    ],
+    [
+     "Película: $80 M en su estreno 🎬",
+     "80"
+    ]
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Scott_Cawthon",
+    "https://www.cnbc.com/2023/10/30/five-nights-at-freddys-dominates-halloween-box-office.html"
+   ]
+  },
+  {
+   "n": 7,
+   "juego": "Minecraft",
+   "titulo": "El poema del final",
+   "color": "#16a34a",
+   "imagen": "poema",
+   "vis": {
+    "tipo": "contador",
+    "palabra": "compró",
+    "desde": 0,
+    "hasta": 2500,
+    "antes": "$",
+    "despues": " MILLONES",
+    "dur": 1.3
+   },
+   "pildoras": [
+    [
+     "Lo escribió Julian Gough ✍️",
+     "Julian"
+    ],
+    [
+     "Nunca firmó el contrato 📝",
+     "firmó"
+    ],
+    [
+     "En 2022 lo regaló a todos 🎁",
+     "liberó"
+    ]
+   ],
+   "fuentes": [
+    "https://www.irishtimes.com/culture/2022/12/08/im-hurt-why-irish-writer-julian-gough-is-liberating-the-minecraft-ending-he-wrote/",
+    "https://news.microsoft.com/2014/09/15/minecraft-to-join-microsoft/"
+   ]
+  },
+  {
+   "n": 6,
+   "juego": "Roblox",
+   "titulo": "73 horas apagado",
+   "color": "#ef4444",
+   "imagen": "servidores",
+   "vis": {
+    "tipo": "contador",
+    "palabra": "73",
+    "desde": 0,
+    "hasta": 73,
+    "despues": " HORAS",
+    "dur": 1.2
+   },
+   "pildoras": [
+    [
+     "Del 28 al 31 de octubre de 2021 🎃",
+     "28"
+    ],
+    [
+     "Falló un sistema interno ⚙️",
+     "internos"
+    ]
+   ],
+   "fuentes": [
+    "https://about.roblox.com/newsroom/2022/01/roblox-return-to-service-10-28-10-31-2021",
+    "https://www.datacenterdynamics.com/en/news/roblox-adds-data-center-after-73-hour-outage"
+   ]
+  },
+  {
+   "n": 5,
+   "juego": "Roblox",
+   "titulo": "Un jardín le ganó a Fortnite",
+   "color": "#84cc16",
+   "imagen": "jardin",
+   "vis": {
+    "tipo": "contador",
+    "palabra": "21",
+    "desde": 0,
+    "hasta": 21600000,
+    "despues": " JUGADORES",
+    "dur": 1.5
+   },
+   "pildoras": [
+    [
+     "Lo hizo un chico de 16 años 🧑",
+     "16"
+    ],
+    [
+     "Récord de Fortnite: unos 15 M 📉",
+     "15"
+    ]
+   ],
+   "fuentes": [
+    "https://fortune.com/2025/07/30/roblox-video-game-grow-a-garden-viral-summer-hit",
+    "https://www.nbcnewyork.com/entertainment/entertainment-news/virtual-gardens-viral-roblox-game-created-teenager/6354336"
+   ]
+  },
+  {
+   "n": 4,
+   "juego": "Pokémon",
+   "titulo": "La carta más cara",
+   "color": "#facc15",
+   "imagen": "subasta",
+   "vis": {
+    "tipo": "contador",
+    "palabra": "16",
+    "desde": 0,
+    "hasta": 16492000,
+    "antes": "$",
+    "dur": 1.5
+   },
+   "pildoras": [
+    [
+     "Pikachu Illustrator 🎨",
+     "Illustrator"
+    ],
+    [
+     "Solo hay 39 oficiales 🃏",
+     "39"
+    ],
+    [
+     "Récord Guinness 🏆",
+     "Guinness"
+    ]
+   ],
+   "fuentes": [
+    "https://www.guinnessworldrecords.com/news/2026/2/logan-pauls-rare-pokemon-card-becomes-most-expensive-ever-sold-in-record-setting-auction",
+    "https://bulbapedia.bulbagarden.net/wiki/Pikachu_Illustrator"
+   ]
+  },
+  {
+   "n": 3,
+   "juego": "Fortnite",
+   "titulo": "El agujero negro",
+   "color": "#6366f1",
+   "imagen": "agujero",
+   "imagen2": {
+    "img": "concierto",
+    "palabra": "abril"
+   },
+   "vis": {
+    "tipo": "contador",
+    "palabra": "36",
+    "desde": 0,
+    "hasta": 36,
+    "antes": "+",
+    "despues": " HORAS SIN JUEGO",
+    "dur": 1.2
+   },
+   "pildoras": [
+    [
+     "Octubre de 2019 🕳️",
+     "2019"
+    ],
+    [
+     "Capítulo 2: mapa nuevo 🗺️",
+     "capítulo"
+    ],
+    [
+     "Travis Scott: +12 M a la vez 🎤",
+     "12"
+    ]
+   ],
+   "fuentes": [
+    "https://www.npr.org/2019/10/15/770318763/fortnite-unveils-new-chapter-after-two-day-black-hole-shutdown",
+    "https://www.npr.org/sections/coronavirus-live-updates/2020/04/24/843631981/travis-scotts-fortnite-event-draws-record-audience"
+   ]
+  },
+  {
+   "n": 2,
+   "juego": "Minecraft",
+   "titulo": "Un viaje de 14 años",
+   "color": "#10b981",
+   "imagen": "viaje",
+   "vis": {
+    "tipo": "contador",
+    "palabra": "12",
+    "desde": 0,
+    "hasta": 12000000,
+    "despues": " BLOQUES",
+    "dur": 1.4
+   },
+   "flash": {
+    "palabra": "por fin",
+    "color": "#ffffff",
+    "fuerza": 0.35
+   },
+   "pildoras": [
+    [
+     "Empezó en marzo de 2011 🚶",
+     "2011"
+    ],
+    [
+     "Llegó el 4 de octubre de 2025 🏁",
+     "por fin"
+    ],
+    [
+     "+$500.000 para caridad 💚",
+     "caridad"
+    ]
+   ],
+   "fuentes": [
+    "https://www.gamesradar.com/games/minecraft/after-14-and-a-half-years-and-over-usd500k-raised-for-charity-minecraft-youtuber-kurtjmac-finally-reaches-the-far-lands",
+    "https://www.pcgamer.com/games/survival-crafting/it-took-14-years-for-a-streamer-to-walk-to-the-far-lands-in-minecraft-but-his-long-journey-is-finally-over"
+   ]
+  },
+  {
+   "n": 1,
+   "juego": "Pokémon",
+   "titulo": "El episodio prohibido",
+   "color": "#e11d48",
+   "imagen": "tele",
+   "vis": {
+    "tipo": "insignia",
+    "palabra": "600",
+    "texto": "🏥 +600 NIÑOS AL HOSPITAL"
+   },
+   "pildoras": [
+    [
+     "16 de diciembre de 1997 📺",
+     "1997"
+    ],
+    [
+     "4 meses sin anime ⏸️",
+     "meses"
+    ],
+    [
+     "Nunca se volvió a emitir 🚫",
+     "ningún"
+    ]
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Denn%C5%8D_Senshi_Porygon",
+    "https://kotaku.com/the-banned-pokemon-episode-that-gave-children-seizures-5757570"
+   ]
+  }
+ ],
+ "intro": {
+  "montaje": [
+   [
+    "tele",
+    "Pokémon"
+   ],
+   [
+    "agujero",
+    "agujero"
+   ],
+   [
+    "viaje",
+    "youtuber"
+   ]
+  ],
+  "titulo_en": "Estos"
+ },
+ "descripcion": "20 secretos de videojuegos que casi nadie conoce, contados del 20 al 1: el episodio de Pokémon que mandó a cientos de niños al hospital, el agujero negro que se tragó Fortnite, el youtuber que caminó 14 años en Minecraft, la carta de Pokémon más cara de la historia y mucho más. Free Fire, Roblox, Clash Royale, Brawl Stars, Red Dead Redemption 2 y Five Nights at Freddy's también tienen los suyos.\n\n¿Cuál no sabías? Comenta el número 👇 y suscríbete para más secretos gamer 🎮\n\n⏱️ Capítulos\n0:00 Intro\n0:21 #20 Brawl Stars: Antes se jugaba en vertical\n1:00 #19 Pokémon: Nombres escritos al revés\n1:36 #18 Clash Royale: El botón de silencio\n2:14 #17 Free Fire: Pensado para celulares sencillos\n2:50 #16 Fortnite: El baile salió de una serie\n3:22 #15 Roblox: El «oof» no era de Roblox\n3:57 #14 Fortnite: Compras sin querer\n4:31 #13 Supercell: Cancelar un juego es fiesta\n5:07 #12 Red Dead Redemption 2: Realismo extremo\n5:37 #11 Red Dead Redemption 2: Un guion gigante\n6:08 #10 Minecraft: La biblioteca sin censura\n6:48 #9 Fortnite: El primer Mundial\n7:22 #8 Five Nights at Freddy's: Nació de un fracaso\n7:55 #7 Minecraft: El poema del final\n8:29 #6 Roblox: 73 horas apagado\n8:58 #5 Roblox: Un jardín le ganó a Fortnite\n9:30 #4 Pokémon: La carta más cara\n10:00 #3 Fortnite: El agujero negro\n10:37 #2 Minecraft: Un viaje de 14 años\n11:14 #1 Pokémon: El episodio prohibido\n11:59 ¿Cuál no sabías?\n\nImágenes ilustrativas creadas con IA. Voz generada con IA.\n\n📚 Fuentes (una por secreto)\n#20: https://toucharcade.com/2018/03/13/brawl-stars-landscape-update-angers-community\n#19: https://bulbapedia.bulbagarden.net/wiki/Ekans_(Pok%C3%A9mon)\n#18: https://toucharcade.com/2016/09/19/clash-royale-update-adds-emote-mutenew-tournaments-cards-and-more/\n#17: https://www.europeangaming.eu/portal/latest-news/2020/12/07/82998/cristiano-ronaldo-joins-the-garena-free-fire-universe/\n#16: https://www.pcgamer.com/scrubs-actor-donald-faison-doesnt-seem-happy-that-fortnite-is-using-his-dance\n#15: https://en.wikipedia.org/wiki/Roblox_oof\n#14: https://www.ftc.gov/news-events/news/press-releases/2023/09/ftc-announces-claims-process-fortnite-players-who-were-charged-unwanted-items\n#13: https://supercell.com/en/news/learning-from-failures/\n#12: https://www.gamesradar.com/red-dead-redemption-2-maximum-beard-mustache-hair-length\n#11: https://www.cnbc.com/2018/10/31/rockstars-red-dead-redemption-2-smashes-avengers-infinity-war.html\n#10: https://rsf.org/en/news/rsf-opens-uncensored-library-digital-home-press-freedom-within-global-computer-game\n#9: https://www.espn.com/gaming/story/_/page/FortWC_0428a\n#8: https://en.wikipedia.org/wiki/Scott_Cawthon\n#7: https://www.irishtimes.com/culture/2022/12/08/im-hurt-why-irish-writer-julian-gough-is-liberating-the-minecraft-ending-he-wrote/\n#6: https://about.roblox.com/newsroom/2022/01/roblox-return-to-service-10-28-10-31-2021\n#5: https://fortune.com/2025/07/30/roblox-video-game-grow-a-garden-viral-summer-hit\n#4: https://www.guinnessworldrecords.com/news/2026/2/logan-pauls-rare-pokemon-card-becomes-most-expensive-ever-sold-in-record-setting-auction\n#3: https://www.npr.org/2019/10/15/770318763/fortnite-unveils-new-chapter-after-two-day-black-hole-shutdown\n#2: https://www.gamesradar.com/games/minecraft/after-14-and-a-half-years-and-over-usd500k-raised-for-charity-minecraft-youtuber-kurtjmac-finally-reaches-the-far-lands\n#1: https://en.wikipedia.org/wiki/Denn%C5%8D_Senshi_Porygon\n\n#secretosgamer #videojuegos #curiosidades #gaming #fortnite #minecraft #pokemon #roblox",
+ "etiquetas": [
+  "secretos de videojuegos",
+  "curiosidades de videojuegos",
+  "secretos gamer",
+  "datos curiosos videojuegos",
+  "fortnite",
+  "minecraft",
+  "pokemon",
+  "roblox",
+  "free fire",
+  "clash royale",
+  "brawl stars",
+  "red dead redemption 2",
+  "five nights at freddy's",
+  "teylor gamers",
+  "top 20 videojuegos"
+ ],
+ "comentario_fijado": "¿Cuál no sabías? Comenta el número 👇 Yo me quedo con el #2, el viaje de 14 años. ¿De qué juego quieres el próximo video largo?"
+}

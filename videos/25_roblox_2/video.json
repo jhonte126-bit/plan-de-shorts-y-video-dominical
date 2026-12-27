@@ -1,0 +1,303 @@
+{
+  "numero": 25,
+  "slug": "roblox_2",
+  "juego": "Roblox",
+  "emoji": "🧱",
+  "retro": false,
+  "parte_2": true,
+  "titulo": "5 secretos nuevos de Roblox que casi nadie conoce 🧱",
+  "descripcion": "Steal a Brainrot rompió el récord de jugadores a la vez, Roblox es 3 años más viejo que Minecraft, el concierto de Lil Nas X en Roblox sumó 33 millones de visitas, Roblox les pagó 923 millones de dólares a sus creadores en 2024 y un chico pagó su universidad con Jailbreak. ¿Cuál no sabías? Comenta el número 👇 #roblox #secretosgamer #shorts #gaming",
+  "etiquetas": [
+    "roblox",
+    "secretos de roblox",
+    "curiosidades roblox",
+    "steal a brainrot",
+    "roblox jailbreak",
+    "roblox vs minecraft",
+    "roblox lil nas x",
+    "secretos gamer",
+    "teylor gamers"
+  ],
+  "comentario_fijado": "¿Cuál es tu juego favorito de Roblox? 👇 Y dime de qué juego quieres los próximos 5 secretos.",
+  "color": "#3b82f6",
+  "tempo": 1.04,
+  "gancho": {
+    "texto_pantalla": "Steal a Brainrot rompió el récord de jugadores",
+    "resaltar": [
+      "récord"
+    ],
+    "promesa": "EL ÚLTIMO ES EL MEJOR 👀",
+    "tam": 104
+  },
+  "lineas": [
+    "Steal a Brainrot rompió el récord de jugadores.",
+    "Uno. En octubre de dos mil veinticinco juntó veinticinco millones de personas a la vez, más que cualquier juego.",
+    "Dos. Roblox salió en dos mil seis, así que es tres años más viejo que Minecraft, que salió en dos mil nueve.",
+    "Tres. Lil Nas X dio un concierto dentro de Roblox, y en un fin de semana sumó treinta y tres millones de visitas.",
+    "Cuatro. En dos mil veinticuatro Roblox les pagó novecientos veintitrés millones de dólares a quienes crean sus juegos.",
+    "Y cinco, el mejor: un chico hizo Jailbreak cuando estaba en el colegio, y con lo que ganó pagó toda la universidad.",
+    "¿Cuál no sabías? Comenta el número y sígueme."
+  ],
+  "guion_legible": [
+    "Steal a Brainrot rompió el récord de jugadores.",
+    "Uno. En octubre de 2025 juntó 25 millones de personas a la vez, más que cualquier juego.",
+    "Dos. Roblox salió en 2006, así que es tres años más viejo que Minecraft, que salió en 2009.",
+    "Tres. Lil Nas X dio un concierto dentro de Roblox, y en un fin de semana sumó 33 millones de visitas.",
+    "Cuatro. En 2024 Roblox les pagó 923 millones de dólares a quienes crean sus juegos.",
+    "Y cinco, el mejor: un chico hizo Jailbreak cuando estaba en el colegio, y con lo que ganó pagó toda la universidad.",
+    "¿Cuál no sabías? Comenta el número y sígueme."
+  ],
+  "correcciones": {
+    "Brain Rot": "Brainrot",
+    "brainrot": "Brainrot",
+    "Lil Nas": "Lil Nas",
+    "Jail Break": "Jailbreak",
+    "jailbreak": "Jailbreak",
+    "Robloxs": "Roblox",
+    "Estela": "Steal a",
+    "Stella": "Steal a"
+  },
+  "resaltar": [
+    "steal",
+    "brainrot",
+    "récord",
+    "jugadores",
+    "octubre",
+    "millones",
+    "vez",
+    "juego",
+    "roblox",
+    "lil",
+    "nas",
+    "concierto",
+    "semana",
+    "visitas",
+    "pagó",
+    "dólares",
+    "crean",
+    "jailbreak",
+    "colegio",
+    "ganó",
+    "universidad",
+    "mejor",
+    "sígueme",
+    "2006",
+    "viejo",
+    "minecraft",
+    "2009"
+  ],
+  "pausas": {
+    "entre_lineas": 0.32,
+    "dentro": 0.16,
+    "inicio": 0.04
+  },
+  "secretos": [
+    {
+      "titulo": "NUEVO RÉCORD",
+      "color": "#22c55e",
+      "imagen": "record",
+      "pildoras": [
+        [
+          "Octubre de 2025 📅",
+          "2025"
+        ],
+        [
+          "Superó a Grow a Garden 🌱",
+          "juego"
+        ]
+      ],
+      "vis": {
+        "tipo": "contador",
+        "palabra": "millones",
+        "desde": 0,
+        "hasta": 25,
+        "antes": "👥 ",
+        "despues": " MILLONES",
+        "dur": 0.8,
+        "ancho": 620
+      },
+      "resumen": "Steal a Brainrot llegó a unos 25,4 millones de jugadores a la vez el 7 de octubre de 2025, el pico más alto de cualquier juego, por encima del récord de Grow a Garden",
+      "fuentes": [
+        "https://www.pocketgamer.biz/robloxs-steal-a-brainrot-becomes-first-game-to-surpass-25m-concurrent-players",
+        "https://respawn.outlookindia.com/gaming/gaming-news/robloxs-steal-a-brainrot-breaks-all-time-player-record",
+        "https://insider-gaming.com/roblox-mindblowing-player-count-record-steal-a-brainrot/"
+      ]
+    },
+    {
+      "titulo": "MÁS VIEJO",
+      "color": "#f59e0b",
+      "imagen": "nombre",
+      "pildoras": [
+        [
+          "1 de septiembre de 2006 📅",
+          "2006"
+        ],
+        [
+          "Minecraft: mayo de 2009 ⛏️",
+          "2009"
+        ]
+      ],
+      "vis": {
+        "tipo": "insignia",
+        "palabra": "viejo",
+        "texto": "🧱 3 AÑOS ANTES"
+      },
+      "resumen": "Roblox salió el 1 de septiembre de 2006; Minecraft apareció por primera vez el 17 de mayo de 2009 (versión Classic), casi tres años después",
+      "fuentes": [
+        "https://en.wikipedia.org/wiki/Roblox",
+        "https://en.wikipedia.org/wiki/Minecraft",
+        "https://minecraft.wiki/w/Java_Edition_Classic"
+      ]
+    },
+    {
+      "titulo": "CONCIERTO",
+      "color": "#a855f7",
+      "imagen": "concierto",
+      "pildoras": [
+        [
+          "Noviembre de 2020 🎤",
+          "concierto"
+        ],
+        [
+          "Entrada gratis 🎟️",
+          "semana"
+        ]
+      ],
+      "vis": {
+        "tipo": "insignia",
+        "palabra": "visitas",
+        "texto": "🎶 33 MILLONES DE VISITAS"
+      },
+      "resumen": "El concierto virtual de Lil Nas X en Roblox (14 y 15 de noviembre de 2020, gratis) sumó más de 33 millones de visitas según Roblox",
+      "fuentes": [
+        "https://pcgamer.com/lil-nas-xs-roblox-concert-has-been-viewed-33-million-times",
+        "https://mobilesyrup.com/2020/11/16/lil-nas-xs-roblox-concert-attracted-33-million-views/",
+        "https://www.gamespot.com/articles/lil-nas-xs-concert-inside-roblox-was-a-huge-success/1100-6484509"
+      ]
+    },
+    {
+      "titulo": "LES PAGÓ",
+      "color": "#facc15",
+      "imagen": "dinero",
+      "pildoras": [
+        [
+          "25 % más que en 2023 📈",
+          "pagó"
+        ],
+        [
+          "Se cambia con DevEx 💱",
+          "juegos"
+        ]
+      ],
+      "vis": {
+        "tipo": "contador",
+        "palabra": "dólares",
+        "desde": 0,
+        "hasta": 923,
+        "antes": "💵 ",
+        "despues": " MILLONES",
+        "dur": 0.9,
+        "ancho": 640
+      },
+      "resumen": "En 2024 los creadores de Roblox ganaron 923 millones de dólares (programa Developer Exchange), un 25 % más que los 741 millones de 2023",
+      "fuentes": [
+        "https://about.roblox.com/newsroom/2025/03/unveiling-future-creation-native-3d-generation-collaborative-studio-tools-economy-expansion",
+        "https://www.statista.com/statistics/1376672/roblox-corporation-annual-developer-exchange-fees-2018-2022",
+        "https://www.tubefilter.com/2025/02/07/robloxs.latest.payout.to.creators.280.million/"
+      ]
+    },
+    {
+      "titulo": "CARRERA PAGADA",
+      "color": "#38bdf8",
+      "imagen": "jailbreak",
+      "pildoras": [
+        [
+          "Salió en 2017 🚓",
+          "jailbreak"
+        ],
+        [
+          "Universidad de Duke 🎓",
+          "universidad"
+        ]
+      ],
+      "vis": {
+        "tipo": "insignia",
+        "palabra": "ganó",
+        "texto": "🎓 UNIVERSIDAD PAGADA"
+      },
+      "flash": {
+        "palabra": "universidad",
+        "color": "#7dd3fc",
+        "fuerza": 0.45
+      },
+      "resumen": "Alex Balfanz creó Jailbreak (2017) con un amigo cuando estaba en el colegio; con lo que ganó pagó los cuatro años de la Universidad de Duke en pocos meses",
+      "fuentes": [
+        "https://www.cnbc.com/2019/09/23/college-student-video-game-creator-made-millions-from-jailbreak.html",
+        "https://dukechronicle.com/article/2018/12/how-the-jailbreak-computer-game-made-sophomore-alex-balfanz-millions",
+        "https://about.roblox.com/newsroom/2025/12/developers-highlight-the-real-world-impact-of-building-on-roblox-on-capitol-hill"
+      ]
+    }
+  ],
+  "imagenes": {
+    "hook": {
+      "prompt": "A huge colorful blocky toy-brick city plaza at night packed with thousands of tiny glowing lights like a stadium crowd, fireworks in the sky, voxel style",
+      "encuadre": {
+        "o": "50% 45%",
+        "s0": 1.04,
+        "s1": 1.12,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "record": {
+      "prompt": "A giant golden trophy made of colorful toy bricks on a stage, green spotlights and falling confetti, voxel style",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "nombre": {
+      "prompt": "An old 2000s beige desktop computer with a CRT monitor on a messy desk, the screen glowing with a simple blocky 3D landscape, dim nostalgic room",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "concierto": {
+      "prompt": "A huge virtual concert on a giant glowing stage made of toy bricks, bright purple and pink laser beams and spotlights, a big crowd of blocky toy figures with raised arms in the foreground, colorful, energetic, sharp focus",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "dinero": {
+      "prompt": "A tall pile of colorful toy bricks turning into stacks of dollar bills and gold coins, dramatic golden light",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "jailbreak": {
+      "prompt": "A blocky voxel-style police car with flashing red and blue lights speeding past a prison wall at night, wet road reflections",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    }
+  }
+}

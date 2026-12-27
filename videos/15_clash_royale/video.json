@@ -1,0 +1,288 @@
+{
+  "numero": 15,
+  "slug": "clash_royale",
+  "juego": "Clash Royale",
+  "emoji": "👑",
+  "retro": false,
+  "parte_2": false,
+  "titulo": "5 secretos de Clash Royale que casi nadie conoce 👑",
+  "descripcion": "Supercell dijo que nunca podrías silenciar al rey, Clash Royale nació de un juego abandonado, mientras lo hacían cancelaron otros 9 juegos, un egipcio ganó el Mundial dos años seguidos y el juego ganó mil millones de dólares en menos de un año. ¿Cuál no sabías? Comenta el número 👇 #clashroyale #secretosgamer #shorts #gaming",
+  "etiquetas": [
+    "clash royale",
+    "secretos de clash royale",
+    "curiosidades clash royale",
+    "supercell",
+    "rey riendo clash royale",
+    "mohamed light",
+    "mundial clash royale",
+    "secretos gamer",
+    "teylor gamers"
+  ],
+  "comentario_fijado": "¿Cuál fue tu primera carta favorita? 👇 Y dime de qué juego quieres los próximos 5 secretos.",
+  "color": "#2563eb",
+  "tempo": 1.04,
+  "gancho": {
+    "texto_pantalla": "Supercell dijo que nunca podrías callar al rey",
+    "resaltar": [
+      "callar al rey"
+    ],
+    "promesa": "EL ÚLTIMO ES EL MEJOR 👀",
+    "tam": 112
+  },
+  "lineas": [
+    "Supercell dijo que nunca podrías callar al rey.",
+    "Uno. Decía que sus burlas eran parte del juego, pero a los tres meses cedió.",
+    "Dos. Nació de un juego que Supercell abandonó antes de crear Clash of Clans.",
+    "Tres. Mientras lo hacían, Supercell canceló otros nueve juegos, y lo celebró con champán.",
+    "Cuatro. El egipcio Mohamed Light ganó el Mundial de Clash Royale dos años seguidos.",
+    "Y cinco, el mejor: ganó mil millones de dólares en menos de un año.",
+    "¿Cuál no sabías? Comenta el número y sígueme."
+  ],
+  "guion_legible": [
+    "Supercell dijo que nunca podrías callar al rey.",
+    "Uno. Decía que sus burlas eran parte del juego, pero a los 3 meses cedió.",
+    "Dos. Nació de un juego que Supercell abandonó antes de crear Clash of Clans.",
+    "Tres. Mientras lo hacían, Supercell canceló otros 9 juegos, y lo celebró con champán.",
+    "Cuatro. El egipcio Mohamed Light ganó el Mundial de Clash Royale dos años seguidos.",
+    "Y cinco, el mejor: ganó mil millones de dólares en menos de un año.",
+    "¿Cuál no sabías? Comenta el número y sígueme."
+  ],
+  "resaltar": [
+    "supercell",
+    "rey",
+    "burlas",
+    "meses",
+    "cedió",
+    "abandonó",
+    "clash",
+    "nueve",
+    "cancelados",
+    "champán",
+    "egipcio",
+    "light",
+    "mundial",
+    "seguidos",
+    "mil",
+    "millones",
+    "dólares",
+    "año",
+    "mejor",
+    "sígueme"
+  ],
+  "pausas": {
+    "entre_lineas": 0.32,
+    "dentro": 0.16,
+    "inicio": 0.04
+  },
+  "secretos": [
+    {
+      "titulo": "EL REY QUE SE RÍE",
+      "color": "#3b82f6",
+      "imagen": "trono",
+      "pildoras": [
+        [
+          "Junio de 2016: “nunca” 🙊",
+          "burlas"
+        ],
+        [
+          "Septiembre: ya podías silenciarlo 🔇",
+          "cedió"
+        ]
+      ],
+      "vis": {
+        "tipo": "tachar",
+        "palabra": "juego",
+        "texto": "NUNCA",
+        "tachar_en": "cedió"
+      },
+      "resumen": "Supercell dijo en junio de 2016 que nunca dejaría silenciar los emotes (el rey que se ríe) y en septiembre de 2016 añadió la opción",
+      "fuentes": [
+        "https://toucharcade.com/2016/06/14/supercell-doubles-down-on-never-muting-emotes-in-clash-royale",
+        "https://toucharcade.com/2016/09/19/clash-royale-update-adds-emote-mutenew-tournaments-cards-and-more/",
+        "https://www.pocketgamer.com/clash-royale/supercell-has-pulled-an-about-turn-and-added-a-mute-emotes-option-in-clash-royal"
+      ]
+    },
+    {
+      "titulo": "EL PROTOTIPO",
+      "color": "#a855f7",
+      "imagen": "bocetos",
+      "pildoras": [
+        [
+          "Un prototipo olvidado 📦",
+          "juego"
+        ],
+        [
+          "Antes de 2012 ⏳",
+          "clash"
+        ]
+      ],
+      "vis": {
+        "tipo": "insignia",
+        "palabra": "abandonó",
+        "texto": "📜 THE SUMMONERS"
+      },
+      "resumen": "Clash Royale nació de The Summoners, un prototipo que Supercell abandonó antes de lanzar Clash of Clans (2012)",
+      "fuentes": [
+        "https://www.pocketgamer.biz/clash-royale-based-on-a-pre-clans-prototype",
+        "https://supercell.com/en/games/clashroyale/blog/fun/clash-royale-before-clash-royale",
+        "https://en.wikipedia.org/wiki/Clash_Royale"
+      ]
+    },
+    {
+      "titulo": "EL BRINDIS",
+      "color": "#ef4444",
+      "imagen": "champan",
+      "pildoras": [
+        [
+          "Lo cuenta su propio jefe 🎤",
+          "supercell"
+        ],
+        [
+          "Brindan por lo aprendido 🥂",
+          "champán"
+        ]
+      ],
+      "vis": {
+        "tipo": "contador",
+        "palabra": "canceló",
+        "desde": 0,
+        "hasta": 9,
+        "antes": "❌ ",
+        "despues": " JUEGOS",
+        "dur": 0.9
+      },
+      "resumen": "Mientras se hacía Clash Royale, Supercell canceló otros nueve proyectos; cuando cancela un juego lo celebra con champán",
+      "fuentes": [
+        "https://www.pocketgamer.biz/5-lessons-from-ilkka-paananens-bafta-games-lecture",
+        "https://supercell.com/en/news/learning-from-failures/"
+      ]
+    },
+    {
+      "titulo": "EL CAMPEÓN",
+      "color": "#22c55e",
+      "imagen": "arena",
+      "pildoras": [
+        [
+          "Ganó en 2024 y en 2025 🏆",
+          "mundial"
+        ],
+        [
+          "$200.000 cada vez 💵",
+          "seguidos"
+        ]
+      ],
+      "vis": {
+        "tipo": "insignia",
+        "palabra": "light",
+        "texto": "🇪🇬 MOHAMED LIGHT"
+      },
+      "resumen": "El egipcio Mohamed Light (Mohamed Tarek) ganó el Mundial de Clash Royale (CRL World Finals) en 2024 y 2025",
+      "fuentes": [
+        "https://esports.clashroyale.com/news/congratulations-to-the-2024-world-champion-mohamed-light",
+        "https://widgets.sportskeeda.com/esports/news-clash-royale-league-2025-world-finals-winner-prize-pool-distribution-highlights",
+        "https://en.wikipedia.org/wiki/Mohamed_Light"
+      ]
+    },
+    {
+      "titulo": "MIL MILLONES",
+      "color": "#facc15",
+      "imagen": "tesoro",
+      "pildoras": [
+        [
+          "Salió en marzo de 2016 📅",
+          "mil"
+        ],
+        [
+          "5 veces más que Clash of Clans 📈",
+          "año"
+        ]
+      ],
+      "vis": {
+        "tipo": "contador",
+        "palabra": "ganó",
+        "desde": 0,
+        "hasta": 1000,
+        "antes": "💰 $",
+        "despues": " MILLONES",
+        "dur": 1.2,
+        "ancho": 760
+      },
+      "flash": {
+        "palabra": "ganó",
+        "color": "#fde68a",
+        "fuerza": 0.5
+      },
+      "resumen": "Clash Royale ganó más de mil millones de dólares en menos de un año, cinco veces más que Clash of Clans en el mismo tiempo (Sensor Tower)",
+      "fuentes": [
+        "https://sensortower.com/blog/clash-royale-one-billion-revenue",
+        "https://gamesbeat.com/supercells-clash-royale-reaps-1-billion-in-its-first-year",
+        "https://www.pocketgamer.biz/clash-royale-grosses-1-billion-in-less-than-a-year"
+      ]
+    }
+  ],
+  "imagenes": {
+    "hook": {
+      "prompt": "A grand medieval fantasy battle arena seen from above, two stone castle towers with blue and red banners facing each other across a river with two wooden bridges, glowing magic sparks, golden sunset light, epic scale, colorful stylized 3D render",
+      "encuadre": {
+        "o": "50% 45%",
+        "s0": 1.04,
+        "s1": 1.12,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "trono": {
+      "prompt": "An empty royal golden throne in a dark castle hall, a shiny golden crown resting on the seat, a glowing smartphone on the armrest, blue torchlight, dramatic",
+      "encuadre": {
+        "o": "50% 45%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "bocetos": {
+      "prompt": "Old dusty game design sketches of castles and towers and paper cards scattered on a wooden desk in a dark office at night, a desk lamp, crumpled paper, blue glow of a computer screen",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "champan": {
+      "prompt": "Two champagne glasses clinking on a table with champagne splashing, golden bokeh lights, a modern game studio office at night in the background, no people",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "arena": {
+      "prompt": "A massive empty esports arena stage with two gaming stations facing each other, giant screens, blue and red spotlights, smoke, golden confetti falling",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": -40,
+        "ty1": -60
+      }
+    },
+    "tesoro": {
+      "prompt": "A mountain of gold coins and sparkling gems spilling out of a royal treasure chest in a castle, glowing purple potion bottles, dramatic golden light",
+      "encuadre": {
+        "o": "50% 100%",
+        "s0": 1.2,
+        "s1": 1.3,
+        "ty0": -120,
+        "ty1": -160
+      }
+    }
+  },
+  "correcciones": {
+    "1000": "mil"
+  }
+}

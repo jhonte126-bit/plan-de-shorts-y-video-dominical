@@ -1,0 +1,298 @@
+{
+  "numero": 17,
+  "slug": "minecraft_2",
+  "juego": "Minecraft",
+  "emoji": "⛏️",
+  "retro": false,
+  "parte_2": true,
+  "titulo": "5 secretos de Minecraft que casi nadie conoce ⛏️",
+  "descripcion": "Microsoft no es dueña del final de Minecraft, hay una biblioteca con noticias prohibidas, los cines pidieron calma por el chicken jockey, es el videojuego más vendido de la historia y un youtuber caminó 14 años hasta el borde del mundo. ¿Cuál no sabías? Comenta el número 👇 #minecraft #secretosgamer #shorts #gaming",
+  "etiquetas": [
+    "minecraft",
+    "secretos de minecraft",
+    "curiosidades minecraft",
+    "far lands",
+    "end poem minecraft",
+    "chicken jockey",
+    "minecraft pelicula",
+    "secretos gamer",
+    "teylor gamers"
+  ],
+  "comentario_fijado": "¿Desde qué año juegas Minecraft? 👇 Y dime de qué juego quieres los próximos 5 secretos.",
+  "color": "#22c55e",
+  "tempo": 1.04,
+  "gancho": {
+    "texto_pantalla": "Microsoft no es dueña del final de Minecraft",
+    "resaltar": [
+      "no es dueña"
+    ],
+    "promesa": "EL ÚLTIMO ES EL MEJOR 👀",
+    "tam": 112
+  },
+  "lineas": [
+    "Microsoft no es dueña del final de Minecraft.",
+    "Uno. Pagó dos mil quinientos millones por el juego, pero el autor del poema final nunca firmó su contrato.",
+    "Dos. Hay una biblioteca dentro de Minecraft con noticias prohibidas en varios países.",
+    "Tres. En los cines gritaban tanto chicken jockey, que pusieron avisos pidiendo calma.",
+    "Cuatro. Es el videojuego más vendido de la historia, con más de trescientos cincuenta millones.",
+    "Y cinco, el mejor: un youtuber caminó catorce años hasta el borde del mundo, y juntó más de medio millón de dólares para caridad.",
+    "¿Cuál no sabías? Comenta el número y sígueme."
+  ],
+  "guion_legible": [
+    "Microsoft no es dueña del final de Minecraft.",
+    "Uno. Pagó 2.500 millones por el juego, pero el autor del poema final nunca firmó su contrato.",
+    "Dos. Hay una biblioteca dentro de Minecraft con noticias prohibidas en varios países.",
+    "Tres. En los cines gritaban tanto chicken jockey, que pusieron avisos pidiendo calma.",
+    "Cuatro. Es el videojuego más vendido de la historia, con más de 350 millones.",
+    "Y cinco, el mejor: un youtuber caminó 14 años hasta el borde del mundo, y juntó más de medio millón de dólares para caridad.",
+    "¿Cuál no sabías? Comenta el número y sígueme."
+  ],
+  "resaltar": [
+    "microsoft",
+    "dueña",
+    "final",
+    "minecraft",
+    "millones",
+    "poema",
+    "firmó",
+    "contrato",
+    "biblioteca",
+    "noticias",
+    "prohibidas",
+    "cines",
+    "chicken",
+    "jockey",
+    "calma",
+    "vendido",
+    "historia",
+    "youtuber",
+    "años",
+    "borde",
+    "mundo",
+    "caridad",
+    "mejor",
+    "sígueme"
+  ],
+  "pausas": {
+    "entre_lineas": 0.32,
+    "dentro": 0.16,
+    "inicio": 0.04
+  },
+  "secretos": [
+    {
+      "titulo": "EL POEMA",
+      "color": "#22c55e",
+      "imagen": "poema",
+      "pildoras": [
+        [
+          "Lo escribió Julian Gough ✍️",
+          "poema"
+        ],
+        [
+          "En 2022 lo regaló a todos 🎁",
+          "firmó"
+        ]
+      ],
+      "vis": {
+        "tipo": "contador",
+        "palabra": "pagó",
+        "desde": 0,
+        "hasta": 2500,
+        "antes": "💰 $",
+        "despues": " MILLONES",
+        "dur": 1.2,
+        "ancho": 800
+      },
+      "resumen": "Microsoft pagó 2.500 millones de dólares por Mojang (2014), pero Julian Gough, autor del poema final (End Poem), nunca firmó el contrato de cesión; en diciembre de 2022 lo liberó al dominio público (CC0)",
+      "fuentes": [
+        "https://news.microsoft.com/2014/09/15/minecraft-to-join-microsoft/",
+        "https://www.pcgamer.com/the-writer-of-minecrafts-ending-poem-wants-to-liberate-it-from-the-corporate-economy",
+        "https://kotaku.com/minecraft-ending-poem-microsoft-public-domain-contract-1849967368",
+        "https://www.irishtimes.com/culture/2022/12/08/im-hurt-why-irish-writer-julian-gough-is-liberating-the-minecraft-ending-he-wrote/"
+      ]
+    },
+    {
+      "titulo": "LA BIBLIOTECA",
+      "color": "#a855f7",
+      "imagen": "biblioteca",
+      "pildoras": [
+        [
+          "Reporteros Sin Fronteras 📰",
+          "biblioteca"
+        ],
+        [
+          "Para saltarse la censura 🔓",
+          "prohibidas"
+        ]
+      ],
+      "vis": {
+        "tipo": "insignia",
+        "palabra": "noticias",
+        "texto": "📚 SIN CENSURA"
+      },
+      "resumen": "The Uncensored Library (Reporteros Sin Fronteras, marzo de 2020): una biblioteca dentro de Minecraft con artículos censurados en países como Rusia, Egipto, Arabia Saudita, México y Vietnam",
+      "fuentes": [
+        "https://rsf.org/en/news/rsf-opens-uncensored-library-digital-home-press-freedom-within-global-computer-game",
+        "https://techcrunch.com/2020/03/12/reporters-without-borders-uses-minecraft-to-sneak-censored-works-across-borders",
+        "https://www.minecraft.net/en-us/article/uncensored-library"
+      ]
+    },
+    {
+      "titulo": "LA PELÍCULA",
+      "color": "#ef4444",
+      "imagen": "cine",
+      "pildoras": [
+        [
+          "Recaudó casi $1.000 M 🎬",
+          "cines"
+        ],
+        [
+          "Avisos antes de empezar 📢",
+          "calma"
+        ]
+      ],
+      "vis": {
+        "tipo": "insignia",
+        "palabra": "gritaban",
+        "texto": "🐔 CHICKEN JOCKEY"
+      },
+      "resumen": "Con Una película de Minecraft (2025) el grito de chicken jockey causó tanto alboroto que muchos cines pusieron avisos pidiendo calma antes de la película; recaudó unos 958 millones de dólares",
+      "fuentes": [
+        "https://www.windowscentral.com/gaming/a-minecraft-movie-continues-to-print-money-and-fans-can-now-go-to-special-screenings-and-be-as-loud-as-they-please",
+        "https://www.aol.com/minecraft-movie-passes-500-million-152126959.html",
+        "https://www.the-numbers.com/movie/Minecraft-(2025)"
+      ]
+    },
+    {
+      "titulo": "EL MÁS VENDIDO",
+      "color": "#f59e0b",
+      "imagen": "trofeo",
+      "pildoras": [
+        [
+          "Récord Guinness 🏆",
+          "historia"
+        ],
+        [
+          "Más que GTA 5 🚗",
+          "millones"
+        ]
+      ],
+      "vis": {
+        "tipo": "contador",
+        "palabra": "vendido",
+        "desde": 0,
+        "hasta": 350,
+        "antes": "🎮 ",
+        "despues": " MILLONES",
+        "dur": 1.2,
+        "ancho": 760
+      },
+      "resumen": "Minecraft es el videojuego más vendido de la historia: 350 millones de copias en abril de 2025 según Guinness",
+      "fuentes": [
+        "https://www.guinnessworldrecords.com/world-records/best-selling-video-game",
+        "https://www.gamereactor.eu/minecraft-sells-350-million-copies-1627043/",
+        "https://www.vgchartz.com/article/466157/minecraft-sales-top-350-million-units/"
+      ]
+    },
+    {
+      "titulo": "EL VIAJE",
+      "color": "#38bdf8",
+      "imagen": "viaje",
+      "pildoras": [
+        [
+          "Donde el mapa se rompe 🌀",
+          "borde"
+        ],
+        [
+          "De 2011 a 2025 📅",
+          "mundo"
+        ]
+      ],
+      "vis": {
+        "tipo": "contador",
+        "palabra": "caminó",
+        "desde": 0,
+        "hasta": 14,
+        "antes": "🚶 ",
+        "despues": " AÑOS",
+        "dur": 1.0
+      },
+      "flash": {
+        "palabra": "caridad",
+        "color": "#bae6fd",
+        "fuerza": 0.5
+      },
+      "resumen": "KurtJMac empezó Far Lands or Bust en marzo de 2011 y llegó a las Far Lands (donde el terreno se rompe por un error del juego) el 4 de octubre de 2025, tras unos 14 años y medio; recaudó más de 500.000 dólares para caridad",
+      "fuentes": [
+        "https://www.gamesradar.com/games/minecraft/after-14-and-a-half-years-and-over-usd500k-raised-for-charity-minecraft-youtuber-kurtjmac-finally-reaches-the-far-lands",
+        "https://www.pcgamer.com/games/survival-crafting/it-took-14-years-for-a-streamer-to-walk-to-the-far-lands-in-minecraft-but-his-long-journey-is-finally-over",
+        "https://www.pcgamesn.com/minecraft/far-lands-or-bust-ends-kurtjmac"
+      ]
+    }
+  ],
+  "imagenes": {
+    "hook": {
+      "prompt": "A huge golden padlock broken open floating in a deep starry cosmic void, swirling green and cyan nebula, glowing particles, cinematic lighting, no text",
+      "encuadre": {
+        "o": "50% 45%",
+        "s0": 1.04,
+        "s1": 1.12,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "poema": {
+      "prompt": "A feather quill pen resting next to a blank sheet of parchment on a dark wooden desk, an open window showing a starry night sky with green aurora, candlelight, no text",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "biblioteca": {
+      "prompt": "A gigantic library built entirely from cube-shaped blocks in voxel style, towering bookshelves under a huge glowing dome, floating glowing books, purple and blue light, epic scale",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "cine": {
+      "prompt": "A dark movie theater full of excited cheering silhouetted audience throwing popcorn into the air, a white chicken standing on a red velvet seat in the foreground, bright projector light beam",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "trofeo": {
+      "prompt": "A gigantic golden trophy on top of a mountain made of green and brown cube blocks, golden confetti falling, sunset sky with dramatic clouds, voxel style",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "viaje": {
+      "prompt": "An endless cube voxel landscape with a tiny lone traveler and a dog walking on a long path toward the horizon, where the terrain breaks into giant glitched towering walls full of holes, golden sunset, epic scale",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    }
+  },
+  "correcciones": {
+    "2500": "2.500"
+  }
+}

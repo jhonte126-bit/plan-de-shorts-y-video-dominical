@@ -1,0 +1,302 @@
+{
+  "numero": 24,
+  "slug": "zelda",
+  "juego": "Zelda",
+  "emoji": "🗡️",
+  "retro": true,
+  "parte_2": false,
+  "titulo": "5 secretos de Zelda que casi nadie conoce 🗡️",
+  "descripcion": "Link nació zurdo y en Wii voltearon todo el mapa como un espejo, el primer Zelda venía en un cartucho dorado con pila para guardar, hubo juegos de Zelda que Nintendo no hizo, Ocarina of Time es el único juego con 99 en Metacritic y si te pones de nombre ZELDA empiezas la segunda misión. ¿Cuál no sabías? Comenta el número 👇 #zelda #secretosgamer #shorts #gaming",
+  "etiquetas": [
+    "zelda",
+    "the legend of zelda",
+    "secretos de zelda",
+    "curiosidades zelda",
+    "link zurdo",
+    "ocarina of time",
+    "zelda cd-i",
+    "secretos gamer",
+    "teylor gamers"
+  ],
+  "comentario_fijado": "¿Cuál fue tu primer Zelda? 👇 Y dime de qué juego quieres los próximos 5 secretos.",
+  "color": "#eab308",
+  "tempo": 1.04,
+  "gancho": {
+    "texto_pantalla": "Link, el de Zelda, nació zurdo",
+    "resaltar": [
+      "zurdo"
+    ],
+    "promesa": "EL ÚLTIMO ES EL MEJOR 👀",
+    "tam": 112
+  },
+  "lineas": [
+    "Link, el de Zelda, nació zurdo.",
+    "Uno. Pero en Wii lo volvieron diestro, y tuvieron que voltear todo el mapa como un espejo.",
+    "Dos. El primer Zelda venía en un cartucho dorado, y traía una pila para guardar la partida.",
+    "Tres. Hubo juegos de Zelda que Nintendo no hizo: los hizo otra empresa para la consola de Philips.",
+    "Cuatro. Ocarina of Time es el único juego con noventa y nueve en Metacritic, y ni su remake lo alcanzó.",
+    "Y cinco, el mejor: en el primer Zelda, si te pones de nombre Zelda, empiezas directo la segunda misión, más difícil.",
+    "¿Cuál no sabías? Comenta el número y sígueme."
+  ],
+  "guion_legible": [
+    "Link, el de Zelda, nació zurdo.",
+    "Uno. Pero en Wii lo volvieron diestro, y tuvieron que voltear todo el mapa como un espejo.",
+    "Dos. El primer Zelda venía en un cartucho dorado, y traía una pila para guardar la partida.",
+    "Tres. Hubo juegos de Zelda que Nintendo no hizo: los hizo otra empresa para la consola de Philips.",
+    "Cuatro. Ocarina of Time es el único juego con 99 en Metacritic, y ni su remake lo alcanzó.",
+    "Y cinco, el mejor: en el primer Zelda, si te pones de nombre ZELDA, empiezas directo la segunda misión, más difícil.",
+    "¿Cuál no sabías? Comenta el número y sígueme."
+  ],
+  "correcciones": {
+    "Philips": "Philips",
+    "Filips": "Philips",
+    "Phillips": "Philips",
+    "Metacritics": "Metacritic",
+    "Wi": "Wii",
+    "wii": "Wii",
+    "99": "99"
+  },
+  "resaltar": [
+    "link",
+    "zelda",
+    "zurdo",
+    "wii",
+    "diestro",
+    "mapa",
+    "espejo",
+    "cartucho",
+    "dorado",
+    "pila",
+    "guardar",
+    "nintendo",
+    "empresa",
+    "philips",
+    "ocarina",
+    "único",
+    "metacritic",
+    "remake",
+    "nombre",
+    "directo",
+    "segunda",
+    "misión",
+    "difícil",
+    "mejor",
+    "sígueme"
+  ],
+  "pausas": {
+    "entre_lineas": 0.32,
+    "dentro": 0.16,
+    "inicio": 0.04
+  },
+  "secretos": [
+    {
+      "titulo": "AL REVÉS",
+      "color": "#eab308",
+      "imagen": "espejo",
+      "pildoras": [
+        [
+          "Twilight Princess (2006) 🎮",
+          "wii"
+        ],
+        [
+          "Por el control de Wii 🕹️",
+          "espejo"
+        ]
+      ],
+      "vis": {
+        "tipo": "tachar",
+        "palabra": "wii",
+        "texto": "🫲 ZURDO",
+        "tachar_en": "diestro"
+      },
+      "resumen": "Link fue zurdo en casi todos los Zelda clásicos; en Twilight Princess para Wii (2006) lo hicieron diestro para el control de movimiento y todo el juego quedó volteado como un espejo frente a la versión de GameCube",
+      "fuentes": [
+        "https://www.engadget.com/2006/09/25/miyamoto-talks-zelda-link-a-lefty-no-more/",
+        "https://www.nintendolife.com/features/talking-point-is-legend-of-zeldas-link-left-or-right-handed-lets-look-at-the-evidence",
+        "https://www.denofgeek.com/games/zelda-skyward-sword-joy-cons-left-handed-link-controversy-debate"
+      ]
+    },
+    {
+      "titulo": "CARTUCHO DORADO",
+      "color": "#f59e0b",
+      "imagen": "cartucho",
+      "pildoras": [
+        [
+          "NES, 1987 📅",
+          "dorado"
+        ],
+        [
+          "Récord Guinness 🏅",
+          "partida"
+        ]
+      ],
+      "vis": {
+        "tipo": "insignia",
+        "palabra": "pila",
+        "texto": "🔋 GUARDABA TU PARTIDA"
+      },
+      "resumen": "The Legend of Zelda salió en NES en un cartucho dorado y traía una pila adentro para guardar la partida; Guinness lo reconoce como el primer videojuego con una pila en el cartucho para guardar",
+      "fuentes": [
+        "https://www.guinnessworldrecords.com/world-records/88157-first-videogame-with-a-battery-powered-save-feature",
+        "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+        "https://www.computerhistory.org/revolution/artifact/194/803"
+      ]
+    },
+    {
+      "titulo": "NO FUE NINTENDO",
+      "color": "#a855f7",
+      "imagen": "cdi",
+      "pildoras": [
+        [
+          "Consola CD-i (1993) 💿",
+          "philips"
+        ],
+        [
+          "No son oficiales ❌",
+          "empresa"
+        ]
+      ],
+      "vis": {
+        "tipo": "contador",
+        "palabra": "juegos",
+        "desde": 0,
+        "hasta": 3,
+        "antes": "🎮 ",
+        "despues": " JUEGOS",
+        "dur": 0.7,
+        "ancho": 600
+      },
+      "resumen": "Philips sacó tres juegos de Zelda para su consola CD-i (1993 y 1996), hechos por estudios externos con licencia de Nintendo; Nintendo no los desarrolló y no forman parte de la historia oficial",
+      "fuentes": [
+        "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_CD-i_games",
+        "https://en.wikipedia.org/wiki/Link:_The_Faces_of_Evil_and_Zelda:_The_Wand_of_Gamelon",
+        "https://www.zeldadungeon.net/wiki/Zelda:_The_Wand_of_Gamelon"
+      ]
+    },
+    {
+      "titulo": "NOTA DE 99",
+      "color": "#22c55e",
+      "imagen": "ocarina",
+      "pildoras": [
+        [
+          "Salió en 1998 🎵",
+          "ocarina"
+        ],
+        [
+          "Remake de 2026: 96 📊",
+          "remake"
+        ]
+      ],
+      "vis": {
+        "tipo": "contador",
+        "palabra": "99",
+        "desde": 0,
+        "hasta": 99,
+        "antes": "⭐ ",
+        "despues": " / 100",
+        "dur": 0.9,
+        "ancho": 560
+      },
+      "resumen": "The Legend of Zelda: Ocarina of Time (1998) es el único juego con 99 en Metacritic (récord Guinness); su remake de 2026 debutó con 96",
+      "fuentes": [
+        "https://www.guinnessworldrecords.com/world-records/455351-most-critically-acclaimed-videogame-metacritic",
+        "https://www.svg.com/339844/this-is-the-only-game-with-a-metacritic-score-of-99/",
+        "https://www.videogameschronicle.com/news/the-zelda-ocarina-of-time-remake-has-shot-to-the-top-of-metacritics-best-games-of-2026-so-far-makes-its-all-time-top-30/",
+        "https://www.gamesradar.com/games/the-legend-of-zelda/the-legend-of-zelda-ocarina-of-time-remakes-metacritic-score-makes-it-the-highest-rated-game-of-2026-but-even-it-cant-reach-the-originals-near-perfect-score/"
+      ]
+    },
+    {
+      "titulo": "ESCRIBE ZELDA",
+      "color": "#38bdf8",
+      "imagen": "nombre",
+      "pildoras": [
+        [
+          "Mazmorras distintas 🗝️",
+          "directo"
+        ],
+        [
+          "Enemigos más fuertes ⚔️",
+          "difícil"
+        ]
+      ],
+      "vis": {
+        "tipo": "insignia",
+        "palabra": "nombre",
+        "texto": "⌨️ NOMBRE: ZELDA"
+      },
+      "flash": {
+        "palabra": "misión",
+        "color": "#7dd3fc",
+        "fuerza": 0.45
+      },
+      "resumen": "En el primer The Legend of Zelda, si escribes ZELDA como nombre empiezas directo la Segunda Misión (Second Quest), con mazmorras cambiadas y enemigos más fuertes",
+      "fuentes": [
+        "https://zeldawiki.wiki/wiki/Second_Quest",
+        "https://zelda.fandom.com/wiki/Second_Round",
+        "https://screenrant.com/legend-of-zelda-original-hidden-details/"
+      ]
+    }
+  ],
+  "imagenes": {
+    "hook": {
+      "prompt": "A glowing silver fantasy sword planted in a mossy rock in a forest clearing, close-up, golden sunbeams, magical dust",
+      "encuadre": {
+        "o": "50% 45%",
+        "s0": 1.04,
+        "s1": 1.12,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "espejo": {
+      "prompt": "A fantasy sword and a wooden shield in front of a large antique mirror, the reflection flipped, warm candlelight, medieval room",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "cartucho": {
+      "prompt": "A gold colored rectangular retro video game cartridge lying flat on black velvet, product photo, studio spotlight",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "cdi": {
+      "prompt": "A 1990s black CD video game console on a carpet in a retro living room, a shiny compact disc floating above it, purple neon light",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "ocarina": {
+      "prompt": "A blue ceramic ocarina flute on an old wooden table, golden stars and musical sparkles floating above it, magical night light",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "nombre": {
+      "prompt": "An old CRT television glowing in a dark 1980s bedroom, a retro gamepad on the carpet in front of it, blue screen light",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    }
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "numero": 20,
+  "slug": "donkey_kong",
+  "juego": "Donkey Kong",
+  "emoji": "🦍",
+  "retro": true,
+  "parte_2": false,
+  "titulo": "5 secretos de Donkey Kong que casi nadie conoce 🦍",
+  "descripcion": "Donkey Kong nació de dos mil máquinas que nadie compró, fue el primer juego de Miyamoto, su nombre no es un error, el Donkey Kong original es Cranky Kong y Universal demandó a Nintendo por King Kong y perdió. ¿Cuál no sabías? Comenta el número 👇 #donkeykong #nintendo #secretosgamer #shorts #retro",
+  "etiquetas": [
+    "donkey kong",
+    "secretos de donkey kong",
+    "curiosidades donkey kong",
+    "donkey kong arcade",
+    "nintendo",
+    "miyamoto",
+    "cranky kong",
+    "juegos retro",
+    "secretos gamer",
+    "teylor gamers"
+  ],
+  "comentario_fijado": "¿Jugaste Donkey Kong alguna vez? 👇 Y dime de qué juego quieres los próximos 5 secretos.",
+  "color": "#ef4444",
+  "tempo": 1.04,
+  "gancho": {
+    "texto_pantalla": "Donkey Kong nació de máquinas que nadie compró",
+    "resaltar": [
+      "nadie compró"
+    ],
+    "promesa": "EL ÚLTIMO ES EL MEJOR 👀",
+    "tam": 104
+  },
+  "lineas": [
+    "Donkey Kong nació de máquinas que nadie compró.",
+    "Uno. Nintendo tenía dos mil máquinas de otro juego sin vender, y las convirtió en Donkey Kong.",
+    "Dos. Fue el primer juego que diseñó Miyamoto, el mismo que después creó Zelda.",
+    "Tres. No se llama Donkey por error: buscaron una palabra en inglés para decir tonto y terco.",
+    "Cuatro. El Donkey Kong original sigue apareciendo: es Cranky Kong, el gorila viejito de los juegos nuevos.",
+    "Y cinco, el mejor: Universal, la dueña de King Kong, demandó a Nintendo y perdió. Y según se cuenta, Kirby se llama así por el abogado que ganó el juicio.",
+    "¿Cuál no sabías? Comenta el número y sígueme."
+  ],
+  "guion_legible": [
+    "Donkey Kong nació de máquinas que nadie compró.",
+    "Uno. Nintendo tenía 2.000 máquinas de otro juego sin vender, y las convirtió en Donkey Kong.",
+    "Dos. Fue el primer juego que diseñó Miyamoto, el mismo que después creó Zelda.",
+    "Tres. No se llama Donkey por error: buscaron una palabra en inglés para decir tonto y terco.",
+    "Cuatro. El Donkey Kong original sigue apareciendo: es Cranky Kong, el gorila viejito de los juegos nuevos.",
+    "Y cinco, el mejor: Universal, la dueña de King Kong, demandó a Nintendo y perdió. Y según se cuenta, Kirby se llama así por el abogado que ganó el juicio.",
+    "¿Cuál no sabías? Comenta el número y sígueme."
+  ],
+  "correcciones": {
+    "2000": "2.000"
+  },
+  "resaltar": [
+    "donkey",
+    "kong",
+    "máquinas",
+    "nadie",
+    "compró",
+    "vender",
+    "convirtió",
+    "primer",
+    "miyamoto",
+    "zelda",
+    "error",
+    "inglés",
+    "tonto",
+    "terco",
+    "original",
+    "cranky",
+    "viejito",
+    "universal",
+    "demandó",
+    "perdió",
+    "kirby",
+    "abogado",
+    "juicio",
+    "mejor",
+    "sígueme"
+  ],
+  "pausas": {
+    "entre_lineas": 0.32,
+    "dentro": 0.16,
+    "inicio": 0.04
+  },
+  "secretos": [
+    {
+      "titulo": "SIN VENDER",
+      "color": "#ef4444",
+      "imagen": "maquinas",
+      "pildoras": [
+        [
+          "Eran de Radar Scope 🚀",
+          "juego"
+        ],
+        [
+          "Año: 1981 🕹️",
+          "convirtió"
+        ]
+      ],
+      "vis": {
+        "tipo": "contador",
+        "palabra": "máquinas",
+        "desde": 0,
+        "hasta": 2000,
+        "antes": "🕹️ ",
+        "despues": " MÁQUINAS",
+        "dur": 1.1,
+        "ancho": 760
+      },
+      "resumen": "Nintendo of America tenía unas 2.000 máquinas sin vender de Radar Scope, un juego que fracasó en EE. UU.; Donkey Kong (1981) se hizo para convertirlas con un juego nuevo",
+      "fuentes": [
+        "https://en.wikipedia.org/wiki/Radar_Scope",
+        "https://www.mentalfloss.com/article/63838/13-things-you-might-not-know-about-donkey-kong",
+        "https://www.history.com/articles/super-mario-history-nintendo-donkey-kong-facts"
+      ]
+    },
+    {
+      "titulo": "EL PRIMERO",
+      "color": "#f59e0b",
+      "imagen": "dibujo",
+      "pildoras": [
+        [
+          "Shigeru Miyamoto ✏️",
+          "miyamoto"
+        ],
+        [
+          "Después creó Zelda 🗡️",
+          "zelda"
+        ]
+      ],
+      "vis": {
+        "tipo": "insignia",
+        "palabra": "primer",
+        "texto": "✏️ SU PRIMER JUEGO"
+      },
+      "resumen": "Donkey Kong fue el primer juego en el que Shigeru Miyamoto fue diseñador principal; después creó The Legend of Zelda",
+      "fuentes": [
+        "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+        "https://www.history.com/articles/super-mario-history-nintendo-donkey-kong-facts",
+        "https://gamesradar.com/history-donkey-kong"
+      ]
+    },
+    {
+      "titulo": "NO ES ERROR",
+      "color": "#38bdf8",
+      "imagen": "diccionario",
+      "pildoras": [
+        [
+          "Donkey = terco o tonto 🤪",
+          "inglés"
+        ],
+        [
+          "Kong = gorila grande 🦍",
+          "terco"
+        ]
+      ],
+      "vis": {
+        "tipo": "tachar",
+        "palabra": "error",
+        "texto": "🐒 MONKEY KONG",
+        "tachar_en": "palabra"
+      },
+      "resumen": "El nombre Donkey Kong no viene de un error con «Monkey»: Miyamoto ha dicho que eligió «donkey» para decir terco o tonto, y «Kong» por gorila; la teoría del error está desmentida",
+      "fuentes": [
+        "https://www.snopes.com/fact-check/donkey-wrong",
+        "https://www.mentalfloss.com/article/63838/13-things-you-might-not-know-about-donkey-kong",
+        "https://gamesradar.com/history-donkey-kong"
+      ]
+    },
+    {
+      "titulo": "EL ORIGINAL",
+      "color": "#22c55e",
+      "imagen": "mecedora",
+      "pildoras": [
+        [
+          "Lo dice el manual de 1994 📘",
+          "original"
+        ],
+        [
+          "Donkey Kong Country 🍌",
+          "viejito"
+        ]
+      ],
+      "vis": {
+        "tipo": "insignia",
+        "palabra": "apareciendo",
+        "texto": "👴 ES CRANKY KONG"
+      },
+      "resumen": "El manual de Donkey Kong Country (1994) dice que Cranky Kong es el Donkey Kong del arcade de 1981; el Donkey Kong actual es otro personaje",
+      "fuentes": [
+        "https://www.mariowiki.com/Cranky_Kong",
+        "https://en.wikipedia.org/wiki/Donkey_Kong_(character)",
+        "https://comicbook.com/gaming/news/donkey-kong-first-game-explained"
+      ]
+    },
+    {
+      "titulo": "EL JUICIO",
+      "color": "#a855f7",
+      "imagen": "juicio",
+      "pildoras": [
+        [
+          "Demanda de 1982 ⚖️",
+          "demandó"
+        ],
+        [
+          "Velero «Donkey Kong» ⛵",
+          "abogado"
+        ]
+      ],
+      "vis": {
+        "tipo": "insignia",
+        "palabra": "perdió",
+        "texto": "⚖️ GANÓ NINTENDO"
+      },
+      "flash": {
+        "palabra": "perdió",
+        "color": "#e9d5ff",
+        "fuerza": 0.5
+      },
+      "resumen": "Universal demandó a Nintendo diciendo que Donkey Kong copiaba a King Kong y perdió: antes había dicho en otro juicio que la historia de King Kong era de dominio público. Nintendo le regaló al abogado John Kirby un velero llamado Donkey Kong y, según se cuenta, el personaje Kirby lleva su nombre",
+      "fuentes": [
+        "https://en.wikipedia.org/wiki/Universal_City_Studios,_Inc._v._Nintendo_Co.,_Ltd.",
+        "https://www.videogameschronicle.com/news/nintendo-john-kirby-dies",
+        "https://www.nintendolife.com/news/2019/10/john_kirby_the_man_who_saved_donkey_kong_passes_away_aged_79",
+        "https://en.wikipedia.org/wiki/John_Kirby_(attorney)"
+      ]
+    }
+  ],
+  "imagenes": {
+    "hook": {
+      "prompt": "Rows of old dusty red arcade cabinets stored in a dark empty warehouse, a single beam of light from a high window, dust floating in the air",
+      "encuadre": {
+        "o": "50% 45%",
+        "s0": 1.04,
+        "s1": 1.12,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "maquinas": {
+      "prompt": "An open old red arcade cabinet on a workbench with a new green circuit board, screwdrivers and wires, 1980s workshop, warm light",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "dibujo": {
+      "prompt": "A wooden drafting table with pencil sketches of wooden barrels, ladders and red steel girders on graph paper, warm desk lamp, 1980s design office",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "diccionario": {
+      "prompt": "An old thick dictionary open on a wooden desk with a magnifying glass on its pages, warm golden light, shallow depth of field",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "mecedora": {
+      "prompt": "An old wooden rocking chair with a walking cane leaning on it, on a wooden porch in a tropical jungle with banana bunches, golden hour",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "juicio": {
+      "prompt": "A wooden judge gavel on a desk in an old courtroom next to a small model sailboat, dramatic window light",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    }
+  }
+}

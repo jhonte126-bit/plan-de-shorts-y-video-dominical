@@ -1,0 +1,290 @@
+{
+  "numero": 32,
+  "slug": "geometry_dash",
+  "juego": "Geometry Dash",
+  "emoji": "🟨",
+  "retro": false,
+  "parte_2": false,
+  "titulo": "5 secretos de Geometry Dash que casi nadie conoce 🟨",
+  "descripcion": "La actualización 2.2 de Geometry Dash tardó casi 7 años: la 2.1 salió en 2017 y la 2.2 en diciembre de 2023. Antes el juego se llamaba Geometry Jump, y el nivel de su primer tráiler fue borrado. Lo creó el sueco Robert Topala, inspirado en The Impossible Game. Con la 2.2 pasó de unos 13.000 a 88.346 jugadores a la vez en Steam. Y en enero de 2026, sin ninguna actualización, llegó a 103.840 y superó a Call of Duty en Steam. ¿Cuál no sabías? Comenta el número 👇 #geometrydash #secretosgamer #shorts #gaming",
+  "etiquetas": [
+    "geometry dash",
+    "secretos de geometry dash",
+    "curiosidades geometry dash",
+    "geometry dash 2.2",
+    "robtop",
+    "geometry jump",
+    "geometry dash steam",
+    "secretos gamer",
+    "teylor gamers"
+  ],
+  "comentario_fijado": "¿Cuál es el nivel más difícil que has pasado en Geometry Dash? 🟨👇 Y dime de qué juego quieres los próximos 5 secretos.",
+  "color": "#facc15",
+  "tempo": 1.04,
+  "gancho": {
+    "texto_pantalla": "Geometry Dash le ganó a Call of Duty",
+    "resaltar": [
+      "ganó",
+      "Call of Duty"
+    ],
+    "promesa": "EL ÚLTIMO ES EL MEJOR 👀",
+    "tam": 104
+  },
+  "lineas": [
+    "Geometry Dash le ganó a Call of Duty.",
+    "Uno. La actualización dos punto dos tardó casi siete años: la anterior salió en dos mil diecisiete, y esta, en dos mil veintitrés.",
+    "Dos. Antes se llamaba Geometry Jump, y el nivel de su primer tráiler lo borraron.",
+    "Tres. Lo creó un sueco, Robert Topala, inspirado en The Impossible Game.",
+    "Cuatro. Con la dos punto dos pasó de unos trece mil a ochenta y ocho mil jugadores a la vez en Steam.",
+    "Y cinco, el mejor: en enero de dos mil veintiséis, sin actualizar nada, llegó a ciento tres mil jugadores y superó a Call of Duty en Steam.",
+    "¿Cuál no sabías? Comenta el número y sígueme."
+  ],
+  "guion_legible": [
+    "Geometry Dash le ganó a Call of Duty.",
+    "Uno. La actualización 2.2 tardó casi 7 años: la anterior salió en 2017, y esta, en 2023.",
+    "Dos. Antes se llamaba Geometry Jump, y el nivel de su primer tráiler lo borraron.",
+    "Tres. Lo creó un sueco, Robert Topala, inspirado en The Impossible Game.",
+    "Cuatro. Con la 2.2 pasó de unos 13.000 a 88.000 jugadores a la vez en Steam.",
+    "Y cinco, el mejor: en enero de 2026, sin actualizar nada, llegó a 103.000 jugadores y superó a Call of Duty en Steam.",
+    "¿Cuál no sabías? Comenta el número y sígueme."
+  ],
+  "correcciones": {},
+  "resaltar": [
+    "ganó",
+    "call",
+    "duty",
+    "siete",
+    "años",
+    "2017",
+    "2023",
+    "jump",
+    "tráiler",
+    "borraron",
+    "sueco",
+    "robert",
+    "topala",
+    "impossible",
+    "steam",
+    "2026",
+    "nada",
+    "superó",
+    "mejor",
+    "sígueme",
+    "13000",
+    "88000",
+    "103000"
+  ],
+  "pausas": {
+    "entre_lineas": 0.32,
+    "dentro": 0.16,
+    "inicio": 0.04
+  },
+  "secretos": [
+    {
+      "titulo": "7 AÑOS ESPERANDO",
+      "color": "#a855f7",
+      "imagen": "espera",
+      "pildoras": [
+        [
+          "La 2.2 🛠️",
+          "actualización"
+        ]
+      ],
+      "vis": [
+        {
+          "tipo": "insignia",
+          "palabra": "tardó",
+          "texto": "😴 ¿DÓNDE ESTÁ LA 2.2?"
+        },
+        {
+          "tipo": "linea_tiempo",
+          "palabra": "anterior",
+          "desde": 2017,
+          "hasta": 2023,
+          "texto": "⏳ CASI 7 AÑOS",
+          "fin_en": "2023"
+        }
+      ],
+      "resumen": "La actualización 2.2 de Geometry Dash salió el 19 de diciembre de 2023, casi 7 años después de la 2.1 (enero de 2017)",
+      "fuentes": [
+        "https://www.pcgamesn.com/geometry-dash/2-2-steam",
+        "https://toucharcade.com/2023/12/20/geometry-dash-version-2-2-update-download-out-now-iphone-android-steam-ios-mobile-pc-patch-notes/"
+      ]
+    },
+    {
+      "titulo": "EL NOMBRE ORIGINAL",
+      "color": "#38bdf8",
+      "imagen": "jump",
+      "pildoras": [
+        [
+          "Tráiler de abril de 2013 🎬",
+          "tráiler"
+        ]
+      ],
+      "vis": [
+        {
+          "tipo": "insignia",
+          "palabra": "llamaba",
+          "texto": "🦘 GEOMETRY JUMP"
+        },
+        {
+          "tipo": "insignia",
+          "palabra": "borraron",
+          "texto": "🗑️ NIVEL BORRADO"
+        }
+      ],
+      "resumen": "Geometry Dash se llamaba Geometry Jump en su beta (anunciado el 29 de abril de 2013); el nivel de su primer tráiler, Ultimate Destruction (canción de TMM43), quedó incompleto y se borró; Base After Base salió de él",
+      "fuentes": [
+        "https://en.wikipedia.org/wiki/Geometry_Dash",
+        "https://www.versionmuseum.com/history-of/geometry-dash",
+        "https://geometry-dash.fandom.com/wiki/Ultimate_Destruction"
+      ]
+    },
+    {
+      "titulo": "SU CREADOR",
+      "color": "#f97316",
+      "imagen": "creador",
+      "pildoras": [
+        [
+          "Inspirado en otro juego 🎮",
+          "inspirado"
+        ]
+      ],
+      "vis": {
+        "tipo": "insignia",
+        "palabra": "sueco",
+        "texto": "🇸🇪 ROBERT TOPALA"
+      },
+      "resumen": "Geometry Dash lo creó el sueco Robert Topala (RobTop), inspirado en juegos como The Impossible Game, BIT.TRIP RUNNER y Super Meat Boy",
+      "fuentes": [
+        "https://www.cultofmac.com/285251/geometry-dash-robert-topala/",
+        "https://en.wikipedia.org/wiki/Geometry_Dash"
+      ]
+    },
+    {
+      "titulo": "EXPLOTÓ EN STEAM",
+      "color": "#22c55e",
+      "imagen": "jugadores",
+      "pildoras": [
+        [
+          "Diciembre de 2023 📅",
+          "steam"
+        ]
+      ],
+      "vis": {
+        "tipo": "contador",
+        "palabra": "pasó",
+        "desde": 13000,
+        "hasta": 88346,
+        "antes": "🎮 ",
+        "despues": "",
+        "dur": 1.3,
+        "ancho": 640
+      },
+      "resumen": "Con la actualización 2.2 (diciembre de 2023), Geometry Dash pasó de unos 13.000 a 88.346 jugadores simultáneos en Steam, su récord de entonces (SteamDB)",
+      "fuentes": [
+        "https://www.pcgamer.com/game-receives-huge-free-update-following-10th-anniversary-and-instantly-quintuples-its-previous-player-count-high",
+        "https://www.levelup.com/noticias/casi-gratis-geometry-dash-con-su-actualizacion-22-rompe-record-y-llega-a-los-88346-jugadores-simultaneos-en-steam/"
+      ]
+    },
+    {
+      "titulo": "EL GOLPE FINAL",
+      "color": "#facc15",
+      "imagen": "record",
+      "vis": [
+        {
+          "tipo": "contador",
+          "palabra": "llegó",
+          "desde": 88346,
+          "hasta": 103840,
+          "antes": "👥 ",
+          "despues": "",
+          "dur": 1.1,
+          "ancho": 640
+        },
+        {
+          "tipo": "insignia",
+          "palabra": "superó",
+          "texto": "🏆 SUPERÓ A CALL OF DUTY"
+        }
+      ],
+      "flash": {
+        "palabra": "superó",
+        "color": "#ffffff",
+        "fuerza": 0.1
+      },
+      "resumen": "El 10 de enero de 2026, sin ninguna actualización y por su auge en TikTok, Geometry Dash llegó a 103.840 jugadores simultáneos en Steam, más que Call of Duty (unos 52.000 ese fin de semana) y Apex Legends",
+      "fuentes": [
+        "https://opencritic.com/news/25876/how-a-13-year-old-4-99-game-just-beat-call-of-duty",
+        "https://respawn.outlookindia.com/gaming/gaming-news/no-update-just-hype-inside-geometry-dashs-viral-2026-resurgence",
+        "https://opencritic.com/news/25531/12-years-later-geometry-dash-has-randomly-smashed-its-all-time-player-count-record-on-steam"
+      ],
+      "secuencia": {
+        "carpeta": "img/record_seq",
+        "n": 261
+      }
+    }
+  ],
+  "imagenes": {
+    "hook": {
+      "prompt": "A small glowing neon yellow square cube with a simple happy face jumping high over sharp neon spikes in a dark futuristic platform level, a giant dark military helmet falling behind it, neon purple and cyan lights, rhythm game vibe, 3D render, no text, no logos, sharp focus",
+      "encuadre": {
+        "o": "50% 0%",
+        "s0": 1.24,
+        "s1": 1.32,
+        "ty0": -40,
+        "ty1": -70
+      }
+    },
+    "espera": {
+      "prompt": "A cute glowing neon square cube with a simple sleepy face sitting in the center of the frame next to a tall stack of calendar pages, a big wall clock and cobwebs, dark purple neon room, 3D cartoon style, no text, no logos, sharp focus",
+      "encuadre": {
+        "o": "50% 100%",
+        "s0": 1.22,
+        "s1": 1.3,
+        "ty0": -250,
+        "ty1": -300
+      }
+    },
+    "jump": {
+      "prompt": "A glowing neon blue square cube with a simple face jumping in the center of the frame in front of an old glitchy retro TV screen showing static, a trash can with glowing broken level blocks next to it, dark neon background, 3D cartoon style, no text, no logos, sharp focus",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "creador": {
+      "prompt": "A lone game developer seen from behind, face not visible, at a desk in a cozy apartment at night, snowy window, the computer monitor in the center glowing with colorful neon geometric squares and spikes, 3D cartoon style, no text, no logos, sharp focus",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "jugadores": {
+      "prompt": "Thousands of tiny glowing neon square cubes with simple faces filling a giant futuristic digital stadium, a huge rising neon green graph arrow in the center, 3D render, vibrant neon lights, no text, no logos, sharp focus",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "record": {
+      "prompt": "A small glowing neon yellow square cube with a simple happy face standing on the top step of a winner's podium in the center of the frame, golden confetti falling, a big dark generic military helmet sitting on the lower step, dramatic stadium lights, 3D render, no text, no logos, sharp focus",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    }
+  }
+}

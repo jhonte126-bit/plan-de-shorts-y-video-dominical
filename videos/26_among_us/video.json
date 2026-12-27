@@ -1,0 +1,309 @@
+{
+ "numero": 26,
+ "slug": "among_us",
+ "juego": "Among Us",
+ "emoji": "🚀",
+ "retro": false,
+ "parte_2": false,
+ "titulo": "5 secretos de Among Us que casi nadie conoce 🚀",
+ "descripcion": "Among Us se iba a llamar SpaceMafia, nació del juego Mafia y de la película The Thing, el mapa The Airship viene de Henry Stickmin, ganó 2 premios en The Game Awards 2020, lo jugaron unos 500 millones de personas en un mes y una congresista lo jugó en Twitch ante 435.000 personas a la vez. ¿Cuál no sabías? Comenta el número 👇 #amongus #secretosgamer #shorts #gaming",
+ "etiquetas": [
+  "among us",
+  "secretos de among us",
+  "curiosidades among us",
+  "among us spacemafia",
+  "among us airship",
+  "henry stickmin",
+  "among us twitch",
+  "secretos gamer",
+  "teylor gamers"
+ ],
+ "comentario_fijado": "¿Qué color usas en Among Us? 👇 Y dime de qué juego quieres los próximos 5 secretos.",
+ "color": "#ef4444",
+ "tempo": 1.04,
+ "gancho": {
+  "texto_pantalla": "Among Us se iba a llamar SpaceMafia",
+  "resaltar": [
+   "spacemafia"
+  ],
+  "promesa": "EL ÚLTIMO ES EL MEJOR 👀",
+  "tam": 108
+ },
+ "lineas": [
+  "Among Us se iba a llamar SpaceMafia.",
+  "Uno. Nació de un juego de fiesta llamado Mafia y de una película de terror: The Thing.",
+  "Dos. El mapa The Airship viene de otro juego de los mismos creadores: Henry Stickmin.",
+  "Tres. En The Game Awards dos mil veinte ganó dos premios: mejor multijugador y mejor juego de celular.",
+  "Cuatro. En noviembre de dos mil veinte lo jugaron unos quinientos millones de personas en un solo mes.",
+  "Y cinco, el mejor: una congresista de Estados Unidos lo jugó en Twitch para pedir el voto, y la vieron cuatrocientas treinta y cinco mil personas a la vez.",
+  "¿Cuál no sabías? Comenta el número y sígueme."
+ ],
+ "guion_legible": [
+  "Among Us se iba a llamar SpaceMafia.",
+  "Uno. Nació de un juego de fiesta llamado Mafia y de una película de terror: The Thing.",
+  "Dos. El mapa The Airship viene de otro juego de los mismos creadores: Henry Stickmin.",
+  "Tres. En The Game Awards 2020 ganó dos premios: mejor multijugador y mejor juego de celular.",
+  "Cuatro. En noviembre de 2020 lo jugaron unos 500 millones de personas en un solo mes.",
+  "Y cinco, el mejor: una congresista de Estados Unidos lo jugó en Twitch para pedir el voto, y la vieron 435.000 personas a la vez.",
+  "¿Cuál no sabías? Comenta el número y sígueme."
+ ],
+ "correcciones": {
+  "Space Mafia": "SpaceMafia",
+  "Spacemafia": "SpaceMafia",
+  "Among us": "Among Us",
+  "among us": "Among Us",
+  "Stickman": "Stickmin",
+  "Stick Min": "Stickmin",
+  "Air Ship": "Airship",
+  "Twich": "Twitch",
+  "Game Award": "Game Awards",
+  "435,000": "435.000"
+ },
+ "resaltar": [
+  "among",
+  "spacemafia",
+  "mafia",
+  "fiesta",
+  "película",
+  "terror",
+  "thing",
+  "mapa",
+  "airship",
+  "creadores",
+  "henry",
+  "stickmin",
+  "awards",
+  "premios",
+  "multijugador",
+  "celular",
+  "noviembre",
+  "millones",
+  "mes",
+  "congresista",
+  "twitch",
+  "voto",
+  "vieron",
+  "vez",
+  "mejor",
+  "sígueme"
+ ],
+ "pausas": {
+  "entre_lineas": 0.32,
+  "dentro": 0.16,
+  "inicio": 0.04
+ },
+ "secretos": [
+  {
+   "titulo": "NACIÓ DE MAFIA",
+   "color": "#ef4444",
+   "imagen": "mafia",
+   "pildoras": [
+    [
+     "Idea de Marcus Bromander 💡",
+     "mafia"
+    ],
+    [
+     "Película de 1982 🎬",
+     "thing"
+    ]
+   ],
+   "vis": {
+    "tipo": "insignia",
+    "palabra": "película",
+    "texto": "🃏 MAFIA + 🎬 THE THING"
+   },
+   "resumen": "Among Us tuvo el nombre de trabajo SpaceMafia (la app aún usa com.innersloth.spacemafia); Marcus Bromander lo ideó mezclando el juego de fiesta Mafia con la película de terror The Thing (John Carpenter, 1982)",
+   "fuentes": [
+    "https://www.npr.org/2020/11/12/931304349/among-us-its-every-little-space-sausage-for-themselves",
+    "https://www.innersloth.com/the-original-among-us-game",
+    "https://gameworldobserver.com/2022/04/20/how-the-thing-inspired-innersloth-to-make-among-us",
+    "https://www.cheatsheet.com/news/among-us-had-a-different-name-before-it-officially-launched.html",
+    "https://www.wikidata.org/wiki/Q96417649",
+    "https://en.wikipedia.org/wiki/The_Thing_(1982_film)"
+   ]
+  },
+  {
+   "titulo": "OTRO JUEGO",
+   "color": "#f59e0b",
+   "imagen": "airship",
+   "pildoras": [
+    [
+     "Salió en 2021 🗺️",
+     "airship"
+    ],
+    [
+     "Del mismo estudio 🏢",
+     "creadores"
+    ]
+   ],
+   "vis": {
+    "tipo": "insignia",
+    "palabra": "henry",
+    "texto": "🎈 HENRY STICKMIN"
+   },
+   "resumen": "El mapa The Airship (31 de marzo de 2021) está inspirado en la serie Henry Stickmin, el otro juego de Innersloth (The Henry Stickmin Collection)",
+   "fuentes": [
+    "https://innersloth.itch.io/among-us/devlog/92976/new-map-henry-update",
+    "https://steamdb.info/patchnotes/6470714",
+    "https://comicbook.com/gaming/news/among-us-online-map-airship-original",
+    "https://www.gamesradar.com/uk/among-us-new-map-is-called-the-airship/"
+   ]
+  },
+  {
+   "titulo": "DOS PREMIOS",
+   "color": "#facc15",
+   "imagen": "premios",
+   "pildoras": [
+    [
+     "Le ganó a Fall Guys 🥇",
+     "multijugador"
+    ],
+    [
+     "Y a Genshin Impact 📱",
+     "celular"
+    ]
+   ],
+   "vis": {
+    "tipo": "contador",
+    "palabra": "premios",
+    "desde": 0,
+    "hasta": 2,
+    "antes": "🏆 ",
+    "despues": " PREMIOS",
+    "dur": 0.6,
+    "ancho": 560
+   },
+   "resumen": "En The Game Awards 2020 Among Us ganó Mejor Juego Multijugador (contra Fall Guys, Valorant y otros) y Mejor Juego Móvil (contra Genshin Impact y otros)",
+   "fuentes": [
+    "https://www.pocketgamer.biz/among-us-picks-up-mobile-game-of-the-year-at-the-game-awards",
+    "https://www.windowscentral.com/heres-winners-game-awards-2020",
+    "https://www.sportskeeda.com/among-us/news-among-us-wins-best-multiplayer-game-best-mobile-game-awards-the-game-awards"
+   ]
+  },
+  {
+   "titulo": "500 MILLONES",
+   "color": "#22d3ee",
+   "imagen": "millones",
+   "pildoras": [
+    [
+     "Dato de SuperData 📊",
+     "2020"
+    ],
+    [
+     "El segundo: 300 millones 🥈",
+     "mes"
+    ]
+   ],
+   "vis": {
+    "tipo": "insignia",
+    "palabra": "millones",
+    "texto": "👥 EN UN SOLO MES"
+   },
+   "resumen": "Según SuperData (Nielsen), Among Us tuvo unos 500 millones de jugadores activos en noviembre de 2020, el máximo para cualquier juego; el siguiente tenía 300 millones",
+   "fuentes": [
+    "https://www.pocketgamer.biz/news/75370/among-us-hit-500-million-monthly-active-users-in-november/",
+    "https://www.gamespot.com/articles/among-us-reportedly-has-biggest-month-ever-for-active-users-in-a-game/1100-6485759/",
+    "https://www.tweaktown.com/news/76841/among-us-is-the-most-popular-game-ever-with-500-million-monthly-users/index.html"
+   ]
+  },
+  {
+   "titulo": "JUGÓ POR EL VOTO",
+   "color": "#a855f7",
+   "imagen": "twitch",
+   "pildoras": [
+    [
+     "Ocasio-Cortez, 2020 🗳️",
+     "twitch"
+    ],
+    [
+     "Top 20 de Twitch 📺",
+     "vez"
+    ]
+   ],
+   "vis": {
+    "tipo": "contador",
+    "palabra": "vieron",
+    "desde": 0,
+    "hasta": 435,
+    "antes": "👀 ",
+    "despues": " MIL",
+    "dur": 0.9,
+    "ancho": 560
+   },
+   "flash": {
+    "palabra": "vez",
+    "color": "#d8b4fe",
+    "fuerza": 0.45
+   },
+   "resumen": "El 20 de octubre de 2020 la congresista Alexandria Ocasio-Cortez jugó Among Us en Twitch para animar a votar; llegó a unas 435.000 personas viendo a la vez, entre las 20 transmisiones más vistas de Twitch",
+   "fuentes": [
+    "https://techcrunch.com/2020/10/21/aocs-among-us-stream-topped-435000-concurrent-viewers/",
+    "https://www.cnbc.com/2020/10/21/aocs-twitch-stream-was-one-of-the-platforms-biggest-ever-.html",
+    "https://www.gamespot.com/articles/aocs-among-us-livestream-is-one-of-the-biggest-twitch-streams-ever/1100-6483569/",
+    "https://www.nme.com/news/alexandria-ocasio-cortez-among-us-stream-was-one-of-twitchs-biggest-2795069"
+   ]
+  }
+ ],
+ "imagenes": {
+  "hook": {
+   "prompt": "Inside a futuristic spaceship corridor bathed in intense red emergency alarm light, a metal floor vent in the foreground with its grate pushed open and bright light glowing out of it, sparks, thick fog, dramatic cinematic perspective",
+   "encuadre": {
+    "o": "50% 45%",
+    "s0": 1.04,
+    "s1": 1.12,
+    "ty0": 0,
+    "ty1": -20
+   }
+  },
+  "mafia": {
+   "prompt": "Close-up of colorful party game cards fanned out on a wooden table, a red card with a question mark in the center, a small toy rocket beside them, warm lamp light and blue shadows, sharp focus, vivid colors",
+   "encuadre": {
+    "o": "50% 50%",
+    "s0": 1.0,
+    "s1": 1.1,
+    "ty0": 0,
+    "ty1": -20
+   }
+  },
+  "airship": {
+   "prompt": "A giant steampunk airship with big propellers flying above golden clouds at sunset",
+   "encuadre": {
+    "o": "50% 50%",
+    "s0": 1.0,
+    "s1": 1.1,
+    "ty0": 0,
+    "ty1": -20
+   }
+  },
+  "premios": {
+   "prompt": "Two shiny golden trophies side by side on a stage with spotlights and falling red confetti",
+   "encuadre": {
+    "o": "50% 50%",
+    "s0": 1.0,
+    "s1": 1.1,
+    "ty0": 0,
+    "ty1": -20
+   }
+  },
+  "millones": {
+   "prompt": "A huge stadium crowd at night seen from above, thousands of people each holding up a glowing smartphone, hundreds of bright red and cyan screen lights, sharp focus, vivid colors",
+   "encuadre": {
+    "o": "50% 50%",
+    "s0": 1.0,
+    "s1": 1.1,
+    "ty0": 0,
+    "ty1": -20
+   }
+  },
+  "twitch": {
+   "prompt": "A streamer's gaming setup in a dark room, a big glowing monitor showing a live chat, a professional microphone on an arm, bright purple and pink neon strip lights, a white ballot box with a red check mark on the desk, sharp focus, vivid colors",
+   "encuadre": {
+    "o": "50% 50%",
+    "s0": 1.0,
+    "s1": 1.1,
+    "ty0": 0,
+    "ty1": -20
+   }
+  }
+ }
+}

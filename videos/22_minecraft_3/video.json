@@ -1,0 +1,295 @@
+{
+  "numero": 22,
+  "slug": "minecraft_3",
+  "juego": "Minecraft",
+  "emoji": "⛏️",
+  "retro": false,
+  "parte_2": true,
+  "etiqueta": "5 COSAS QUE MINECRAFT BORRÓ",
+  "titulo": "5 cosas que Minecraft borró y casi nadie recuerda ⛏️",
+  "descripcion": "Minecraft quitó las luciérnagas por las ranas, canceló unos gráficos súper realistas, borró la receta de la manzana dorada encantada, cerró Minecraft Earth y cambió los rubíes por esmeraldas. ¿Cuál no sabías? Comenta el número 👇 #minecraft #secretosgamer #shorts #gaming",
+  "etiquetas": [
+    "minecraft",
+    "cosas que minecraft borró",
+    "curiosidades minecraft",
+    "minecraft luciérnagas",
+    "minecraft rubíes",
+    "minecraft earth",
+    "manzana de notch",
+    "secretos gamer",
+    "teylor gamers"
+  ],
+  "comentario_fijado": "¿Qué le devolverías a Minecraft? 👇 Y dime de qué juego quieres los próximos 5 secretos.",
+  "color": "#22c55e",
+  "tempo": 1.04,
+  "gancho": {
+    "texto_pantalla": "Minecraft borró las luciérnagas por las ranas",
+    "resaltar": [
+      "luciérnagas"
+    ],
+    "promesa": "EL ÚLTIMO ES EL MEJOR 👀",
+    "tam": 108
+  },
+  "lineas": [
+    "Minecraft borró las luciérnagas por las ranas.",
+    "Uno. Las ranas iban a comérselas, pero en la vida real las luciérnagas son venenosas para ellas.",
+    "Dos. En dos mil diecisiete prometió gráficos súper realistas, y los canceló: eran demasiado pesados.",
+    "Tres. La manzana dorada encantada se hacía con ocho bloques de oro, hasta que borraron la receta.",
+    "Cuatro. Hubo un Minecraft para jugar en la calle con el celular, y lo cerraron por la pandemia.",
+    "Y cinco, el mejor: las esmeraldas iban a ser rubíes, pero un programador daltónico no los distinguía de la redstone.",
+    "¿Cuál no sabías? Comenta el número y sígueme."
+  ],
+  "guion_legible": [
+    "Minecraft borró las luciérnagas por las ranas.",
+    "Uno. Las ranas iban a comérselas, pero en la vida real las luciérnagas son venenosas para ellas.",
+    "Dos. En 2017 prometió gráficos súper realistas, y los canceló: eran demasiado pesados.",
+    "Tres. La manzana dorada encantada se hacía con 8 bloques de oro, hasta que borraron la receta.",
+    "Cuatro. Hubo un Minecraft para jugar en la calle con el celular, y lo cerraron por la pandemia.",
+    "Y cinco, el mejor: las esmeraldas iban a ser rubíes, pero un programador daltónico no los distinguía de la redstone.",
+    "¿Cuál no sabías? Comenta el número y sígueme."
+  ],
+  "correcciones": {
+    "Redstone": "redstone",
+    "red": "red"
+  },
+  "resaltar": [
+    "minecraft",
+    "luciérnagas",
+    "ranas",
+    "venenosas",
+    "gráficos",
+    "realistas",
+    "canceló",
+    "pesados",
+    "manzana",
+    "dorada",
+    "encantada",
+    "bloques",
+    "oro",
+    "receta",
+    "calle",
+    "celular",
+    "cerraron",
+    "pandemia",
+    "esmeraldas",
+    "rubíes",
+    "daltónico",
+    "redstone",
+    "mejor",
+    "sígueme"
+  ],
+  "pausas": {
+    "entre_lineas": 0.32,
+    "dentro": 0.16,
+    "inicio": 0.04
+  },
+  "secretos": [
+    {
+      "titulo": "COMIDA PROHIBIDA",
+      "color": "#facc15",
+      "imagen": "rana",
+      "pildoras": [
+        [
+          "Anunciadas en 2021 📢",
+          "ranas"
+        ],
+        [
+          "Ahora comen slimes 🟢",
+          "ellas"
+        ]
+      ],
+      "vis": {
+        "tipo": "tachar",
+        "palabra": "comérselas",
+        "texto": "✨ LUCIÉRNAGAS",
+        "tachar_en": "venenosas"
+      },
+      "resumen": "Mojang quitó las luciérnagas de la actualización 1.19 (The Wild Update) porque las ranas iban a comérselas y en la vida real muchas luciérnagas son venenosas para las ranas; ahora las ranas comen slimes pequeños",
+      "fuentes": [
+        "https://www.gamesradar.com/minecraft-had-to-remove-fireflies-after-players-realised-theyd-be-poisonous-to-frogs",
+        "https://www.pcgamer.com/minecraft-ditched-fireflies-in-the-119-update-so-kids-real-pet-frogs-wont-croak",
+        "https://kotaku.com/minecraft-mojang-fireflies-removes-fan-feedback-poison-1848957294"
+      ]
+    },
+    {
+      "titulo": "SE CANCELÓ",
+      "color": "#38bdf8",
+      "imagen": "graficos",
+      "pildoras": [
+        [
+          "Anunciados en el E3 2017 🎮",
+          "realistas"
+        ],
+        [
+          "Cancelados en 2019 ❌",
+          "pesados"
+        ]
+      ],
+      "vis": {
+        "tipo": "tachar",
+        "palabra": "prometió",
+        "texto": "✨ SÚPER GRÁFICOS",
+        "tachar_en": "canceló",
+        "ancho": 640
+      },
+      "resumen": "El Super Duper Graphics Pack de Minecraft se anunció en el E3 2017 y Mojang lo canceló en agosto de 2019 porque era demasiado exigente para muchos dispositivos",
+      "fuentes": [
+        "https://minecraft.net/en-us/article/super-duper-graphics-pack-ceasing-development",
+        "https://www.gamespot.com/articles/minecraft-dev-cancels-update-that-adds-new-graphic/1100-6469027",
+        "https://www.pcgamer.com/minecrafts-super-duper-graphics-pack-canceled-for-being-too-technically-demanding"
+      ]
+    },
+    {
+      "titulo": "LA RECETA",
+      "color": "#f59e0b",
+      "imagen": "manzana",
+      "pildoras": [
+        [
+          "La «manzana de Notch» 🍎",
+          "manzana"
+        ],
+        [
+          "Borrada en la 1.9 (2016) 🗑️",
+          "receta"
+        ]
+      ],
+      "vis": {
+        "tipo": "contador",
+        "palabra": "bloques",
+        "desde": 0,
+        "hasta": 8,
+        "antes": "🧱 ",
+        "despues": " BLOQUES DE ORO",
+        "dur": 0.8,
+        "ancho": 760
+      },
+      "resumen": "La manzana dorada encantada (manzana de Notch) se fabricaba con una manzana y 8 bloques de oro; Mojang borró esa receta en la versión 1.9 (2016)",
+      "fuentes": [
+        "https://minecraft-archive.fandom.com/wiki/Enchanted_Golden_Apple",
+        "https://minecraft.miraheze.org/wiki/List_of_Removed_Features",
+        "https://sportskeeda.com/minecraft/top-5-features-removed-minecraft"
+      ]
+    },
+    {
+      "titulo": "MINECRAFT EARTH",
+      "color": "#22c55e",
+      "imagen": "calle",
+      "pildoras": [
+        [
+          "Realidad aumentada 📱",
+          "calle"
+        ],
+        [
+          "Duró menos de 2 años ⏳",
+          "pandemia"
+        ]
+      ],
+      "vis": {
+        "tipo": "insignia",
+        "palabra": "cerraron",
+        "texto": "📴 CERRADO EN 2021"
+      },
+      "resumen": "Minecraft Earth, un juego de realidad aumentada para jugar en la calle con el celular, cerró el 30 de junio de 2021; Mojang dijo que la pandemia hacía casi imposible su forma de jugar",
+      "fuentes": [
+        "https://gamespot.com/articles/minecraft-earth-shutting-down-citing-coronavirus-pandemic/1100-6485894/",
+        "https://www.pcgamer.com/minecraft-earth-is-closing-in-june",
+        "https://www.macrumors.com/2021/01/06/minecraft-earth-to-shut-down-june-30/"
+      ]
+    },
+    {
+      "titulo": "ERAN RUBÍES",
+      "color": "#ef4444",
+      "imagen": "gemas",
+      "pildoras": [
+        [
+          "Mayo de 2012 📅",
+          "esmeraldas"
+        ],
+        [
+          "Daltónico: rojo y verde 🎨",
+          "daltónico"
+        ]
+      ],
+      "vis": {
+        "tipo": "tachar",
+        "palabra": "rubíes",
+        "texto": "🔴 RUBÍES",
+        "tachar_en": "distinguía"
+      },
+      "flash": {
+        "palabra": "rubíes",
+        "color": "#fca5a5",
+        "fuerza": 0.45
+      },
+      "resumen": "La moneda de los aldeanos iba a ser el rubí (captura de Jeb del 21 de mayo de 2012) y se cambió por la esmeralda porque un desarrollador daltónico (rojo y verde) no distinguía la mena de rubí de la de redstone",
+      "fuentes": [
+        "https://minecraft.wiki/w/Ruby",
+        "https://expertbeacon.com/did-ruby-exist-in-minecraft/",
+        "https://www.minecraft.net/en-us/article/taking-inventory--emerald"
+      ]
+    }
+  ],
+  "imagenes": {
+    "hook": {
+      "prompt": "Thousands of glowing yellow fireflies floating above a misty swamp at night, lily pads on dark water, moonlight",
+      "encuadre": {
+        "o": "50% 45%",
+        "s0": 1.04,
+        "s1": 1.12,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "rana": {
+      "prompt": "A small green frog sitting on a lily pad at night looking at a single glowing firefly in front of it, macro photography",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "graficos": {
+      "prompt": "A landscape made entirely of cubes and blocks with ultra realistic water reflections, god rays through fog and swaying grass at sunrise",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "manzana": {
+      "prompt": "A shiny golden apple glowing with purple magic sparkles resting on top of stacked gold blocks in a dark room",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "calle": {
+      "prompt": "A smartphone on a small tripod in an empty city street at dusk, its screen showing a floating grass cube in augmented reality",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "gemas": {
+      "prompt": "A glowing red ruby and a glowing green emerald side by side on dark cave stone, macro photography",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    }
+  },
+  "aviso_imagenes": "Imágenes ilustrativas"
+}

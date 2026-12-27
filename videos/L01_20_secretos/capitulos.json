@@ -1,0 +1,150 @@
+[
+ {
+  "t": 0,
+  "k": "intro"
+ },
+ {
+  "t": 21.109,
+  "k": "f1",
+  "n": 20,
+  "juego": "Brawl Stars",
+  "titulo": "Antes se jugaba en vertical"
+ },
+ {
+  "t": 60.678,
+  "k": "f2",
+  "n": 19,
+  "juego": "Pokémon",
+  "titulo": "Nombres escritos al revés"
+ },
+ {
+  "t": 96.312,
+  "k": "f3",
+  "n": 18,
+  "juego": "Clash Royale",
+  "titulo": "El botón de silencio"
+ },
+ {
+  "t": 134.754,
+  "k": "f4",
+  "n": 17,
+  "juego": "Free Fire",
+  "titulo": "Pensado para celulares sencillos"
+ },
+ {
+  "t": 170.182,
+  "k": "f5",
+  "n": 16,
+  "juego": "Fortnite",
+  "titulo": "El baile salió de una serie"
+ },
+ {
+  "t": 202.424,
+  "k": "f6",
+  "n": 15,
+  "juego": "Roblox",
+  "titulo": "El «oof» no era de Roblox"
+ },
+ {
+  "t": 237.027,
+  "k": "f7",
+  "n": 14,
+  "juego": "Fortnite",
+  "titulo": "Compras sin querer"
+ },
+ {
+  "t": 271.633,
+  "k": "f8",
+  "n": 13,
+  "juego": "Supercell",
+  "titulo": "Cancelar un juego es fiesta"
+ },
+ {
+  "t": 307.215,
+  "k": "f9",
+  "n": 12,
+  "juego": "Red Dead Redemption 2",
+  "titulo": "Realismo extremo"
+ },
+ {
+  "t": 337.477,
+  "k": "f10",
+  "n": 11,
+  "juego": "Red Dead Redemption 2",
+  "titulo": "Un guion gigante"
+ },
+ {
+  "t": 368.781,
+  "k": "f11",
+  "n": 10,
+  "juego": "Minecraft",
+  "titulo": "La biblioteca sin censura"
+ },
+ {
+  "t": 408.562,
+  "k": "f12",
+  "n": 9,
+  "juego": "Fortnite",
+  "titulo": "El primer Mundial"
+ },
+ {
+  "t": 442.847,
+  "k": "f13",
+  "n": 8,
+  "juego": "Five Nights at Freddy's",
+  "titulo": "Nació de un fracaso"
+ },
+ {
+  "t": 475.995,
+  "k": "f14",
+  "n": 7,
+  "juego": "Minecraft",
+  "titulo": "El poema del final"
+ },
+ {
+  "t": 509.501,
+  "k": "f15",
+  "n": 6,
+  "juego": "Roblox",
+  "titulo": "73 horas apagado"
+ },
+ {
+  "t": 538.284,
+  "k": "f16",
+  "n": 5,
+  "juego": "Roblox",
+  "titulo": "Un jardín le ganó a Fortnite"
+ },
+ {
+  "t": 570.752,
+  "k": "f17",
+  "n": 4,
+  "juego": "Pokémon",
+  "titulo": "La carta más cara"
+ },
+ {
+  "t": 600.425,
+  "k": "f18",
+  "n": 3,
+  "juego": "Fortnite",
+  "titulo": "El agujero negro"
+ },
+ {
+  "t": 637.821,
+  "k": "f19",
+  "n": 2,
+  "juego": "Minecraft",
+  "titulo": "Un viaje de 14 años"
+ },
+ {
+  "t": 674.597,
+  "k": "f20",
+  "n": 1,
+  "juego": "Pokémon",
+  "titulo": "El episodio prohibido"
+ },
+ {
+  "t": 719.284,
+  "k": "outro"
+ }
+]

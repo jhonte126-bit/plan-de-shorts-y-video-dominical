@@ -1,0 +1,287 @@
+{
+  "numero": 14,
+  "slug": "fortnite",
+  "juego": "Fortnite",
+  "imagenes": {
+    "hook": {
+      "prompt": "A gigantic swirling black hole in the sky sucking in a colorful cartoon-like island with trees, houses and rocks breaking apart and flying into the vortex, glowing purple and blue accretion ring, epic scale",
+      "encuadre": {
+        "o": "50% 45%",
+        "s0": 1.04,
+        "s1": 1.12,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "agujero": {
+      "prompt": "A lone glowing gaming monitor in a dark bedroom at night, the screen shows only a swirling black hole with a thin glowing ring, blue light on the desk, game controller on the desk",
+      "encuadre": {
+        "o": "50% 40%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "concierto": {
+      "prompt": "A colossal outdoor concert stage at night floating over the ocean, purple and pink lasers, giant glowing planets in the sky, fireworks, smoke, empty stage, epic festival atmosphere",
+      "encuadre": {
+        "o": "50% 40%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "baile": {
+      "prompt": "An empty retro disco dance floor with colorful glowing square light-up tiles, a disco ball, purple and teal spotlights, smoke, night club",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "monedas": {
+      "prompt": "A huge pile of gold coins and green dollar bills spilling out of a glowing smartphone lying on a dark table, a long paper receipt curling out, dramatic light",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": -60,
+        "ty1": -80
+      }
+    },
+    "trofeo": {
+      "prompt": "A giant shiny golden trophy cup on a stage in a huge esports arena, golden confetti falling, stacks of money in front of the trophy, blue and gold spotlights, empty arena",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": -40,
+        "ty1": -60
+      }
+    }
+  },
+  "emoji": "🕳️",
+  "retro": false,
+  "parte_2": false,
+  "titulo": "5 secretos de Fortnite que casi nadie conoce 🕳️",
+  "descripcion": "Un agujero negro se tragó Fortnite entero, más de 12 millones vieron un concierto a la vez, el baile por defecto viene de una serie de TV, Epic devolvió 245 millones de dólares y un chico de 16 años ganó 3 millones. ¿Cuál no sabías? Comenta el número 👇 #fortnite #secretosgamer #shorts #gaming",
+  "etiquetas": [
+    "fortnite",
+    "secretos de fortnite",
+    "curiosidades fortnite",
+    "fortnite agujero negro",
+    "mundial de fortnite",
+    "bugha",
+    "travis scott fortnite",
+    "secretos gamer",
+    "teylor gamers"
+  ],
+  "comentario_fijado": "¿De qué juego quieres los próximos 5 secretos? 👇 El más pedido sale primero.",
+  "color": "#7c3aed",
+  "tempo": 1.04,
+  "gancho": {
+    "texto_pantalla": "Un agujero negro se tragó Fortnite entero",
+    "resaltar": [
+      "agujero negro"
+    ],
+    "promesa": "EL ÚLTIMO ES EL MEJOR 👀",
+    "tam": 112
+  },
+  "lineas": [
+    "Un agujero negro se tragó Fortnite entero.",
+    "Uno. En dos mil diecinueve el mapa cayó en un agujero negro, y nadie pudo jugar por casi dos días.",
+    "Dos. Más de doce millones de jugadores vieron a la vez un concierto de Travis Scott dentro del juego.",
+    "Tres. El baile por defecto viene de la serie Scrubs, y su actor dijo que se lo copiaron.",
+    "Cuatro. Epic tuvo que devolver doscientos cuarenta y cinco millones de dólares por compras hechas sin querer.",
+    "Y cinco, el mejor: un chico de dieciséis años ganó tres millones de dólares en el Mundial de Fortnite.",
+    "¿Cuál no sabías? Comenta el número y sígueme."
+  ],
+  "guion_legible": [
+    "Un agujero negro se tragó Fortnite entero.",
+    "Uno. En 2019 el mapa cayó en un agujero negro, y nadie pudo jugar por casi dos días.",
+    "Dos. Más de 12 millones de jugadores vieron a la vez un concierto de Travis Scott dentro del juego.",
+    "Tres. El baile por defecto viene de la serie Scrubs, y su actor dijo que se lo copiaron.",
+    "Cuatro. Epic tuvo que devolver 245 millones de dólares por compras hechas sin querer.",
+    "Y cinco, el mejor: un chico de 16 años ganó 3 millones de dólares en el Mundial de Fortnite.",
+    "¿Cuál no sabías? Comenta el número y sígueme."
+  ],
+  "resaltar": [
+    "fortnite",
+    "agujero",
+    "negro",
+    "mapa",
+    "nadie",
+    "días",
+    "millones",
+    "concierto",
+    "travis",
+    "baile",
+    "scrubs",
+    "copiaron",
+    "epic",
+    "devolver",
+    "dólares",
+    "querer",
+    "mejor",
+    "chico",
+    "mundial",
+    "sígueme"
+  ],
+  "pausas": {
+    "entre_lineas": 0.32,
+    "dentro": 0.16,
+    "inicio": 0.04
+  },
+  "secretos": [
+    {
+      "titulo": "AGUJERO NEGRO",
+      "color": "#8b5cf6",
+      "imagen": "agujero",
+      "pildoras": [
+        [
+          "Octubre de 2019 🕳️",
+          "mapa"
+        ],
+        [
+          "¡Nadie pudo jugar! 😱",
+          "nadie"
+        ]
+      ],
+      "vis": {
+        "tipo": "contador",
+        "palabra": "casi",
+        "desde": 0,
+        "hasta": 36,
+        "antes": "⏱ ",
+        "despues": "+ HORAS",
+        "dur": 1.0
+      },
+      "resumen": "Un agujero negro se tragó el mapa en octubre de 2019 y el juego estuvo apagado más de 36 horas",
+      "fuentes": [
+        "https://www.npr.org/2019/10/15/770318763/fortnite-unveils-new-chapter-after-two-day-black-hole-shutdown",
+        "https://www.news4jax.com/news/fortnite-game-returns-after-going-to-black-hole-for-over-36-hours",
+        "https://www.gameinformer.com/2019/10/13/fortnites-map-blows-up-and-entire-game-gets-sucked-into-a-black-hole"
+      ]
+    },
+    {
+      "titulo": "EL CONCIERTO",
+      "color": "#ec4899",
+      "imagen": "concierto",
+      "pildoras": [
+        [
+          "Un concierto dentro del juego 🎤",
+          "concierto"
+        ],
+        [
+          "Travis Scott, abril de 2020",
+          "travis"
+        ]
+      ],
+      "vis": {
+        "tipo": "contador",
+        "palabra": "12",
+        "desde": 0,
+        "hasta": 12300000,
+        "antes": "👥 ",
+        "dur": 1.3
+      },
+      "resumen": "Más de 12,3 millones de jugadores vieron a la vez el concierto de Travis Scott (abril de 2020)",
+      "fuentes": [
+        "https://www.engadget.com/fortnite-travis-scott-astronomical-051908825.html",
+        "https://www.npr.org/sections/coronavirus-live-updates/2020/04/24/843631981/travis-scotts-fortnite-event-draws-record-audience"
+      ]
+    },
+    {
+      "titulo": "EL BAILE",
+      "color": "#22d3ee",
+      "imagen": "baile",
+      "pildoras": [
+        [
+          "Viene de una serie de TV 📺",
+          "serie"
+        ],
+        [
+          "Su actor: “me lo copiaron” 😤",
+          "copiaron"
+        ]
+      ],
+      "vis": {
+        "tipo": "insignia",
+        "palabra": "scrubs",
+        "texto": "📺 SCRUBS (2006)"
+      },
+      "resumen": "El baile por defecto viene del baile de Turk en la serie Scrubs; su actor, Donald Faison, dijo que se lo copiaron",
+      "fuentes": [
+        "https://www.pcgamer.com/scrubs-actor-donald-faison-doesnt-seem-happy-that-fortnite-is-using-his-dance",
+        "https://www.gamespot.com/articles/scrubs-star-on-fortnite-using-his-dance-they-jacke/1100-6463351/"
+      ]
+    },
+    {
+      "titulo": "LA DEVOLUCIÓN",
+      "color": "#facc15",
+      "imagen": "monedas",
+      "pildoras": [
+        [
+          "Compras hechas sin querer 💳",
+          "compras"
+        ],
+        [
+          "Lo ordenó el gobierno de EE. UU. ⚖️",
+          "querer"
+        ]
+      ],
+      "vis": {
+        "tipo": "contador",
+        "palabra": "245",
+        "desde": 0,
+        "hasta": 245,
+        "antes": "💸 $",
+        "despues": " MILLONES",
+        "dur": 1.1,
+        "ancho": 680
+      },
+      "resumen": "Epic tuvo que devolver 245 millones de dólares por compras hechas sin querer (orden de la FTC de EE. UU., 2023)",
+      "fuentes": [
+        "https://www.ftc.gov/news-events/news/press-releases/2023/09/ftc-announces-claims-process-fortnite-players-who-were-charged-unwanted-items",
+        "https://www.pbs.org/newshour/nation/fortnite-maker-epic-games-to-settle-ftc-case-pay-520-million-in-penalties-and-refunds"
+      ]
+    },
+    {
+      "titulo": "EL MUNDIAL",
+      "color": "#22c55e",
+      "imagen": "trofeo",
+      "pildoras": [
+        [
+          "Tenía 16 años 🎮",
+          "16"
+        ],
+        [
+          "Mundial de Fortnite 2019 🏆",
+          "mundial"
+        ]
+      ],
+      "vis": {
+        "tipo": "contador",
+        "palabra": "ganó",
+        "desde": 0,
+        "hasta": 3000000,
+        "antes": "🏆 $",
+        "dur": 1.2
+      },
+      "flash": {
+        "palabra": "ganó",
+        "color": "#fde68a",
+        "fuerza": 0.5
+      },
+      "resumen": "Bugha ganó 3 millones de dólares a los 16 años en el primer Mundial de Fortnite (2019)",
+      "fuentes": [
+        "https://www.espn.com/gaming/story/_/page/FortWC_0428a",
+        "https://www.nbcnews.com/business/business-news/pennsylvania-teenager-wins-3m-fortnite-world-cup-n1035641"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "numero": 33,
+  "slug": "street_fighter_2",
+  "juego": "Street Fighter II",
+  "emoji": "🥊",
+  "retro": true,
+  "parte_2": false,
+  "formato": "profundo",
+  "archivo": "teylor_street_fighter_26_anos.mp4",
+  "etiqueta": "3 SECRETOS DE STREET FIGHTER II",
+  "titulo": "El secreto de Street Fighter II que tardó 26 años 🥊",
+  "descripcion": "Los combos de Street Fighter II nacieron de un error que Capcom decidió dejar. Sheng Long, el maestro que Ryu mencionaba en inglés, era un error de traducción: una revista inventó en 1992 cómo desbloquearlo y Street Fighter 6 lo hizo real 31 años después. Y en 2017, un jugador descubrió combos nuevos en el juego original, 26 años después: Guinness lo registró como récord. ¿Cuál no sabías? Comenta el número 👇 #streetfighter #retro #secretosgamer #shorts #gaming",
+  "etiquetas": [
+    "street fighter",
+    "street fighter 2",
+    "street fighter ii",
+    "secretos de street fighter",
+    "sheng long",
+    "combos street fighter",
+    "juegos retro",
+    "secretos gamer",
+    "teylor gamers"
+  ],
+  "comentario_fijado": "¿Con qué personaje jugabas en Street Fighter II? 🥊👇 Y dime qué juego retro quieres que investigue.",
+  "color": "#ef4444",
+  "tempo": 1.04,
+  "gancho": {
+    "texto_pantalla": "Este secreto de Street Fighter tardó 26 años",
+    "resaltar": [
+      "26 años"
+    ],
+    "promesa": "EL ÚLTIMO ES EL MEJOR 👀",
+    "tam": 106,
+    "secuencia": {
+      "carpeta": "img/hook_seq",
+      "n": 96
+    },
+    "golpes": [
+      0.4,
+      0.85,
+      1.25,
+      1.59,
+      1.9,
+      2.25,
+      2.6
+    ]
+  },
+  "lineas": [
+    "Este secreto de Street Fighter tardó veintiséis años.",
+    "Uno. Los combos nacieron de un error. En mil novecientos noventa y uno, revisando fallos en la fase del carro, el productor Noritaka Funamizu vio que algunos golpes se encadenaban. No causaba problemas, así que lo dejaron, y hoy casi todos los juegos de pelea usan combos.",
+    "Dos. En inglés, Ryu decía que había que vencer a Sheng Long, pero era un error de traducción. En mil novecientos noventa y dos, una revista publicó de broma cómo desbloquearlo, y muchos jugadores lo intentaron. Treinta y un años después, Street Fighter seis lo hizo real.",
+    "Y tres, el mejor: en dos mil diecisiete, un jugador llamado Desk descubrió combos nuevos en el Street Fighter dos original, usando un fallo para golpear al rival en el suelo. Habían pasado veintiséis años, y Guinness lo registró como récord.",
+    "¿Cuál no sabías? Comenta el número y sígueme."
+  ],
+  "guion_legible": [
+    "Este secreto de Street Fighter tardó 26 años.",
+    "Uno. Los combos nacieron de un error. En 1991, revisando fallos en la fase del carro, el productor Noritaka Funamizu vio que algunos golpes se encadenaban. No causaba problemas, así que lo dejaron, y hoy casi todos los juegos de pelea usan combos.",
+    "Dos. En inglés, Ryu decía que había que vencer a Sheng Long, pero era un error de traducción. En 1992, una revista publicó de broma cómo desbloquearlo, y muchos jugadores lo intentaron. 31 años después, Street Fighter 6 lo hizo real.",
+    "Y tres, el mejor: en 2017, un jugador llamado Desk descubrió combos nuevos en el Street Fighter II original, usando un fallo para golpear al rival en el suelo. Habían pasado 26 años, y Guinness lo registró como récord.",
+    "¿Cuál no sabías? Comenta el número y sígueme."
+  ],
+  "correcciones": {},
+  "resaltar": [
+    "26",
+    "años",
+    "combos",
+    "error",
+    "1991",
+    "carro",
+    "funamizu",
+    "encadenaban",
+    "dejaron",
+    "sheng",
+    "long",
+    "traducción",
+    "1992",
+    "broma",
+    "31",
+    "real",
+    "2017",
+    "desk",
+    "nuevos",
+    "suelo",
+    "guinness",
+    "récord",
+    "mejor",
+    "sígueme"
+  ],
+  "pausas": {
+    "entre_lineas": 0.32,
+    "dentro": 0.16,
+    "inicio": 0.04
+  },
+  "secretos": [
+    {
+      "titulo": "EL ERROR GENIAL",
+      "color": "#ef4444",
+      "imagen": "carro",
+      "pildoras": [
+        [
+          "Hoy lo usan casi todos 🥊",
+          "usan"
+        ]
+      ],
+      "vis": [
+        {
+          "tipo": "insignia",
+          "palabra": "error",
+          "texto": "🐞 UN ERROR"
+        },
+        {
+          "tipo": "insignia",
+          "palabra": "carro",
+          "texto": "🚗 FASE DEL CARRO"
+        },
+        {
+          "tipo": "contador",
+          "palabra": "golpes",
+          "desde": 1,
+          "hasta": 4,
+          "antes": "👊 COMBO x",
+          "despues": "",
+          "dur": 0.9,
+          "ancho": 600
+        },
+        {
+          "tipo": "insignia",
+          "palabra": "dejaron",
+          "texto": "✅ LO DEJARON"
+        }
+      ],
+      "resumen": "Los combos de Street Fighter II (1991) nacieron de un error: el productor Noritaka Funamizu notó, revisando fallos en la fase de bonus del carro, que algunos golpes se podían encadenar; como no causaba otros problemas, lo dejaron y se volvió la base de los juegos de pelea",
+      "fuentes": [
+        "https://gamedeveloper.com/business/-i-street-fighter-ii-i-designer-opens-up-about-the-cancelling-bug-",
+        "https://capcom.fandom.com/wiki/Street_Fighter_II",
+        "https://gamesradar.com/10-weird-secrets-made-street-fighter-2-most-important-fighting-game-ever"
+      ],
+      "secuencia": {
+        "carpeta": "img/carro_seq",
+        "n": 462,
+        "accion": "abajo"
+      },
+      "golpes": [
+        5.67,
+        8.39,
+        8.63,
+        8.87,
+        9.11,
+        14.23,
+        14.47,
+        14.71
+      ]
+    },
+    {
+      "titulo": "MAESTRO FANTASMA",
+      "color": "#f59e0b",
+      "imagen": "revista",
+      "pildoras": [
+        [
+          "Abril de 1992 📰",
+          "1992"
+        ]
+      ],
+      "vis": [
+        {
+          "tipo": "insignia",
+          "palabra": "vencer",
+          "texto": "👻 ¿SHENG LONG?"
+        },
+        {
+          "tipo": "insignia",
+          "palabra": "revista",
+          "texto": "📰 BROMA DE REVISTA"
+        },
+        {
+          "tipo": "linea_tiempo",
+          "palabra": "31",
+          "desde": 1992,
+          "hasta": 2023,
+          "texto": "✅ ¡AHORA ES REAL!",
+          "fin_en": "real"
+        }
+      ],
+      "resumen": "En Street Fighter II, la frase de Ryu en inglés sobre vencer a 'Sheng Long' era un error de traducción (hablaba del Shoryuken); la revista EGM inventó en abril de 1992, como broma, cómo desbloquearlo, y Street Fighter 6 (2023) lo agregó como jefe opcional del modo World Tour",
+      "fuentes": [
+        "https://en.wikipedia.org/wiki/Sheng_Long",
+        "https://www.denofgeek.com/games/street-fighter-sheng-long",
+        "https://www.destructoid.com/sheng-long-location-directions-street-fighter-6/"
+      ],
+      "secuencia": {
+        "carpeta": "img/revista_seq",
+        "n": 453,
+        "accion": "abajo",
+        "brillo": 1.02
+      },
+      "flash": {
+        "palabra": "real",
+        "color": "#fff3b0",
+        "fuerza": 0.25
+      }
+    },
+    {
+      "titulo": "COMBO ESCONDIDO",
+      "color": "#22c55e",
+      "imagen": "combo",
+      "pildoras": [
+        [
+          "Marzo de 2017 📅",
+          "2017"
+        ]
+      ],
+      "vis": [
+        {
+          "tipo": "insignia",
+          "palabra": "descubrió",
+          "texto": "🕹️ COMBOS NUEVOS"
+        },
+        {
+          "tipo": "linea_tiempo",
+          "palabra": "habían",
+          "desde": 1991,
+          "hasta": 2017,
+          "texto": "⏳ 26 AÑOS",
+          "fin_en": "26"
+        },
+        {
+          "tipo": "insignia",
+          "palabra": "guinness",
+          "texto": "🏆 RÉCORD GUINNESS"
+        }
+      ],
+      "flash": {
+        "palabra": "guinness",
+        "color": "#ffffff",
+        "fuerza": 0.12
+      },
+      "resumen": "El 20 de marzo de 2017 el jugador Desk publicó combos nuevos en Street Fighter II: The World Warrior (1991), usando un fallo para golpear al rival en el suelo (OTG); Guinness lo registra como el mayor tiempo en encontrar un combo de Street Fighter II, 26 años",
+      "fuentes": [
+        "https://kotaku.com/street-fighter-ii-wizard-discovers-new-combos-26-years-1793605126",
+        "https://www.guinnessworldrecords.com/world-records/479959-longest-time-to-find-a-street-fighter-ii-combo",
+        "https://www.levelup.com/noticias/descubren-nuevos-combos-en-street-fighter-ii-the-world-warrior/"
+      ],
+      "secuencia": {
+        "carpeta": "img/combo_seq",
+        "n": 399,
+        "accion": "abajo"
+      },
+      "clics": [
+        4.2,
+        4.42,
+        4.64,
+        4.86,
+        5.08,
+        5.3,
+        5.54,
+        5.78
+      ]
+    }
+  ],
+  "imagenes": {
+    "hook": {
+      "prompt": "A glowing retro 1990s arcade cabinet in the center of a dark arcade room, its screen showing two generic pixel art martial artists in blue and green outfits fighting with colorful hit sparks, an old dusty calendar on the wall, neon red and purple light, no text, no logos, sharp focus",
+      "encuadre": {
+        "o": "50% 100%",
+        "s0": 1.22,
+        "s1": 1.3,
+        "ty0": 0,
+        "ty1": 0
+      }
+    },
+    "carro": {
+      "prompt": "Two generic martial artists in blue and green outfits, seen from behind, punching and kicking a dented red 1990s sedan car in the center of the frame on a city street, sparks and broken glass flying, 16-bit pixel art style, no faces, no text, no logos, sharp focus",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "revista": {
+      "prompt": "An open vintage 1990s video game magazine in the center of the frame on a teenager's bedroom floor next to an arcade joystick, a ghostly glowing martial arts master silhouette made of orange smoke rising from the pages, mysterious, 3D cartoon style, no readable text, no logos, sharp focus",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    },
+    "combo": {
+      "prompt": "A retro arcade joystick and six colorful buttons in the center of the frame with an explosion of glowing combo hit sparks and stars, a shiny golden trophy behind it, dark arcade background with green neon, 3D render, no text, no logos, sharp focus",
+      "encuadre": {
+        "o": "50% 50%",
+        "s0": 1.0,
+        "s1": 1.1,
+        "ty0": 0,
+        "ty1": -20
+      }
+    }
+  }
+}
