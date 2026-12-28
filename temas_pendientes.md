@@ -43,14 +43,18 @@ Por qué este orden: en los últimos 28 días lo que más retuvo fueron los jueg
 - #39 Halo «solo sale el 25 de diciembre» (formato profundo): viernes 25 de diciembre, 11:00 p. m. (las 6 se perdieron esperando la aprobación) (https://www.youtube.com/watch?v=89ETbRs0UJE)
 - #40 «NUNCA HAGAS ESTO EN MINECRAFT #1» (la galleta y el loro, formato uno): sábado 26 de diciembre, 12:00 p. m. (https://www.youtube.com/watch?v=MAbkSqUGuwM)
 - #41 «MISTERIOS DE BROOKHAVEN #1» (el código del árbol, formato uno): sábado 26 de diciembre, 6:00 p. m. (https://www.youtube.com/watch?v=87hesd_IiRE)
-
-## En preparación
 - Video largo #3, historia de Call of Duty (documental 3D): domingo 27 de diciembre, 3:00 p. m. (https://www.youtube.com/watch?v=qCk4u_LNrmw)
+- #42 «NUNCA HAGAS ESTO EN MINECRAFT #2» (la etiqueta Johnny y el vindicador): lunes 28 de diciembre, 12:00 p. m. (https://www.youtube.com/watch?v=AjMLRuZ7prQ)
+- #43 «MISTERIOS DE BROOKHAVEN #2» (los 4 pasos para explotar la planta y el cristal verde): lunes 28 de diciembre, 6:00 p. m. (https://www.youtube.com/watch?v=Ac2fXnw947E)
 
-## PROMETIDO al público para el lunes 28 de diciembre
-- 12:00 p. m.: NUNCA HAGAS ESTO EN MINECRAFT #2 (un error que castiga el juego; un dato nuevo, ver temas_usados.md)
-- 6:00 p. m.: MISTERIOS DE BROOKHAVEN #2 (ideas: la fusión de la planta de energía y el cristal verde, o el panel azul cuya clave
-  es tu propio nombre de usuario; comprobar que el lugar todavía existe en el mapa)
+## PROMETIDO al público (no fallar)
+- Miércoles 30 de diciembre: NUNCA HAGAS ESTO EN MINECRAFT #3 (un dato nuevo, ver temas_usados.md)
+- Jueves 31 de diciembre: MISTERIOS DE BROOKHAVEN #3 (idea: el panel azul cuya clave es tu propio nombre de usuario;
+  comprobar que el lugar todavía existe en el mapa)
+
+## Falta hacer
+- Martes 29 de diciembre: 2 Shorts (12:00 p. m. y 6:00 p. m.) con la fórmula "uno".
+- Domingo 3 de enero, 3:00 p. m.: historia de Mortal Kombat. Guion y escenas desde el miércoles 30.
 
 ## En cola
 Desde el 28 de diciembre todos los Shorts usan la fórmula "uno" (ver pipeline/competencia.md): Minecraft y Roblox, series numeradas.

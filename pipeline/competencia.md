@@ -4,6 +4,7 @@ Meta del canal: unos 1.500 dólares al mes. Primera puerta: poder monetizar (sus
 
 **Dónde estamos:** 49 suscriptores, 31.898 vistas, 37 videos (el 19 de diciembre: 40 suscriptores y unas 19.000 vistas).
 **27 de diciembre, 9:30 a. m.:** 60 suscriptores, 37.613 vistas, 40 videos. El Short #40 (Minecraft, un solo dato, serie «nunca le des esto») lleva 6.900 vistas en 21 horas: el mejor del canal (antes 1.600). El #41 (Brookhaven) lleva 1.300 en 15 horas, dentro de lo normal. Entre los dos días entraron unos 10 suscriptores. Falta ver si el #2 repite: un solo video no prueba la fórmula.
+**28 de diciembre, 8:45 a. m.:** 62 suscriptores. El Short #40 llega a 9.300 vistas en 45 horas: GANADOR (más de 3.000), por eso el #2 de la serie sale el 28 (#42). El #41 (Brookhaven) lleva 1.400 en 39 horas: NORMAL (1.000 a 3.000), así que el #2 cambia de gancho: empieza con la explosión (#43). El documental de Call of Duty hizo 16 vistas en 15 horas; el video largo anterior, 9 en 7 días.
 Entran unos 0,7 suscriptores por cada 1.000 vistas. Casi todos los Shorts se frenan cerca de 1.000 vistas: YouTube
 los prueba y no los empuja más. Mejores: Minecraft 1.600 y EA FC 1.300. Peores: Zelda 45, Clash of Clans 227, Free Fire 2 427.
 

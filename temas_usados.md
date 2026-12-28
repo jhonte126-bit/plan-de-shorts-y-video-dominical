@@ -46,6 +46,8 @@ solo con un enfoque distinto (por ejemplo, "5 bugs de Minecraft") y 5 secretos 1
 - Secretos de Halo (Short #39: teylor_halo_25_diciembre.mp4)
 - Nunca hagas esto en minecraft #1: Minecraft: nunca le des esto a un loro 🦜 (Short #40: teylor_minecraft_nunca_1.mp4)
 - Misterios de brookhaven #1: Brookhaven: este árbol esconde un código 🌳 (Short #41: teylor_brookhaven_misterio_1.mp4)
+- Nunca hagas esto en minecraft #2: Minecraft: nunca uses este nombre 🪓 (Short #42: teylor_minecraft_nunca_2.mp4)
+- Misterios de brookhaven #2: Brookhaven: así explota la planta nuclear ☢️ (Short #43: teylor_brookhaven_misterio_2.mp4)
 
 ## Secretos ya contados (no repetir)
 ### GTA 6
@@ -320,3 +322,9 @@ solo con un enfoque distinto (por ejemplo, "5 bugs de Minecraft") y 5 secretos 1
 - Respawn hizo Titanfall, Apex Legends (25 millones de personas en una semana) y un Medal of Honor de realidad virtual cuyo documental, Colette, ganó el Óscar en 2021
 - El tráiler de Infinite Warfare entró al récord Guinness por sus no me gusta (casi 4 millones)
 - Warzone pasó de los 100 millones de jugadores en 13 meses; Microsoft compró Activision Blizzard en 2023 por unos 69.000 millones
+
+### Minecraft (Short #42)
+- Un vindicador llamado «Johnny» en Minecraft ataca a casi todas las criaturas, no solo al jugador; el nombre viene de El resplandor (1980), y en la versión Java cambiarle el nombre con otra etiqueta no lo calma
+
+### Brookhaven (Short #43)
+- La planta nuclear de Brookhaven explota con cuatro pasos (bomba en el generador, bomba en cada turbina, palanca de desechos y válvulas en rojo); el reactor suelta un cristal verde al que los jugadores no le encuentran uso y en el núcleo roto aparece el logo de la Agencia

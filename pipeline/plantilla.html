@@ -186,7 +186,7 @@ window.ready=document.fonts.ready.then(()=>ajustar()).then(()=>Promise.all(Objec
 // Fondo animado: secretos[i].secuencia = {"carpeta":"img/record_seq","n":261} -> 0001.jpg... a 30 fps (ver escenas3d/). La cámara queda fija.
 window.PEND=[];
 function secuencia(sc,e,lt){const q=sc.sec;if(!q)return false;const n=Math.max(1,Math.min(q.n,Math.floor(lt*30+1e-4)+1));
- if(e.nq!==n){e.nq=n;e.im.src=window.BASE+q.carpeta+'/'+String(n).padStart(4,'0')+'.jpg';window.PEND.push(e.im.decode());}return true;}
+ if(e.nq!==n){e.nq=n;e.im.src=window.BASE+q.carpeta+'/'+String(n).padStart(4,'0')+'.jpg';e.pr=e.im.decode();}window.PEND.push(e.pr);return true;}
 function drawImgs(sc,lt,fade,t){for(const [k,e] of Object.entries(imgEls)){if(k!==sc.k){e.w.style.opacity=0;continue;}
  const esSec=secuencia(sc,e,lt);
  const dur=sc.e-sc.s,p=clamp(lt/dur);const c=ENC[k]||(esSec?{o:'50% 50%',s0:1,s1:1,ty0:0,ty1:0}:{o:'50% 50%',s0:1.0,s1:1.1,ty0:0,ty1:-20});
