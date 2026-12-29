@@ -181,6 +181,8 @@ window.ready=document.fonts.ready.then(()=>ajustar()).then(()=>Promise.all(Objec
  // secuencia.accion='abajo': la acción pasa debajo de los subtítulos (y 1190-1750), así que ahí casi no se oscurece
  const q3=k!=='intro'&&(SC.find(x=>x.k===k)||{}).sec;if(q3&&q3.accion==='abajo')sh.style.background='linear-gradient(to bottom,rgba(7,10,20,.72) 0%,rgba(7,10,20,.46) 20%,rgba(7,10,20,.42) 52%,rgba(7,10,20,.30) 59%,rgba(7,10,20,.02) 64%,rgba(7,10,20,.02) 88%,rgba(7,10,20,.45) 100%)';
  if(UNO&&q3)sh.style.background='linear-gradient(to bottom,rgba(7,10,20,.74) 0%,rgba(7,10,20,.50) 22%,rgba(7,10,20,.16) 31%,rgba(7,10,20,.02) 37%,rgba(7,10,20,.02) 56%,rgba(7,10,20,.34) 64%,rgba(7,10,20,.02) 73%,rgba(7,10,20,.02) 88%,rgba(7,10,20,.45) 100%)';
+ // secuencia.sub_y: altura propia de los subtítulos (px, borde de arriba) para que no tapen una cara; la franja oscura los acompaña
+ if(UNO&&q3&&q3.sub_y){const c=(q3.sub_y+37)/19.2;sh.style.background=`linear-gradient(to bottom,rgba(7,10,20,.74) 0%,rgba(7,10,20,.50) 22%,rgba(7,10,20,.16) 31%,rgba(7,10,20,.02) 37%,rgba(7,10,20,.02) ${(c-8).toFixed(1)}%,rgba(7,10,20,.36) ${c.toFixed(1)}%,rgba(7,10,20,.04) ${(c+9).toFixed(1)}%,rgba(7,10,20,.4) 100%)`;}
  if(k==='outro'&&CI.secuencia)sh.style.background='linear-gradient(to bottom,rgba(7,10,20,.74) 0%,rgba(7,10,20,.42) 22%,rgba(7,10,20,.22) 34%,rgba(7,10,20,.02) 40%,rgba(7,10,20,.02) 88%,rgba(7,10,20,.45) 100%)';
  w.appendChild(im);w.appendChild(sh);document.getElementById('imgs').appendChild(w);imgEls[k]={w,im};return im.decode();}))).then(()=>crt());
 // Fondo animado: secretos[i].secuencia = {"carpeta":"img/record_seq","n":261} -> 0001.jpg... a 30 fps (ver escenas3d/). La cámara queda fija.
@@ -314,7 +316,7 @@ function render(t){
  const ch=CHUNKS.find(c=>t>=c.start&&t<c.end);
  if(ch){const cp=easeBack((t-ch.start)/0.16);
   if(UNO&&ch.top===undefined)ch.top=medir(ch.words.map(x=>`<span style="display:inline-block;margin:0 0.07em">${esc(x.w)}</span>`).join(' '),'font-size:74px;font-weight:900;line-height:1.08;max-width:800px;display:inline-block;text-align:center').height>100?1122:1198;
-  h+=bloque(UNO?ch.top:1110,CX_LOW,800,`<span class="t o" style="--sw:13px;font-size:74px;font-weight:900;line-height:1.08;transform:scale(${(0.88+0.12*cp).toFixed(3)})">${paintKaraoke(ch,t)}</span>`);}
+  h+=bloque(UNO?(sc.sec&&sc.sec.sub_y?sc.sec.sub_y-(ch.top===1122?76:0):ch.top):1110,CX_LOW,800,`<span class="t o" style="--sw:13px;font-size:74px;font-weight:900;line-height:1.08;transform:scale(${(0.88+0.12*cp).toFixed(3)})">${paintKaraoke(ch,t)}</span>`);}
  // guía de zona segura (solo en vistas previas con --guia)
  if(window.GUIA){const z='position:absolute;background:rgba(255,0,0,.28)';
   h+=`<div style="${z};left:0;top:0;width:1080px;height:${SAFE.top}px"></div><div style="${z};left:0;top:${SAFE.bottom}px;width:1080px;height:${1920-SAFE.bottom}px"></div><div style="${z};left:${SAFE.rightLow}px;top:${SAFE.mid}px;width:${1080-SAFE.rightLow}px;height:${SAFE.bottom-SAFE.mid}px"></div>`;}

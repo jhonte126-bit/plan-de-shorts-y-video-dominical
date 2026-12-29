@@ -7,7 +7,7 @@ Golpe grave en el segundo 0 (gancho), whoosh en cada cambio de secreto, pop en c
 moneda cuando termina un contador y al llegar al cierre, tic de reloj por cada año de una línea de tiempo.
 Las escenas 3D pueden pedir sonidos con nombre: resortera, estira, madera, explosion, disparo, fuego,
 lapiz, papel, niega, cascabel, idea, motor, cohete, moneda, fallo, portal, rayo, ascensor, apagon, susto, globo,
-agua, ladrido, lancha, retro, rugido, guitarra, meteoro, salto, bloque, telefono, cajita, aire.
+agua, ladrido, lancha, retro, rugido, guitarra, meteoro, salto, bloque, telefono, cajita, aire, maullido, miau2, ronroneo, burbujas, aplauso, campanitas.
 """
 import json, math, os, random, struct, sys, wave
 
@@ -248,6 +248,57 @@ def s_cajita():  # cajita de música: melodía propia, corta
 
 def s_aire():  # paso rápido de cámara
     return ruido(0.42, lambda x: 0.10 + 0.6 * math.sin(math.pi * min(1, x / 0.42)), lambda x: 0.8 * math.sin(math.pi * min(1, x / 0.42)) ** 1.4, 61)
+
+
+def _tramos(x, P):  # interpola suave entre puntos [(t, valor), ...]
+    if x <= P[0][0]: return P[0][1]
+    for (a, va), (b, vb) in zip(P, P[1:]):
+        if x <= b: u = (x - a) / (b - a); u = u * u * (3 - 2 * u); return va + (vb - va) * u
+    return P[-1][1]
+
+
+def s_maullido(D=0.62, tono_=1.0):  # miau: la voz sube y baja mientras la boca pasa de "i" a "a" y a "u"
+    o = []; ph = 0.0
+    for k in range(int(D * SR)):
+        x = k / SR; u = x / D
+        f = tono_ * _tramos(u, [(0, 520), (0.3, 760), (0.62, 700), (1, 430)]) * (1 + 0.012 * math.sin(2 * math.pi * 7 * x)); ph += 2 * math.pi * f / SR
+        f1 = _tramos(u, [(0, 380), (0.18, 480), (0.5, 1050), (1, 480)]); f2 = _tramos(u, [(0, 2500), (0.2, 2500), (0.55, 1650), (1, 950)])
+        s = 0.0
+        for h in range(1, 13):
+            q = h * f
+            if q > 7000: break
+            s += math.sin(h * ph) * (math.exp(-((q - f1) / 330) ** 2) + 0.75 * math.exp(-((q - f2) / 480) ** 2) + 0.16 * math.exp(-((q - 3900) / 700) ** 2) + 0.05) / h ** 0.35
+        o.append(0.42 * s * min(1, u * 9) * min(1, (1 - u) * 3.2))
+    return o
+
+
+def s_miau2():  # respuesta corta y más aguda
+    return s_maullido(0.36, 1.32)
+
+
+def s_ronroneo():  # motorcito de gato: aire grave que late 24 veces por segundo
+    D = 1.7; a = ruido(D, lambda x: 0.07, lambda x: 3.4 * min(1, x * 5) * min(1, (D - x) * 4) * (0.25 + 0.75 * max(0, math.sin(2 * math.pi * 24 * x)) ** 2) * (0.75 + 0.25 * math.sin(2 * math.pi * 0.8 * x)), 71)
+    return suma(a, _n(D, lambda x: 0.12 * min(1, x * 5) * min(1, (D - x) * 4) * math.sin(2 * math.pi * 52 * x) * (0.4 + 0.6 * max(0, math.sin(2 * math.pi * 24 * x)))))
+
+
+def s_burbujas():  # burbujas que suben: gotas de tono que se estiran hacia arriba
+    random.seed(83); L = []
+    for i in range(15):
+        f = random.uniform(380, 1150); d = random.uniform(0.05, 0.11)
+        L.append(tarde(i * 0.045 + random.uniform(0, 0.05), _n(d, lambda x, f=f, d=d: 0.22 * math.sin(2 * math.pi * f * (x + 5.5 * x * x)) * math.sin(math.pi * x / d) ** 0.8)))
+    return suma(*L)
+
+
+def s_aplauso():  # público que aplaude: muchas palmas sueltas
+    random.seed(97); L = [[0.0] * int(1.7 * SR)]
+    for i in range(150):
+        t = random.uniform(0, 1.45); v = 0.75 * min(1, t * 6 + 0.35) * (1 - t / 1.7)
+        L.append(tarde(t, ruido(0.035, lambda x, c=random.uniform(0.25, 0.7): c, lambda x, v=v: v * math.exp(-95 * x), 100 + i)))
+    return suma(*L)
+
+
+def s_campanitas():  # brillo de estrellas: notas altas y suaves que caen una tras otra
+    return suma(*[tarde(i * 0.09, suma(tono(lambda x, f=f: f, 1.1, 0.10, 4), tono(lambda x, f=f: 2.76 * f, 0.5, 0.02, 9))) for i, f in enumerate((1568, 1976, 2349, 2637, 3136, 2637, 3520))])
 
 
 _mem = {}

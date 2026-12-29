@@ -1,0 +1,434 @@
+{
+ "numero": 44,
+ "slug": "gata_jellie",
+ "juego": "Minecraft",
+ "emoji": "🐱",
+ "formato": "uno",
+ "archivo": "teylor_minecraft_animales_1.mp4",
+ "serie": {
+  "nombre": "ANIMALES DE MINECRAFT",
+  "n": 1,
+  "rotulo": "SUSCRÍBETE para el #2"
+ },
+ "titulo": "Minecraft: esta gata existió de verdad 🐱",
+ "descripcion": "En Minecraft hay una gata gris con blanco que existió de verdad. Se llamaba Jellie y era la mascota del youtuber GoodTimesWithScar. En 2018 Mojang hizo un concurso para meter al juego el gato de un jugador, la comunidad votó y ganó ella. Guinness la registró como la primera mascota real añadida oficialmente a Minecraft. Jellie murió el 4 de enero de 2024, a los 17 años, pero sigue apareciendo en las aldeas: búscala gris con blanco y de ojos verdes, acércate despacio con bacalao o salmón crudo y se queda contigo. ¿Ya la tenías? Sí o no 👇 Animales de Minecraft #1. #minecraft #shorts #gatos",
+ "etiquetas": [
+  "minecraft",
+  "jellie minecraft",
+  "gato jellie",
+  "gata de minecraft",
+  "gatos de minecraft",
+  "goodtimeswithscar",
+  "animales de minecraft",
+  "datos de minecraft",
+  "curiosidades de minecraft",
+  "minecraft español",
+  "mascotas minecraft",
+  "teylor gamers"
+ ],
+ "comentario_fijado": "¿Ya tenías a Jellie en tu mundo? Sí o no 👇🐱 El #2 es un animal que casi no existe 👀",
+ "color": "#0891b2",
+ "musica": {
+  "estilo": "espacial",
+  "compases": 14,
+  "brillos": [
+   10.95,
+   12.7
+  ],
+  "suave": [
+   [
+    10.6,
+    13.8
+   ]
+  ]
+ },
+ "resumen": "Jellie, la gata gris con blanco de Minecraft, era la mascota real del youtuber GoodTimesWithScar: ganó el concurso de 2018, Guinness la registró como primera mascota real añadida al juego y murió en enero de 2024 a los 17 años",
+ "fuentes": [
+  "https://www.guinnessworldrecords.com/world-records/561896-first-real-life-pet-officially-added-to-minecraft",
+  "https://minecraft.wiki/w/Cat",
+  "https://sportskeeda.com/minecraft/popular-minecraft-cat-jellie-passed-away-fans-send-heartfelt-condolences",
+  "https://feedback.minecraft.net/hc/en-us/community/posts/22938105724685-Add-Queen-Jellie-Lives-On-Minecraft-Splash-Text-to-Honor-Jellie-the-Cat"
+ ],
+ "resaltar": [
+  "gata",
+  "existió",
+  "verdad",
+  "jellie",
+  "mascota",
+  "youtuber",
+  "concurso",
+  "votado",
+  "ganó",
+  "récord",
+  "guinness",
+  "murió",
+  "17",
+  "sigue",
+  "aldeas",
+  "gris",
+  "verdes",
+  "pescado",
+  "contigo",
+  "dos"
+ ],
+ "retro": false,
+ "imagenes": {},
+ "correcciones": {},
+ "tempo": 1.12,
+ "gancho": {
+  "texto_pantalla": "Esta gata existió de verdad",
+  "resaltar": [
+   "existió"
+  ],
+  "promesa": "Y SIGUE EN TU ALDEA 👀",
+  "tam": 112,
+  "sonidos": [
+   [
+    0.0,
+    "maullido",
+    0.55
+   ],
+   [
+    0.88,
+    "portal",
+    0.35
+   ],
+   [
+    1.04,
+    "globo",
+    0.6
+   ],
+   [
+    1.08,
+    "campanitas",
+    0.4
+   ],
+   [
+    1.56,
+    "miau2",
+    0.45
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/hook_seq",
+   "n": 63,
+   "brillo": 1.06
+  }
+ },
+ "lineas": [
+  "Esta gata de Minecraft existió de verdad.",
+  "Se llamaba Jellie, y era la mascota de un youtuber al que le dicen Scar.",
+  "En dos mil dieciocho hubo un concurso: el gato más votado entraba al juego. Ganó ella, y hasta tiene un récord Guinness.",
+  "Jellie murió en enero de dos mil veinticuatro, con diecisiete años.",
+  "Pero sigue en las aldeas. Búscala: gris con blanco, y ojos verdes. Dale pescado crudo, y se queda contigo.",
+  "¿Ya la tenías? Sí o no. El número dos es un animal que casi no existe. Sígueme."
+ ],
+ "pausas": {
+  "entre_lineas": 0.17,
+  "dentro": 0.11,
+  "inicio": 0.04
+ },
+ "cierre": {
+  "pregunta": "¿YA LA<br><b>TENÍAS?</b>",
+  "respuesta": "SÍ o NO 👇",
+  "tam": 128,
+  "motivo": "El #2 casi no existe 🔔",
+  "bucle": true,
+  "sonidos": [
+   [
+    0.27,
+    "miau2",
+    0.4
+   ],
+   [
+    1.3,
+    "agua",
+    0.5
+   ],
+   [
+    1.5,
+    "burbujas",
+    0.5
+   ],
+   [
+    2.4,
+    "burbujas",
+    0.4
+   ],
+   [
+    2.9,
+    "rayo",
+    0.45
+   ],
+   [
+    3.9,
+    "aire",
+    0.4
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/cierre_seq",
+   "n": 144,
+   "brillo": 1.06
+  }
+ },
+ "secretos": [
+  {
+   "titulo": "SE LLAMABA JELLIE",
+   "color": "#f59e0b",
+   "imagen": "casa",
+   "pildoras": [
+    [
+     "Mascota de un youtuber 🎬",
+     "mascota"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.02,
+     "aire",
+     0.35
+    ],
+    [
+     0.42,
+     "bloque",
+     0.5
+    ],
+    [
+     0.47,
+     "idea",
+     0.4
+    ],
+    [
+     1.02,
+     "aire",
+     0.4
+    ],
+    [
+     1.68,
+     "globo",
+     0.5
+    ],
+    [
+     1.95,
+     "ronroneo",
+     0.7
+    ],
+    [
+     2.5,
+     "miau2",
+     0.35
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/casa_seq",
+    "n": 94,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "EL CONCURSO",
+   "color": "#22c55e",
+   "imagen": "votos",
+   "pildoras": [
+    [
+     "El más votado entraba 🗳️",
+     "concurso"
+    ],
+    [
+     "Récord Guinness 🏅",
+     "ganó"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.16,
+     "bloque",
+     0.6
+    ],
+    [
+     0.2,
+     "moneda",
+     0.4
+    ],
+    [
+     1.42,
+     "papel",
+     0.35
+    ],
+    [
+     1.9,
+     "papel",
+     0.35
+    ],
+    [
+     2.4,
+     "papel",
+     0.35
+    ],
+    [
+     2.9,
+     "papel",
+     0.35
+    ],
+    [
+     3.7,
+     "globo",
+     0.6
+    ],
+    [
+     3.72,
+     "aplauso",
+     0.9
+    ],
+    [
+     3.76,
+     "campanitas",
+     0.4
+    ],
+    [
+     4.78,
+     "bloque",
+     0.9
+    ],
+    [
+     4.82,
+     "moneda",
+     0.6
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/votos_seq",
+    "n": 173,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "17 AÑOS",
+   "color": "#a78bfa",
+   "imagen": "cielo",
+   "pildoras": [
+    [
+     "Enero de 2024 🕊️",
+     "enero"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.1,
+     "campanitas",
+     0.45
+    ],
+    [
+     0.5,
+     "portal",
+     0.18
+    ],
+    [
+     1.9,
+     "campanitas",
+     0.7
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/cielo_seq",
+    "n": 96,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "BÚSCALA ASÍ",
+   "color": "#10b981",
+   "imagen": "aldea",
+   "pildoras": [
+    [
+     "Sigue en las aldeas 🏡",
+     "aldeas"
+    ],
+    [
+     "Gris y de ojos verdes 💚",
+     "gris"
+    ],
+    [
+     "Pescado crudo 🐟",
+     "pescado"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.1,
+     "miau2",
+     0.3
+    ],
+    [
+     1.12,
+     "aire",
+     0.35
+    ],
+    [
+     1.42,
+     "aire",
+     0.3
+    ],
+    [
+     1.76,
+     "globo",
+     0.55
+    ],
+    [
+     1.82,
+     "maullido",
+     0.5
+    ],
+    [
+     2.5,
+     "aire",
+     0.4
+    ],
+    [
+     3.02,
+     "cascabel",
+     0.35
+    ],
+    [
+     3.52,
+     "aire",
+     0.3
+    ],
+    [
+     4.1,
+     "papel",
+     0.6
+    ],
+    [
+     4.22,
+     "papel",
+     0.5
+    ],
+    [
+     4.62,
+     "idea",
+     0.4
+    ],
+    [
+     4.74,
+     "ronroneo",
+     0.85
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/aldea_seq",
+    "n": 165,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  }
+ ]
+}

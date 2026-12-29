@@ -60,7 +60,8 @@ def subida(t1, dur, v=.3):
 
 def zona(t): return sum(t >= e - .01 for e in ENTRADAS)   # 0 gancho, 1..n secretos, n+1 cierre
 ULT = len(ENTRADAS) - 1
-def callado(t): return MEJOR - 2.2 * 4 * PASO <= t < MEJOR - .01   # silencio de medio compás antes del mejor secreto
+def suave(t): return any(a <= t < b for a, b in M.get('suave', []))   # momento tranquilo: sin batería ni bajo, solo acordes y campanitas
+def callado(t): return MEJOR - 2.2 * 4 * PASO <= t < MEJOR - .01 or suave(t)   # silencio de medio compás antes del mejor secreto
 
 
 def chip():
@@ -86,7 +87,7 @@ def espacial():
     oct_ = [0, 0, 12, 0, 7, 0, 12, 10]
     for c in range(COMP):
         t = c * 16 * PASO; A = ac[c % 4]; L = 16 * PASO; x = ej(L + .9); env = np.minimum(1, x / .5) * np.minimum(1, np.maximum(0, (L + .9 - x)) / .9); cu = np.zeros(len(x))
-        if callado(t): env = env * .3
+        if callado(t) and not suave(t): env = env * .3
         for m in A[1:]:
             for de in (-.07, .05): f = hz(m + de); cu += 2 * ((f * x + m * .37) % 1) - 1
         pon(t, .075 * env * bajos(cu, 700 + 500 * (c % 4 == 3) + (500 if zona(t) >= ULT else 0)))

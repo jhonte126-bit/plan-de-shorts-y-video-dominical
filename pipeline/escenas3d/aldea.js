@@ -1,0 +1,14 @@
+// Aldea de bloques propia (nació en johnny.html). const w=aldea({c1..c4,niebla,sol}); w(t,d): el suelo corre d metros. w.todo = todo lo que se puede esconder.
+import {T,R,V,s,mat,luz,caja,grupo,aura,sol,cielo} from './base3d.js';
+export function aldea(o={}){cielo([0,o.c1||'#33206e'],[.4,o.c2||'#9a3f8c'],[.6,o.c3||'#f4796a'],[.74,o.c4||'#ffc27c'],[1,'#ffd9a0']);s.fog=new T.Fog(o.niebla||'#ec8f78',15,46);sol(o.sol||'#ffe9cc',o.fuerza||2.7,-6,11,10,12);s.environmentIntensity=.3;const P=12,G=grupo(),ge=caja(1,1,1,'#fff',0,0,0,.09).geometry,M4=new T.Matrix4(),c=new T.Color(),A=[],AZ=[];s.add(G);
+ for(let x=-9;x<=8;x++)for(let z=0;z<P;z++){const cen=Math.abs(x+.5)<2,h=!cen&&Math.abs(x+.5)>5&&R()<.35?1:0;AZ.push([x,z,h,cen?['#d9a566','#cf9a5a','#e0ae70'][Math.floor(R()*3)]:['#6fbf4a','#7bcb55','#62b142','#84d160'][Math.floor(R()*4)]]);}
+ for(let q=-4;q<1;q++)for(const [x,z,h,col] of AZ){A.push([x+.5,h-.5,z+.5+q*P,col]);if(h)A.push([x+.5,-.5,z+.5+q*P,'#8a5f3b']);}
+ const inst=(L,mt)=>{const m=new T.InstancedMesh(ge,mt,L.length);L.forEach(([x,y,z,col,k=1],i)=>{M4.makeScale(k,k,k);M4.setPosition(x,y,z);m.setMatrixAt(i,M4);m.setColorAt(i,c.set(col));});m.castShadow=m.receiveShadow=true;m.frustumCulled=false;G.add(m);};inst(A,mat('#ffffff',{roughness:.9}));
+ const H=[],TT=[],LH=[];for(let i=0;i<34;i++){const a=R()*6.28,q=R()*1.5;LH.push([Math.cos(a)*q,(R()-.3)*1.9,Math.sin(a)*q,['#3fae58','#51c26a','#2f9a4a','#66cf78'][i%4],.7+R()*.45]);}
+ const pa=mat('#f3e2c4',{roughness:.85}),vi=mat('#7a4d2b',{roughness:.85}),te=[mat('#b5433f',{roughness:.8}),mat('#3f6fa8',{roughness:.8})],ve=luz('#ffd27a',1.6);
+ for(let q=-4;q<1;q++){for(const [x,z,h] of [[4.0,3,3],[-4.4,9.5,4]]){for(let i=0;i<h;i++)TT.push([x,i+.5,z+q*P,i%2?'#7a5230':'#8b5f35',.8]);LH.forEach(([a,b,d,col,k])=>H.push([x+a,h+.4+b,z+q*P+d,col,k]));}
+  [[-4.3,3.5,0],[4.5,8.6,1]].forEach(([x,z,n])=>{const g=grupo(),d=x<0?1:-1;g.add(caja(3,2.5,3.2,pa,0,1.25,0,.06));for(const a of [-1.45,1.45])for(const b of [-1.55,1.55])g.add(caja(.26,2.6,.26,vi,a,1.3,b,.04));for(let i=0;i<4;i++)g.add(caja(3.7-i*.95,.5,3.8,te[n],0,2.7+i*.44,0,.06));for(const zz of [-.75,.75])g.add(caja(.08,.75,.7,ve,d*1.5,1.5,zz,.03),caja(.1,.85,.08,vi,d*1.52,1.5,zz,.02));for(const a of [-.75,.75])g.add(caja(.7,.75,.08,ve,a,1.5,1.61,.03),caja(.08,.85,.1,vi,a,1.5,1.63,.02));g.position.set(x,0,z+q*P);G.add(g);});
+  for(const [x,z] of [[-2.35,0],[2.35,6]]){const f=grupo(caja(.16,1.5,.16,vi,0,.75,0,.03),caja(.34,.4,.34,luz('#ffc94d',2.6),0,1.65,0,.06),caja(.42,.1,.42,vi,0,1.9,0,.03));f.position.set(x,0,z+q*P);G.add(f);}}
+ inst(H,mat('#ffffff',{roughness:.85}));inst(TT,mat('#ffffff',{roughness:.95}));
+ const so=new T.Mesh(new T.SphereGeometry(8,40,30),new T.MeshBasicMaterial({color:'#ffe9a8',fog:false}));so.position.set(0,1.5,-80);s.add(so);const au=aura('#ffb35c',0,2,-79,34,.4);
+ const f=(t,d=0)=>{G.position.z=((d%P)+P)%P;};f.todo=[G,so,au];f.G=G;return f;}

@@ -48,6 +48,8 @@ solo con un enfoque distinto (por ejemplo, "5 bugs de Minecraft") y 5 secretos 1
 - Misterios de brookhaven #1: Brookhaven: este árbol esconde un código 🌳 (Short #41: teylor_brookhaven_misterio_1.mp4)
 - Nunca hagas esto en minecraft #2: Minecraft: nunca uses este nombre 🪓 (Short #42: teylor_minecraft_nunca_2.mp4)
 - Misterios de brookhaven #2: Brookhaven: así explota la planta nuclear ☢️ (Short #43: teylor_brookhaven_misterio_2.mp4)
+- Animales de minecraft #1: Minecraft: esta gata existió de verdad 🐱 (Short #44: teylor_minecraft_animales_1.mp4)
+- Animales de minecraft #2: Minecraft: el ajolote solo vive en México 🇲🇽 (Short #45: teylor_minecraft_animales_2.mp4)
 
 ## Secretos ya contados (no repetir)
 ### GTA 6
@@ -328,3 +330,9 @@ solo con un enfoque distinto (por ejemplo, "5 bugs de Minecraft") y 5 secretos 1
 
 ### Brookhaven (Short #43)
 - La planta nuclear de Brookhaven explota con cuatro pasos (bomba en el generador, bomba en cada turbina, palanca de desechos y válvulas en rojo); el reactor suelta un cristal verde al que los jugadores no le encuentran uso y en el núcleo roto aparece el logo de la Agencia
+
+### Minecraft (Short #44)
+- Jellie, la gata gris con blanco de Minecraft, era la mascota real del youtuber GoodTimesWithScar: ganó el concurso de 2018, Guinness la registró como primera mascota real añadida al juego y murió en enero de 2024 a los 17 años
+
+### Minecraft (Short #45)
+- El ajolote de Minecraft solo vive libre en Xochimilco (México): de unos 6.000 por km² en 1998 a 36 en 2014 según la UNAM; el azul sale 1 de cada 1.200 crías, según se cuenta por los que quedaban libres

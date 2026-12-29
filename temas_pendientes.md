@@ -46,14 +46,16 @@ Por qué este orden: en los últimos 28 días lo que más retuvo fueron los jueg
 - Video largo #3, historia de Call of Duty (documental 3D): domingo 27 de diciembre, 3:00 p. m. (https://www.youtube.com/watch?v=qCk4u_LNrmw)
 - #42 «NUNCA HAGAS ESTO EN MINECRAFT #2» (la etiqueta Johnny y el vindicador): lunes 28 de diciembre, 12:00 p. m. (https://www.youtube.com/watch?v=AjMLRuZ7prQ)
 - #43 «MISTERIOS DE BROOKHAVEN #2» (los 4 pasos para explotar la planta y el cristal verde): lunes 28 de diciembre, 6:00 p. m. (https://www.youtube.com/watch?v=Ac2fXnw947E)
+- #44 «ANIMALES DE MINECRAFT #1» (Jellie, la gata que existió de verdad): martes 29 de diciembre, 12:00 p. m. (https://www.youtube.com/watch?v=wUHPXBVoNhg)
+- #45 «ANIMALES DE MINECRAFT #2» (el ajolote de Xochimilco y el azul): martes 29 de diciembre, 6:00 p. m. (https://www.youtube.com/watch?v=HkBpklbZR4E)
 
 ## PROMETIDO al público (no fallar)
 - Miércoles 30 de diciembre: NUNCA HAGAS ESTO EN MINECRAFT #3 (un dato nuevo, ver temas_usados.md)
 - Jueves 31 de diciembre: MISTERIOS DE BROOKHAVEN #3 (idea: el panel azul cuya clave es tu propio nombre de usuario;
   comprobar que el lugar todavía existe en el mapa)
+- Viernes 1 de enero: ANIMALES DE MINECRAFT #3 (otro animal con historia de la vida real; se prometió en el #45)
 
 ## Falta hacer
-- Martes 29 de diciembre: 2 Shorts (12:00 p. m. y 6:00 p. m.) con la fórmula "uno".
 - Domingo 3 de enero, 3:00 p. m.: historia de Mortal Kombat. Guion y escenas desde el miércoles 30.
 
 ## En cola
