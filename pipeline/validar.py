@@ -95,7 +95,7 @@ def main():
             errores.append('falta "serie": {"nombre", "n", "rotulo"}')
 
     if '--registrar' in a:
-        registrar(cfg); return
+        sin_costos(d); registrar(cfg); return
 
     # título
     prob = revisar_titulo(cfg.get('titulo', ''), cfg['juego'])
@@ -213,6 +213,15 @@ def escribir_guion(cfg):
         L.append(f'- {i}. {s["resumen"]}: ' + ' y '.join(s['fuentes']))
     open(out, 'w', encoding='utf-8').write('\n'.join(L) + '\n')
     print('guion escrito en', out)
+
+
+def sin_costos(d):
+    """El repositorio es público: quita de transcripcion.json el costo y el saldo de la cuenta de voz."""
+    p = os.path.join(d, 'transcripcion.json')
+    if not os.path.exists(p): return
+    t = json.load(open(p, encoding='utf-8'))
+    for k in ('cost_usd', 'billed_quantity', 'billed_unit', 'rate', 'balance_after_usd'): t.pop(k, None)
+    json.dump(t, open(p, 'w', encoding='utf-8'), ensure_ascii=False)
 
 
 def registrar(cfg):
