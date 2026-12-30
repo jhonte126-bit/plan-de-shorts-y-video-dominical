@@ -1,0 +1,22 @@
+<!doctype html><html><head><meta charset="utf-8"></head><body style="margin:0;background:#000;overflow:hidden"><canvas id="c" width="1920" height="1080"></canvas>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/","cannon-es":"./node_modules/cannon-es/dist/cannon-es.js"}}</script>
+<script type="module">
+// Video largo L04: historia de Mortal Kombat. Miniatura (dioramas propios: ningún personaje ni gráfico del juego).
+import * as K from './mk_kit.js';
+const {T,R,cl,sm,mix,V,tr,rebote,pulso,s,cam,mat,luz,caja,bola,cil,cono,grupo,lienzo,aura,foco,punto,chispa,confeti,humo,chispas,placa,arranca,letras,contador,
+ PI,F,cam3,plato,cuarto,gente,jefe,anda,quieto,sienta,teclea,alegre,carga,parpadea,carton,maleta,control,tele,puesto,ventanas,edificio,ciudad,estrellas,luna,lluvia,ORO,monedas,moneda,fajo,juego,cartel,corre,haz,arbolito,palmera,
+ FR,ESP,boon,tobias,daniel,carlos,divizio,malecki,jefazo,rotulo,nom,sale,estampa,sello,POSE,lucha,pon,entre,acto,pasos,ninja,estrella,estatua,pelea2d,pantalla,arcade,juega,apaga,campo,fuego,rayo,cartucho,camarita,trastos,tela,palomita,mazo,cupula,
+ maniqui,mascara,en,rim,mesa,lampara,dice,sala,salon,oficina,papel,boton,calle}=K;
+const E={};
+const PL=(a,b,c,p,o={})=>plato({cielo:[a,b,c],piso:p,luz:['#ffe6c4',2.3,-5,10,8],amb:.32,...o});
+E.mini=()=>{PL('#120406','#4a0d08','#d8460e','#3a1410',{brillo:.55,amb:.34,luz:['#ffe2c0',2.6,-4,9,8]});rim('#ff7a1a','#36a8ff',60);
+ const st=estatua({k:1.25,x:-3.0,z:-.2,g:FR+.22});const q=letras('?',.7,.18,mat('#a30d14'));q.rotation.y=.22;q.position.set(-2.86,2.86,.62);s.add(q);
+ const a=ninja('#f5b80c',{k:1.25,x:.35,z:.7,g:FR-.05}),b=ninja('#1d8fff',{k:1.25,x:3.05,z:.2,g:FR+.2});
+ const f1=fuego(-.9,0,-1.6,{w:1.7,n:190,h:3.1,r:.26}),f2=fuego(1.8,0,-1.8,{w:1.9,n:190,h:3.6,r:.28}),f3=fuego(4.6,0,-1.6,{w:1.7,n:190,h:3.1,r:.26});
+ for(let i=0;i<26;i++){const c=bola(.03+.03*R(),luz('#ffb020',2.2),-6+12*R(),.6+5*R(),-1.5+2.6*R());c.castShadow=false;s.add(c);}
+ punto('#ffd9a0',9,.8,3.2,4.2,9);
+ for(const n of [a,b])for(const d of [-1,1]){const c=caja(.06,.075,.24,'#14100c',.31,.485,d*.135,.02);c.rotation.x=-d*.38;n.cab.add(c);}
+ return t=>{acto(st,t,[[0,'cruza']]);acto(a,t,[[0,'guardia']]);acto(b,t,[[0,'guardia']]);[f1,f2,f3].forEach(f=>{const u=f&&(f.tick||f);if(typeof u==='function')u(t);});cam3(t,[[0,.1,2.3,8.2,.1,2.75,0],[9,.1,2.3,8.2,.1,2.75,0]]);};};
+for(const k in E){const f=E[k];E[k]=()=>{const u=f(),w=t=>{u(t);chispas(t);};w.bloom=u.bloom;return w;};}
+arranca(E,[.24,.5,.9]);
+</script></body></html>
