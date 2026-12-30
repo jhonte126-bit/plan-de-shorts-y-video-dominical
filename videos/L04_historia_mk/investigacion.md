@@ -69,3 +69,14 @@ L. Syfy Wire (versión de Super Nintendo), Mental Floss, Smithsonian
 
 ## Falta comprobar
 - Carlos Pesina hoy; cifra de ventas de la serie en 2024–2026; película de 2021 y Mortal Kombat II (2026); fecha exacta de la quiebra (12 de febrero de 2009).
+
+## Hallazgos de la última revisión (30 dic)
+
+- **Serie, ~100 millones de copias:** lista de sagas más vendidas (Wikipedia), Video Game Sales Wiki y VGChartz. En el guion va «ronda los cien millones».
+- **Mortal Kombat 11:** más de 12 millones (K).
+- **Récord Guinness de Ed Boon:** voz de Scorpion durante más tiempo en videojuegos: 31 años y 20 días al 19 de septiembre de 2023.
+- **Brown contra EMA:** audiencia el 2 de noviembre de 2010, sentencia el 27 de junio de 2011, 7 a 2. La jueza Kagan llamó «icónico» a Mortal Kombat y habló de la mitad de los asistentes de la Corte.
+- **Van Damme y la película de 1995:** le ofrecieron Johnny Cage, pero estaba comprometido con Street Fighter (Fortress of Solitude, PC Gamer, Looper). Va con «cuentan que».
+- **Carlos Pesina:** director de acción y captura de movimiento en Mortal Kombat 1 (créditos en IMDb).
+- **Los actores:** «three grand or a cabinet» (A).
+- No se usa la anécdota del grito de Raiden (solo una fuente).
