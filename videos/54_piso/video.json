@@ -1,0 +1,481 @@
+{
+ "numero": 54,
+ "slug": "brookhaven_tercer_piso",
+ "juego": "Brookhaven",
+ "emoji": "🏥",
+ "formato": "uno",
+ "archivo": "teylor_brookhaven_misterio_4.mp4",
+ "serie": {
+  "nombre": "MISTERIOS DE BROOKHAVEN",
+  "n": 4,
+  "rotulo": "SUSCRÍBETE para el #5"
+ },
+ "titulo": "Brookhaven: no entres al tercer piso 🏥",
+ "descripcion": "En octubre Brookhaven renovó el hospital y le puso dos pisos más. En el tercero hay un letrero de prohibido el paso, pero tu personaje se puede apretar y entrar: adentro todo está abandonado, hay un líquido verde en el suelo y salas de la Agencia. Según los que ya entraron, en una mesa hay un cuerpo que no parece humano y un botón que prende fuego. Y en la sala de rayos X hay un túnel oscuro que sale al otro lado: lleva linterna. ¿Tú entrarías? Sí o no 👇 Misterios de Brookhaven #4. #brookhaven #roblox #shorts",
+ "etiquetas": [
+  "brookhaven",
+  "roblox",
+  "brookhaven rp",
+  "secretos de brookhaven",
+  "misterios de brookhaven",
+  "hospital brookhaven",
+  "la agencia brookhaven",
+  "tercer piso hospital brookhaven",
+  "roblox español",
+  "curiosidades de roblox",
+  "rayos x brookhaven",
+  "teylor gamers"
+ ],
+ "comentario_fijado": "¿Tú entrarías al tercer piso? Sí o no 👇🏥 Hoy a las 6: el rayo que cambia a tu aldeano ⚡",
+ "color": "#22c55e",
+ "musica": {
+  "estilo": "espacial",
+  "compases": 17,
+  "brillos": []
+ },
+ "resumen": "El hospital de Brookhaven se renovó el 9 de octubre de 2026 (dos pisos más); el tercer piso dice «AREA CLOSED, DO NOT ENTER», pero se puede pasar apretándose: está abandonado, con líquido verde y salas de la Agencia; una guía cuenta que hay un cuerpo raro y un botón que prende fuego; en rayos X hay un túnel oscuro que sale al otro lado",
+ "fuentes": [
+  "https://brookhaven.fandom.com/wiki/Brookhaven_Map_History",
+  "https://brookhaven.fandom.com/wiki/Brookhaven_General_Hospital",
+  "https://www.ccaster.com/brookhaven-hospital-update-secrets/",
+  "https://www.youtube.com/watch?v=SFwBUCEhJR0"
+ ],
+ "resaltar": [
+  "no",
+  "tercer",
+  "hospital",
+  "octubre",
+  "dos",
+  "prohibido",
+  "aprietas",
+  "abandonado",
+  "verde",
+  "cuerpo",
+  "humano",
+  "botón",
+  "fuego",
+  "túnel",
+  "oscuro",
+  "linterna",
+  "entrarías",
+  "rayo",
+  "aldeano"
+ ],
+ "retro": false,
+ "imagenes": {},
+ "correcciones": {},
+ "tempo": 1.14,
+ "gancho": {
+  "texto_pantalla": "No entres aquí",
+  "resaltar": [
+   "No"
+  ],
+  "promesa": "¿QUÉ ESCONDEN? 😨",
+  "tam": 128,
+  "sonidos": [
+   [
+    0.32,
+    "madera",
+    0.7
+   ],
+   [
+    0.78,
+    "madera",
+    0.8
+   ],
+   [
+    1.12,
+    "miel",
+    0.6
+   ],
+   [
+    1.28,
+    "madera",
+    0.95
+   ],
+   [
+    1.47,
+    "estira",
+    0.6
+   ],
+   [
+    1.6,
+    "susto",
+    0.7
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/hook_seq",
+   "n": 60,
+   "brillo": 1.06
+  }
+ },
+ "lineas": [
+  "No entres al tercer piso de este hospital.",
+  "Brookhaven lo renovó en octubre y le puso dos pisos más. En el último hay un letrero: prohibido el paso.",
+  "Pero si empujas, te aprietas y pasas. Adentro todo está abandonado, y hay un líquido verde en el suelo.",
+  "Según los que ya entraron, en una mesa hay un cuerpo que no parece humano. Y un botón que prende fuego.",
+  "¿La otra sorpresa? En rayos equis hay un túnel oscuro que sale al otro lado. Lleva linterna.",
+  "¿Tú entrarías? Sí o no. A las seis: el rayo que cambia a tu aldeano. Sígueme."
+ ],
+ "pausas": {
+  "entre_lineas": 0.17,
+  "dentro": 0.11,
+  "inicio": 0.04
+ },
+ "cierre": {
+  "pregunta": "¿TÚ<br><b>ENTRARÍAS?</b>",
+  "respuesta": "SÍ o NO 👇",
+  "tam": 118,
+  "motivo": "Hoy a las 6: el rayo ⚡",
+  "bucle": true,
+  "sonidos": [
+   [
+    0.96,
+    "madera",
+    0.55
+   ],
+   [
+    1.5,
+    "madera",
+    0.8
+   ],
+   [
+    1.58,
+    "agua",
+    0.35
+   ],
+   [
+    2.15,
+    "rayo",
+    0.9
+   ],
+   [
+    2.48,
+    "idea",
+    0.55
+   ],
+   [
+    3.1,
+    "madera",
+    0.9
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/cierre_seq",
+   "n": 137,
+   "brillo": 1.06
+  }
+ },
+ "secretos": [
+  {
+   "titulo": "CAMBIÓ EN OCTUBRE",
+   "color": "#38bdf8",
+   "imagen": "pisos",
+   "pildoras": [
+    [
+     "Prohibido el paso ⛔",
+     "prohibido"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     1.05,
+     "madera",
+     0.55
+    ],
+    [
+     1.55,
+     "aire",
+     0.4
+    ],
+    [
+     2.06,
+     "explosion",
+     0.55
+    ],
+    [
+     2.08,
+     "madera",
+     0.6
+    ],
+    [
+     2.44,
+     "explosion",
+     0.6
+    ],
+    [
+     2.46,
+     "madera",
+     0.6
+    ],
+    [
+     3.15,
+     "apagon",
+     0.6
+    ],
+    [
+     3.5,
+     "zumbido",
+     0.22
+    ],
+    [
+     4.18,
+     "aire",
+     0.4
+    ],
+    [
+     4.46,
+     "sello",
+     0.75
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/pisos_seq",
+    "n": 168,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "SÍ SE PUEDE ENTRAR",
+   "color": "#22c55e",
+   "imagen": "pasillo",
+   "pildoras": [
+    [
+     "Todo abandonado 🕸️",
+     "abandonado"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.26,
+     "madera",
+     0.7
+    ],
+    [
+     1.0,
+     "estira",
+     0.6
+    ],
+    [
+     1.42,
+     "estira",
+     0.55
+    ],
+    [
+     1.96,
+     "globo",
+     0.95
+    ],
+    [
+     2.02,
+     "aire",
+     0.4
+    ],
+    [
+     2.62,
+     "cajita",
+     0.8
+    ],
+    [
+     2.75,
+     "zumbido",
+     0.2
+    ],
+    [
+     4.28,
+     "gotera",
+     0.8
+    ],
+    [
+     4.46,
+     "miel",
+     0.6
+    ],
+    [
+     4.72,
+     "gotera",
+     0.65
+    ],
+    [
+     4.88,
+     "miel",
+     0.65
+    ],
+    [
+     4.95,
+     "susto",
+     0.5
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/pasillo_seq",
+    "n": 177,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "¿QUÉ HAY EN LA MESA?",
+   "color": "#ef4444",
+   "imagen": "mesa",
+   "pildoras": [
+    [
+     "No parece humano 👽",
+     "humano"
+    ],
+    [
+     "El botón: fuego 🔥",
+     "botón"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.55,
+     "apagon",
+     0.35
+    ],
+    [
+     0.78,
+     "cajita",
+     0.7
+    ],
+    [
+     1.9,
+     "aire",
+     0.75
+    ],
+    [
+     2.0,
+     "papel",
+     0.4
+    ],
+    [
+     2.76,
+     "globo",
+     0.55
+    ],
+    [
+     3.0,
+     "globo",
+     0.45
+    ],
+    [
+     3.54,
+     "bloque",
+     0.8
+    ],
+    [
+     3.62,
+     "zumbido",
+     0.35
+    ],
+    [
+     3.95,
+     "explosion",
+     0.7
+    ],
+    [
+     4.0,
+     "fuego",
+     0.6
+    ],
+    [
+     4.1,
+     "susto",
+     0.6
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/mesa_seq",
+    "n": 136,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "EL TÚNEL",
+   "color": "#8b5cf6",
+   "imagen": "tunel",
+   "pildoras": [
+    [
+     "Lleva linterna 🔦",
+     "linterna"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.22,
+     "ascensor",
+     0.35
+    ],
+    [
+     0.72,
+     "campanitas",
+     0.5
+    ],
+    [
+     1.08,
+     "madera",
+     0.6
+    ],
+    [
+     1.6,
+     "madera",
+     0.3
+    ],
+    [
+     1.85,
+     "madera",
+     0.3
+    ],
+    [
+     2.1,
+     "madera",
+     0.3
+    ],
+    [
+     2.35,
+     "madera",
+     0.3
+    ],
+    [
+     2.62,
+     "cristal",
+     0.6
+    ],
+    [
+     2.98,
+     "globo",
+     0.6
+    ],
+    [
+     3.22,
+     "apagon",
+     0.7
+    ],
+    [
+     3.6,
+     "cajita",
+     0.85
+    ],
+    [
+     4.0,
+     "susto",
+     0.75
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/tunel_seq",
+    "n": 134,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  }
+ ]
+}

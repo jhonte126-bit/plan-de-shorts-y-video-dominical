@@ -87,14 +87,14 @@ Por qué este orden: en los últimos 28 días lo que más retuvo fueron los jueg
   existe desde la 1.11.1; el cohete seguro es papel + pólvora sin estrella (salen 3). Pirita: «el oro de los tontos»; en la sierra le decían
   «cantalobos» y «piedras de Santa Casilda», y los pastores las lanzaban con honda para espantar a los lobos (earthwonders.com/guides/navajn_spain_176725
   y espeleogel.blogspot.com, abril 2021); Navajún tenía 9 habitantes en 2021 (lanacion.com.ar, 17 mayo 2021). NO usar «19 cm y 9,5 kg» (no cuadra).
-- Lunes 4 de enero: MISTERIOS DE BROOKHAVEN #4 = LA RADIOGRAFÍA QUE ES UNA PUERTA. En el hospital St. Luke's, en la sala de rayos X,
-  se atraviesa la pared detrás del esqueleto: hay un cuarto secreto con una mesa y una nota («todos dijeron que esta vez sería
-  distinto, pero la historia se repitió; no puedo ubicar la fuente de energía, parece venir de más allá de este mundo»). Debajo de la mesa
-  hay un botón azul: el cuarto se llena de agua verde y se llega a un cuarto oscuro («Quantum room»; otra guía dice que adentro
-  se lee «Server Disruption»); otro botón, bajo un banquito, te manda al lago Madison / al yate. Fuentes:
-  sportskeeda.com/roblox-news/st-luke-s-hospital-roblox-brookhaven-rp-departments-uses (nov. 2023, trae la nota completa),
-  games.gg/brookhaven-rp/guides/brookhaven-rp-secrets-easter-eggs (marzo 2026), thegameslayer.com/guides/all-secret-places-rooms-in-brookhaven-rp,
-  gamertweak.com/brookhaven-rp-secret-places. Las guías no coinciden en el destino final: decir «te manda al lago» con «según las guías».
+- Lunes 4 de enero, 12:00 p. m.: MISTERIOS DE BROOKHAVEN #4 = EL TERCER PISO PROHIBIDO DEL HOSPITAL. OJO: el hospital se renovó el 9 de octubre
+  de 2026 (St. Luke's pasó a llamarse Brookhaven General Hospital, con 2 pisos más). NO contar la radiografía con el botón azul: era del
+  hospital viejo. Hoy: el tercer piso tiene el letrero «AREA CLOSED, DO NOT ENTER»; el personaje se aprieta y pasa; adentro está
+  abandonado, hay líquido verde y salas de experimentos y observación de la Agencia; una guía cuenta que hay un cuerpo raro en una
+  mesa y un botón que prende fuego («según los que ya entraron»). En la sala de rayos X hay un túnel oscuro (ducto) que sale al otro
+  lado: lleva linterna. También hay un túnel debajo del hospital. Fuentes: brookhaven.fandom.com/wiki/Brookhaven_Map_History,
+  brookhaven.fandom.com/wiki/Brookhaven_General_Hospital (3 dic 2026), ccaster.com/brookhaven-hospital-update-secrets (21 oct 2026) y la
+  transmisión del estreno del creador O1G (youtube.com/watch?v=SFwBUCEhJR0, 9 oct 2026).
 - Lunes 4 de enero, cupo libre (6:00 p. m.): NUNCA HAGAS ESTO EN MINECRAFT #5 = NUNCA DEJES A UN ALDEANO BAJO LA TORMENTA. Si un rayo cae
   a 4 bloques o menos, el aldeano se convierte en bruja, y no hay forma de devolverlo (no desaparece y te ataca aunque le hayas
   comprado antes). Otros cambios por rayo: cerdo = piglin zombificado; creeper = creeper cargado; champivaca roja = café. Cómo

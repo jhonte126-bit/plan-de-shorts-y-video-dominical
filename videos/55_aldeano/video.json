@@ -1,0 +1,516 @@
+{
+ "numero": 55,
+ "slug": "minecraft_aldeano_rayo",
+ "juego": "Minecraft",
+ "emoji": "⚡",
+ "formato": "uno",
+ "archivo": "teylor_minecraft_nunca_5.mp4",
+ "serie": {
+  "nombre": "NUNCA HAGAS ESTO EN MINECRAFT",
+  "n": 5,
+  "rotulo": "SUSCRÍBETE para el #6"
+ },
+ "titulo": "Minecraft: nunca dejes así a tu aldeano ⚡",
+ "descripcion": "En Minecraft, si un rayo cae a cuatro bloques o menos de un aldeano, se convierte en bruja, y no hay forma de devolverlo: ahora te lanza pociones aunque le hayas comprado antes. El rayo también vuelve al cerdo un piglin zombificado y al creeper, un creeper cargado que explota mucho más fuerte. ¿Cómo lo salvas? Con un pararrayos: tres lingotes de cobre en fila. Ponlo sobre piedra y lejos del aldeano. ¿Ya te pasó? Sí o no 👇 Nunca hagas esto en Minecraft #5. #minecraft #shorts #aldeano",
+ "etiquetas": [
+  "minecraft",
+  "aldeano minecraft",
+  "bruja minecraft",
+  "rayo minecraft",
+  "pararrayos minecraft",
+  "tormenta minecraft",
+  "nunca hagas esto en minecraft",
+  "trucos de minecraft",
+  "curiosidades de minecraft",
+  "minecraft español",
+  "creeper cargado",
+  "teylor gamers"
+ ],
+ "comentario_fijado": "¿Ya se te volvió bruja un aldeano? Sí o no 👇⚡ El miércoles va el #6 👀",
+ "color": "#facc15",
+ "musica": {
+  "estilo": "chip",
+  "compases": 17,
+  "brillos": []
+ },
+ "resumen": "En Minecraft, un rayo que cae a cuatro bloques o menos de un aldeano lo convierte en bruja para siempre; al cerdo lo vuelve piglin zombificado y al creeper, creeper cargado; se evita con un pararrayos (tres lingotes de cobre) sobre piedra y lejos del aldeano",
+ "fuentes": [
+  "https://minecraft.wiki/w/Thunderstorm",
+  "https://minecraft.wiki/w/Witch",
+  "https://minecraft.fandom.com/wiki/Lightning_Rod",
+  "https://vintageisthenewold.com/faq/how-do-i-protect-my-villagers-from-lightning",
+  "https://prenoca.com/en/games/minecraft/guides/minecraft-first-lightning-rod-placement"
+ ],
+ "resaltar": [
+  "nunca",
+  "aldeano",
+  "tormenta",
+  "rayo",
+  "cuatro",
+  "bruja",
+  "vuelta",
+  "pociones",
+  "cerdo",
+  "piglin",
+  "zombi",
+  "creeper",
+  "cargado",
+  "tres",
+  "cobre",
+  "pararrayos",
+  "piedra",
+  "lejos",
+  "seis"
+ ],
+ "retro": false,
+ "imagenes": {},
+ "correcciones": {},
+ "tempo": 1.14,
+ "gancho": {
+  "texto_pantalla": "Nunca lo dejes así",
+  "resaltar": [
+   "Nunca"
+  ],
+  "promesa": "MIRA EN QUÉ SE VUELVE 😱",
+  "tam": 116,
+  "sonidos": [
+   [
+    0.02,
+    "agua",
+    0.35
+   ],
+   [
+    0.34,
+    "zumbido",
+    0.3
+   ],
+   [
+    0.86,
+    "susto",
+    0.4
+   ],
+   [
+    1.31,
+    "rayo",
+    1.0
+   ],
+   [
+    1.36,
+    "explosion",
+    0.4
+   ],
+   [
+    1.68,
+    "rugido",
+    0.35
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/hook_seq",
+   "n": 1,
+   "brillo": 1.06
+  }
+ },
+ "lineas": [
+  "Nunca dejes a un aldeano en la tormenta.",
+  "Si un rayo cae a cuatro bloques de él, se convierte en bruja.",
+  "Y no hay vuelta atrás. No importa cuánto le compraste: ahora te lanza pociones.",
+  "Y no es el único. El cerdo se vuelve un piglin zombi. Y el creeper, uno cargado, que explota mucho más fuerte.",
+  "¿Cómo lo salvas? Con tres lingotes de cobre haces un pararrayos. Ponlo sobre piedra, y lejos de él.",
+  "¿Ya te pasó? Sí o no. El miércoles va el número seis. Sígueme."
+ ],
+ "pausas": {
+  "entre_lineas": 0.17,
+  "dentro": 0.11,
+  "inicio": 0.04
+ },
+ "cierre": {
+  "pregunta": "¿YA TE<br><b>PASÓ?</b>",
+  "respuesta": "SÍ o NO 👇",
+  "tam": 124,
+  "motivo": "El miércoles va el #6 🔔",
+  "bucle": true,
+  "sonidos": [
+   [
+    0.02,
+    "agua",
+    0.3
+   ],
+   [
+    1.34,
+    "papel",
+    0.55
+   ],
+   [
+    2.33,
+    "bloque",
+    0.65
+   ],
+   [
+    2.97,
+    "rayo",
+    0.8
+   ],
+   [
+    3.08,
+    "susto",
+    0.4
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/cierre_seq",
+   "n": 1,
+   "brillo": 1.06
+  }
+ },
+ "secretos": [
+  {
+   "titulo": "A 4 BLOQUES",
+   "color": "#facc15",
+   "imagen": "rayo",
+   "pildoras": [
+    [
+     "Se vuelve bruja 🧙",
+     "bruja"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.02,
+     "agua",
+     0.3
+    ],
+    [
+     0.52,
+     "rayo",
+     1.0
+    ],
+    [
+     0.56,
+     "explosion",
+     0.35
+    ],
+    [
+     0.9,
+     "bloque",
+     0.5
+    ],
+    [
+     1.03,
+     "bloque",
+     0.55
+    ],
+    [
+     1.16,
+     "bloque",
+     0.6
+    ],
+    [
+     1.29,
+     "bloque",
+     0.65
+    ],
+    [
+     1.46,
+     "zumbido",
+     0.35
+    ],
+    [
+     1.74,
+     "rayo",
+     0.45
+    ],
+    [
+     2.1,
+     "portal",
+     0.65
+    ],
+    [
+     2.68,
+     "susto",
+     0.6
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/rayo_seq",
+    "n": 1,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "NO HAY VUELTA ATRÁS",
+   "color": "#a855f7",
+   "imagen": "bruja",
+   "pildoras": [
+    [
+     "Te lanza pociones 🧪",
+     "pociones"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.04,
+     "aire",
+     0.45
+    ],
+    [
+     0.5,
+     "niega",
+     0.7
+    ],
+    [
+     0.86,
+     "cristal",
+     0.7
+    ],
+    [
+     1.42,
+     "moneda",
+     0.5
+    ],
+    [
+     1.58,
+     "moneda",
+     0.5
+    ],
+    [
+     1.74,
+     "moneda",
+     0.5
+    ],
+    [
+     1.9,
+     "moneda",
+     0.5
+    ],
+    [
+     2.06,
+     "moneda",
+     0.5
+    ],
+    [
+     2.42,
+     "aire",
+     0.6
+    ],
+    [
+     2.46,
+     "cristal",
+     0.35
+    ],
+    [
+     2.62,
+     "globo",
+     0.4
+    ],
+    [
+     2.92,
+     "aire",
+     0.6
+    ],
+    [
+     3.2,
+     "cristal",
+     0.95
+    ],
+    [
+     3.26,
+     "miel",
+     0.75
+    ],
+    [
+     3.5,
+     "burbujas",
+     0.4
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/bruja_seq",
+    "n": 15,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "NO ES EL ÚNICO",
+   "color": "#ec4899",
+   "imagen": "otros",
+   "pildoras": [
+    [
+     "Piglin zombi 🐷",
+     "piglin"
+    ],
+    [
+     "Creeper cargado 💥",
+     "cargado"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     1.6,
+     "rayo",
+     0.9
+    ],
+    [
+     1.74,
+     "portal",
+     0.55
+    ],
+    [
+     2.28,
+     "campanitas",
+     0.5
+    ],
+    [
+     2.46,
+     "cristal",
+     0.45
+    ],
+    [
+     3.0,
+     "globo",
+     0.45
+    ],
+    [
+     3.78,
+     "rayo",
+     0.9
+    ],
+    [
+     3.92,
+     "zumbido",
+     0.4
+    ],
+    [
+     4.46,
+     "explosion",
+     1.0
+    ],
+    [
+     4.5,
+     "fuego",
+     0.6
+    ],
+    [
+     4.74,
+     "aire",
+     0.5
+    ],
+    [
+     5.0,
+     "madera",
+     0.4
+    ],
+    [
+     5.2,
+     "madera",
+     0.35
+    ],
+    [
+     5.36,
+     "explosion",
+     0.4
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/otros_seq",
+    "n": 9,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "ASÍ LO SALVAS",
+   "color": "#f97316",
+   "imagen": "pararrayos",
+   "pildoras": [
+    [
+     "3 lingotes de cobre 🟧",
+     "cobre"
+    ],
+    [
+     "Sobre piedra y lejos",
+     "piedra"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     1.05,
+     "bloque",
+     0.75
+    ],
+    [
+     1.18,
+     "bloque",
+     0.8
+    ],
+    [
+     1.31,
+     "bloque",
+     0.85
+    ],
+    [
+     1.98,
+     "zumbido",
+     0.3
+    ],
+    [
+     2.24,
+     "campanitas",
+     0.75
+    ],
+    [
+     2.28,
+     "idea",
+     0.5
+    ],
+    [
+     3.46,
+     "madera",
+     0.4
+    ],
+    [
+     3.58,
+     "madera",
+     0.45
+    ],
+    [
+     3.7,
+     "madera",
+     0.5
+    ],
+    [
+     3.92,
+     "sello",
+     0.75
+    ],
+    [
+     4.23,
+     "rayo",
+     0.95
+    ],
+    [
+     4.46,
+     "aire",
+     0.35
+    ],
+    [
+     4.9,
+     "idea",
+     0.5
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/pararrayos_seq",
+    "n": 13,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  }
+ ]
+}
