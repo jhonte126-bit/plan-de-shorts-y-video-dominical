@@ -1,0 +1,377 @@
+{
+ "numero": 46,
+ "slug": "abeja_rosa_wither",
+ "juego": "Minecraft",
+ "emoji": "🐝",
+ "formato": "uno",
+ "archivo": "teylor_minecraft_nunca_3.mp4",
+ "serie": {
+  "nombre": "NUNCA HAGAS ESTO EN MINECRAFT",
+  "n": 3,
+  "rotulo": "SUSCRÍBETE para el #4"
+ },
+ "titulo": "Minecraft: nunca le des esto a una abeja 🐝",
+ "descripcion": "En Minecraft hay una flor que mata a las abejas: la rosa del Wither. Si la plantas cerca del panal, la abeja la ve como una flor más, va por su néctar y el efecto Wither la va marchitando hasta que muere. Un jugador lo reportó como error en 2019 (reporte MC-159396) y se cerró como «funciona como debe». En la vida real también pasa: un estudio del Trinity College de Dublín encontró que el néctar del rododendro es tóxico para las abejas de la miel, aunque a los abejorros no les hace daño. Mejor planta margaritas: con su néctar llenan el panal de miel. ¿Lo sabías? Sí o no 👇 Nunca hagas esto en Minecraft #3. #minecraft #shorts #abejas",
+ "etiquetas": [
+  "minecraft",
+  "abejas minecraft",
+  "rosa del wither",
+  "wither rose",
+  "abeja minecraft",
+  "miel minecraft",
+  "nunca hagas esto en minecraft",
+  "datos de minecraft",
+  "curiosidades de minecraft",
+  "minecraft español",
+  "animales de minecraft",
+  "teylor gamers"
+ ],
+ "comentario_fijado": "¿Lo sabías? Sí o no 👇🐝 El sábado va el #4 de Nunca hagas esto en Minecraft 👀",
+ "color": "#d97706",
+ "musica": {
+  "estilo": "espacial",
+  "compases": 16,
+  "brillos": []
+ },
+ "resumen": "La rosa del Wither de Minecraft mata a las abejas: van por su néctar y el efecto Wither las marchita; se reportó como error (MC-159396, 2019) y se cerró como «funciona como debe». En la vida real el néctar del rododendro mata a las abejas de la miel (Trinity College de Dublín, 2015)",
+ "fuentes": [
+  "https://minecraft.wiki/w/Wither_Rose",
+  "https://minecraft.wiki/w/Bee",
+  "https://bugs.mojang.com/browse/MC-159396",
+  "https://tcd.ie/news_events/articles/toxic-tastes--irelands-bees-and-non-native-rhododendron-nectar",
+  "https://besjournals.onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1365-2435.12588"
+ ],
+ "resaltar": [
+  "nunca",
+  "flor",
+  "abeja",
+  "rosa",
+  "wither",
+  "néctar",
+  "marchita",
+  "morir",
+  "reportó",
+  "error",
+  "funcionar",
+  "real",
+  "rododendro",
+  "matar",
+  "miel",
+  "margaritas",
+  "sábado",
+  "cuatro"
+ ],
+ "retro": false,
+ "imagenes": {},
+ "correcciones": {},
+ "tempo": 1.12,
+ "gancho": {
+  "texto_pantalla": "Nunca le des esta flor",
+  "resaltar": [
+   "Nunca"
+  ],
+  "promesa": "Y MOJANG LO DEJÓ ASÍ 😳",
+  "tam": 116,
+  "sonidos": [
+   [
+    0.0,
+    "zumbido",
+    0.55
+   ],
+   [
+    0.78,
+    "marchita",
+    0.3
+   ],
+   [
+    1.1,
+    "niega",
+    0.8
+   ],
+   [
+    1.1,
+    "bloque",
+    0.6
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/hook_seq",
+   "n": 54,
+   "brillo": 1.06
+  }
+ },
+ "lineas": [
+  "Nunca le des esta flor a una abeja.",
+  "Es la rosa del Wither. Si la plantas cerca, la abeja va por su néctar, y se marchita hasta morir.",
+  "Un jugador lo reportó como un error. Y le respondieron: así debe funcionar.",
+  "En la vida real también pasa. El néctar del rododendro, esta flor tan bonita, puede matar a las abejas de la miel.",
+  "Mejor planta margaritas: con ellas te hacen miel.",
+  "¿Lo sabías? Sí o no. El sábado va el número cuatro. Sígueme."
+ ],
+ "pausas": {
+  "entre_lineas": 0.17,
+  "dentro": 0.11,
+  "inicio": 0.04
+ },
+ "cierre": {
+  "pregunta": "¿LO<br><b>SABÍAS?</b>",
+  "respuesta": "SÍ o NO 👇",
+  "tam": 132,
+  "motivo": "El sábado va el #4 🔔",
+  "bucle": true,
+  "sonidos": [
+   [
+    0.05,
+    "zumba2",
+    0.45
+   ],
+   [
+    0.76,
+    "globo",
+    0.3
+   ],
+   [
+    1.62,
+    "madera",
+    0.4
+   ],
+   [
+    2.22,
+    "moneda",
+    0.7
+   ],
+   [
+    2.24,
+    "bloque",
+    0.4
+   ],
+   [
+    2.85,
+    "zumbido",
+    0.35
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/cierre_seq",
+   "n": 118,
+   "brillo": 1.06
+  }
+ },
+ "secretos": [
+  {
+   "titulo": "LA ROSA DEL WITHER",
+   "color": "#6b7280",
+   "imagen": "rosa",
+   "pildoras": [
+    [
+     "La abeja va por néctar 🥀",
+     "néctar"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.02,
+     "portal",
+     0.25
+    ],
+    [
+     1.02,
+     "aire",
+     0.35
+    ],
+    [
+     1.34,
+     "bloque",
+     0.65
+    ],
+    [
+     2.2,
+     "zumba2",
+     0.6
+    ],
+    [
+     2.95,
+     "campanitas",
+     0.4
+    ],
+    [
+     3.55,
+     "marchita",
+     0.8
+    ],
+    [
+     4.06,
+     "globo",
+     0.4
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/rosa_seq",
+    "n": 141,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "LO REPORTARON",
+   "color": "#ef4444",
+   "imagen": "error",
+   "pildoras": [
+    [
+     "«Así debe funcionar» ✅",
+     "respondieron"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.02,
+     "papel",
+     0.5
+    ],
+    [
+     1.3,
+     "sello",
+     0.9
+    ],
+    [
+     1.86,
+     "aire",
+     0.35
+    ],
+    [
+     2.92,
+     "sello",
+     1.0
+    ],
+    [
+     3.0,
+     "fallo",
+     0.45
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/error_seq",
+    "n": 112,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "EN LA VIDA REAL",
+   "color": "#ec4899",
+   "imagen": "real",
+   "pildoras": [
+    [
+     "Rododendro: es tóxico 🌸",
+     "rododendro"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.0,
+     "zumbido",
+     0.65
+    ],
+    [
+     1.42,
+     "aire",
+     0.35
+    ],
+    [
+     1.85,
+     "campanitas",
+     0.45
+    ],
+    [
+     2.5,
+     "zumba2",
+     0.4
+    ],
+    [
+     3.15,
+     "burbujas",
+     0.35
+    ],
+    [
+     3.72,
+     "campanitas",
+     0.35
+    ],
+    [
+     4.3,
+     "marchita",
+     0.85
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/real_seq",
+    "n": 177,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "MEJOR MARGARITAS",
+   "color": "#f59e0b",
+   "imagen": "miel",
+   "pildoras": [
+    [
+     "Y te hacen miel 🍯",
+     "miel"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.08,
+     "zumba2",
+     0.4
+    ],
+    [
+     0.14,
+     "globo",
+     0.25
+    ],
+    [
+     0.44,
+     "globo",
+     0.4
+    ],
+    [
+     0.62,
+     "globo",
+     0.35
+    ],
+    [
+     1.28,
+     "aire",
+     0.35
+    ],
+    [
+     1.45,
+     "miel",
+     0.6
+    ],
+    [
+     1.98,
+     "bloque",
+     0.55
+    ],
+    [
+     2.0,
+     "miel",
+     0.6
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/miel_seq",
+    "n": 75,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  }
+ ]
+}

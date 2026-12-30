@@ -7,7 +7,8 @@ Golpe grave en el segundo 0 (gancho), whoosh en cada cambio de secreto, pop en c
 moneda cuando termina un contador y al llegar al cierre, tic de reloj por cada año de una línea de tiempo.
 Las escenas 3D pueden pedir sonidos con nombre: resortera, estira, madera, explosion, disparo, fuego,
 lapiz, papel, niega, cascabel, idea, motor, cohete, moneda, fallo, portal, rayo, ascensor, apagon, susto, globo,
-agua, ladrido, lancha, retro, rugido, guitarra, meteoro, salto, bloque, telefono, cajita, aire, maullido, miau2, ronroneo, burbujas, aplauso, campanitas.
+agua, ladrido, lancha, retro, rugido, guitarra, meteoro, salto, bloque, telefono, cajita, aire, maullido, miau2, ronroneo, burbujas, aplauso, campanitas,
+zumbido, zumba2, sello, marchita, miel, gotera, cristal, vapor.
 """
 import json, math, os, random, struct, sys, wave
 
@@ -299,6 +300,54 @@ def s_aplauso():  # público que aplaude: muchas palmas sueltas
 
 def s_campanitas():  # brillo de estrellas: notas altas y suaves que caen una tras otra
     return suma(*[tarde(i * 0.09, suma(tono(lambda x, f=f: f, 1.1, 0.10, 4), tono(lambda x, f=f: 2.76 * f, 0.5, 0.02, 9))) for i, f in enumerate((1568, 1976, 2349, 2637, 3136, 2637, 3520))])
+
+
+def _abeja(D, f0, ent, sal, vib=1.0):  # alas de abeja: onda rasposa con temblor, entra y sale volando
+    ph = 0.0; o = []; b = 0.0
+    for k in range(int(D * SR)):
+        x = k / SR; u = x / D; f = f0 * (1 + 0.05 * vib * math.sin(2 * math.pi * 5.3 * x) + 0.03 * math.sin(2 * math.pi * 13 * x) + 0.10 * (0.5 - u))
+        ph += f / SR; w = 2 * (ph % 1) - 1; w += 0.5 * (2 * ((2.01 * ph) % 1) - 1); b += 0.22 * (w - b)
+        o.append(0.30 * b * min(1, x / ent) * min(1, (D - x) / sal) * (0.78 + 0.22 * math.sin(2 * math.pi * 27 * x)))
+    return o
+
+
+def s_zumbido():  # abeja que llega y se queda cerca
+    return _abeja(1.5, 214, 0.18, 0.5)
+
+
+def s_zumba2():  # abejita rápida que pasa
+    return _abeja(0.75, 262, 0.10, 0.35, 2.2)
+
+
+def s_sello():  # sello de goma sobre papel: golpe seco y papel que cruje
+    return suma(tono(lambda x: 58 + 120 * math.exp(-40 * x), 0.28, 0.85, 15), ruido(0.05, lambda x: 0.7, lambda x: 0.8 * math.exp(-70 * x), 21), tarde(0.05, ruido(0.22, lambda x: 0.5, lambda x: 0.14 * math.exp(-13 * x), 22)))
+
+
+def s_marchita():  # algo pierde la vida: notas de campana que bajan y se apagan
+    return suma(*[tarde(i * 0.13, suma(tono(lambda x, f=f: f * (1 - 0.05 * x), 0.9, 0.17, 4.2), tono(lambda x, f=f: 2.02 * f * (1 - 0.06 * x), 0.5, 0.05, 7))) for i, f in enumerate((880, 740, 622, 466, 349))], ruido(1.1, lambda x: 0.06, lambda x: 0.5 * math.sin(math.pi * min(1, x / 1.1)), 23))
+
+
+def s_miel():  # miel espesa que cae
+    random.seed(24); L = []
+    for i in range(5):
+        f = random.uniform(150, 260); L.append(tarde(i * 0.11 + random.uniform(0, 0.03), _n(0.16, lambda x, f=f: 0.34 * math.sin(2 * math.pi * f * (x + 2.6 * x * x)) * math.sin(math.pi * x / 0.16))))
+    return suma(*L)
+
+
+def s_gotera():  # gotas que caen en una cueva, con eco
+    random.seed(25); L = []
+    for i in range(4):
+        f = random.uniform(900, 1500); t0 = i * 0.36 + random.uniform(0, 0.12)
+        for e in range(4): L.append(tarde(t0 + e * 0.17, _n(0.09, lambda x, f=f, e=e: 0.30 * 0.48 ** e * math.sin(2 * math.pi * f * (x + 3.2 * x * x)) * math.exp(-38 * x) * min(1, x * 400))))
+    return suma(*L)
+
+
+def s_cristal():  # cristal que vibra: acorde de vidrio largo
+    return suma(*[tarde(i * 0.05, suma(tono(lambda x, f=f: f * (1 + 0.0015 * math.sin(2 * math.pi * 5 * x)), 1.6, 0.13, 2.6), tono(lambda x, f=f: 2.756 * f, 0.7, 0.04, 6), tono(lambda x, f=f: 5.404 * f, 0.3, 0.015, 14))) for i, f in enumerate((1046, 1318, 1568, 2093))])
+
+
+def s_vapor():  # chorro de vapor caliente
+    return ruido(1.1, lambda x: 0.85, lambda x: 0.30 * min(1, x * 9) * math.exp(-2.6 * x), 26)
 
 
 _mem = {}

@@ -48,15 +48,19 @@ Por qué este orden: en los últimos 28 días lo que más retuvo fueron los jueg
 - #43 «MISTERIOS DE BROOKHAVEN #2» (los 4 pasos para explotar la planta y el cristal verde): lunes 28 de diciembre, 6:00 p. m. (https://www.youtube.com/watch?v=Ac2fXnw947E)
 - #44 «ANIMALES DE MINECRAFT #1» (Jellie, la gata que existió de verdad): martes 29 de diciembre, 12:00 p. m. (https://www.youtube.com/watch?v=wUHPXBVoNhg)
 - #45 «ANIMALES DE MINECRAFT #2» (el ajolote de Xochimilco y el azul): martes 29 de diciembre, 6:00 p. m. (https://www.youtube.com/watch?v=HkBpklbZR4E)
+- #46 «NUNCA HAGAS ESTO EN MINECRAFT #3» (la abeja y la rosa del Wither): miércoles 30 de diciembre, 12:00 p. m. (https://www.youtube.com/watch?v=fYG9rb12bck)
+- #47 «MINECRAFT EN LA VIDA REAL #1» (la cueva de los cristales de Naica): miércoles 30 de diciembre, 6:00 p. m. (https://www.youtube.com/watch?v=VXcVDkbKdK4)
 
 ## PROMETIDO al público (no fallar)
-- Miércoles 30 de diciembre: NUNCA HAGAS ESTO EN MINECRAFT #3 (un dato nuevo, ver temas_usados.md)
 - Jueves 31 de diciembre: MISTERIOS DE BROOKHAVEN #3 (idea: el panel azul cuya clave es tu propio nombre de usuario;
   comprobar que el lugar todavía existe en el mapa)
 - Viernes 1 de enero: ANIMALES DE MINECRAFT #3 (otro animal con historia de la vida real; se prometió en el #45)
+- Sábado 2 de enero: NUNCA HAGAS ESTO EN MINECRAFT #4 y MINECRAFT EN LA VIDA REAL #2 (el cubo dorado que se ve al final
+  del #47: los cubos de pirita de Navajún, España)
 
 ## Falta hacer
-- Domingo 3 de enero, 3:00 p. m.: historia de Mortal Kombat. Guion y escenas desde el miércoles 30.
+- Domingo 3 de enero, 3:00 p. m.: historia de Mortal Kombat. Investigación y guion listos el miércoles 30
+  (videos/L04_historia_mk); siguen la voz y las escenas. Avisa al final que el 10 de enero va Subway Surfers.
 
 ## En cola
 Desde el 28 de diciembre todos los Shorts usan la fórmula "uno" (ver pipeline/competencia.md): Minecraft y Roblox, series numeradas.

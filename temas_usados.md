@@ -50,6 +50,8 @@ solo con un enfoque distinto (por ejemplo, "5 bugs de Minecraft") y 5 secretos 1
 - Misterios de brookhaven #2: Brookhaven: así explota la planta nuclear ☢️ (Short #43: teylor_brookhaven_misterio_2.mp4)
 - Animales de minecraft #1: Minecraft: esta gata existió de verdad 🐱 (Short #44: teylor_minecraft_animales_1.mp4)
 - Animales de minecraft #2: Minecraft: el ajolote solo vive en México 🇲🇽 (Short #45: teylor_minecraft_animales_2.mp4)
+- Nunca hagas esto en minecraft #3: Minecraft: nunca le des esto a una abeja 🐝 (Short #46: teylor_minecraft_nunca_3.mp4)
+- Minecraft en la vida real #1: Minecraft: esta cueva existe en México 🇲🇽 (Short #47: teylor_minecraft_vida_real_1.mp4)
 
 ## Secretos ya contados (no repetir)
 ### GTA 6
@@ -336,3 +338,9 @@ solo con un enfoque distinto (por ejemplo, "5 bugs de Minecraft") y 5 secretos 1
 
 ### Minecraft (Short #45)
 - El ajolote de Minecraft solo vive libre en Xochimilco (México): de unos 6.000 por km² en 1998 a 36 en 2014 según la UNAM; el azul sale 1 de cada 1.200 crías, según se cuenta por los que quedaban libres
+
+### Minecraft (Short #46)
+- La rosa del Wither de Minecraft mata a las abejas: van por su néctar y el efecto Wither las marchita; se reportó como error (MC-159396, 2019) y se cerró como «funciona como debe». En la vida real el néctar del rododendro mata a las abejas de la miel (Trinity College de Dublín, 2015)
+
+### Minecraft (Short #47)
+- La Cueva de los Cristales de Naica (Chihuahua, México) parece una geoda de Minecraft: a unos 300 m bajo tierra, hallada por mineros en 2000, cristales de hasta 11 m, más de 45 °C, unos 10 minutos sin traje con hielo; desde que la mina apagó las bombas quedó bajo el agua
