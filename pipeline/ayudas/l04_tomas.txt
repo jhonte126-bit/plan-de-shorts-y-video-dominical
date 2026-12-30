@@ -1,0 +1,15 @@
+@0 mk1: 0 abre|4.3 alfombra|8.2 trato|9.7 cuarto|17.2 dosc|19.5 senado|24.2 mascara0|27.6 errorp|30.0 patio|34.1 vuelve
+@1 mk1: 39.56 sala|44.1 filas|49.1 midway|54 duo|59.7 imagina|66.2 amigos|71.8 noche|78.3 cinta|82.2 jefesno
+@2 mk2: 86.63 seguro|90.4 cine|97.4 furioso|105.8 versiones|114.6 vacio|117.1 insisten|123 si|126.4 actor|134.9 jc
+@3 mk2: 141.12 closet|148.2 impro|153.4 caida|156.6 palo|163.2 puno|168.1 cuadros|176.7 tienda|182.3 pega|187.6 quita|190.7 goro
+@4 mk3: 201.25 memoria|206.6 truco|213.2 tres|219.6 flojos|223.5 dibuja|229.2 enemigos|232.5 lazo|238 cuerda|243.9 grito|250.1 voz|253.9 record
+@5 mk3: 259.28 mareado|264.6 boonjuega|272.7 frase|278.8 finish|280.2 finales|285.7 misterio|291.3 sinnombre|297.9 rechazo|301.8 pizarra|308.5 ritchie
+@6 mk4: 315.52 primera|322.1 bulls|330 cierran|335.9 suelo|339.1 lista|344.6 miles|349.8 dosmaq
+@7 mk4: 359.80 secreto|364.6 revista|372.7 ideab|375.3 foso|380 puente|388.3 trampa|394.6 ermacs|402.8 macros|408.4 insis|414.7 ermac
+@8 mk4: 418.23 casas|423.2 lunes|430.4 anuncios|436.9 llamadas|443.2 bolsa|450 duerme|454.1 fabrica|460.9 tresm
+@9 mk5: 464.94 gris|472.7 revision|476.6 esqueleto|482.5 escondio|488.7 clave|501.4 disco|506.4 cuadernos|514.3 cincoauno
+@10 mk5: 520.99 nino|528.5 espantado|532.8 senado2|541.9 acusados|546.2 cartas|556 crecen|559.3 cambia|563.1 reglas|568.1 esrb|578.9 mkdos
+@11 mk5: 583.81 espera|588.9 escoger|593.7 promesa|600.5 letrachica|604.2 juicio|607.6 ferreteria|616.3 mocap|627.2 gracias
+@12 mk6: 633.24 pelicula|640.3 otravez|648.9 vacias|651.7 seva|659.5 hunde|666.5 warner|674.9 balanza
+@13 mk6: 685.02 nether|694.6 corte|702.4 kagan|708.9 asistentes|715.3 votos|721.9 washington|728.6 cien
+@14 mk6: 737.06 mk1|745.4 esta|750.8 loteria|758.1 sihubiera|765.1 puertano|768.3 escoge|772.1 proximo|779.6 final
