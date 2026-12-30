@@ -1,0 +1,482 @@
+{
+ "numero": 51,
+ "slug": "minecraft_conejo_asesino",
+ "juego": "Minecraft",
+ "emoji": "🐰",
+ "formato": "uno",
+ "archivo": "teylor_minecraft_animales_4.mp4",
+ "serie": {
+  "nombre": "ANIMALES DE MINECRAFT",
+  "n": 4,
+  "rotulo": "SUSCRÍBETE para el #5"
+ },
+ "titulo": "Minecraft: nunca te acerques a este conejo 🐰",
+ "descripcion": "Parece un conejo blanco normal, pero tiene los ojos rojos y acostados: es el conejo asesino de Minecraft (The Killer Bunny). Sin armadura te tumba en tres golpes en dificultad normal, y si no te encuentra ataca a tus lobos. En julio de 2014 salía solo en las versiones de prueba, pero lo quitaron: según su director creativo, Jeb, era una muerte al azar y un chiste muy repetido. Sigue escondido en la versión Java y solo sale con un comando. ¿Lo más raro? Si llevas una zanahoria en la mano, te sigue. ¿Lo sabías? Sí o no 👇 Animales de Minecraft #4. #minecraft #shorts #conejo",
+ "etiquetas": [
+  "minecraft",
+  "conejo asesino",
+  "killer bunny",
+  "conejo asesino minecraft",
+  "conejos minecraft",
+  "minecraft java",
+  "comandos minecraft",
+  "animales de minecraft",
+  "curiosidades de minecraft",
+  "minecraft español",
+  "secretos de minecraft",
+  "teylor gamers"
+ ],
+ "comentario_fijado": "¿Sabías que existía el conejo asesino? Sí o no 👇🐰 Mañana te digo con qué cohete nunca debes volar 🚀",
+ "color": "#ef4444",
+ "musica": {
+  "estilo": "espacial",
+  "compases": 17,
+  "brillos": [
+   11.66,
+   22.28
+  ],
+  "suave": [
+   [
+    17.0,
+    18.3
+   ]
+  ]
+ },
+ "resumen": "El conejo asesino de Minecraft (The Killer Bunny) es blanco con ojos rojos horizontales, tumba en tres golpes sin armadura y ataca a los lobos; salía solo en las versiones de prueba de 2014 (1 de cada 1.000) y Jeb lo quitó por ser «una muerte al azar»; sigue en Java solo con un comando y sigue a quien lleve una zanahoria",
+ "fuentes": [
+  "https://minecraft.net/en-us/article/who-framed-killer-rabbit",
+  "https://minecraft.wiki/w/Rabbit",
+  "https://minecraft.wiki/w/Java_Edition_14w27a"
+ ],
+ "resaltar": [
+  "nunca",
+  "conejo",
+  "ojos",
+  "rojos",
+  "acostados",
+  "asesino",
+  "tres",
+  "lobos",
+  "2014",
+  "solo",
+  "azar",
+  "java",
+  "comando",
+  "zanahoria",
+  "sigue",
+  "cohete",
+  "mañana"
+ ],
+ "retro": false,
+ "imagenes": {},
+ "correcciones": {},
+ "tempo": 1.12,
+ "gancho": {
+  "texto_pantalla": "Nunca te acerques",
+  "resaltar": [
+   "Nunca"
+  ],
+  "promesa": "3 GOLPES Y YA 😨",
+  "tam": 124,
+  "sonidos": [
+   [
+    0.3,
+    "aire",
+    0.2
+   ],
+   [
+    0.98,
+    "susto",
+    0.7
+   ],
+   [
+    1.22,
+    "rugido",
+    0.3
+   ],
+   [
+    1.56,
+    "salto",
+    0.6
+   ],
+   [
+    1.82,
+    "explosion",
+    0.35
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/hook_seq",
+   "n": 1,
+   "brillo": 1.06
+  }
+ },
+ "lineas": [
+  "Nunca te acerques a este conejo de Minecraft.",
+  "Parece un conejo blanco normal, pero mira sus ojos: rojos y acostados. Es el conejo asesino.",
+  "Sin armadura, te tumba en tres golpes. Y si no te encuentra, va por tus lobos.",
+  "En dos mil catorce salía solo en las versiones de prueba. Lo quitaron, porque era una muerte al azar.",
+  "Pero sigue escondido en la versión Java: solo sale con un comando. ¿Y lo más raro? Si llevas una zanahoria, te sigue.",
+  "¿Lo sabías? Sí o no. Mañana te digo con qué cohete nunca debes volar. Sígueme."
+ ],
+ "pausas": {
+  "entre_lineas": 0.17,
+  "dentro": 0.11,
+  "inicio": 0.04
+ },
+ "cierre": {
+  "pregunta": "¿LO<br><b>SABÍAS?</b>",
+  "respuesta": "SÍ o NO 👇",
+  "tam": 132,
+  "motivo": "Mañana: el cohete 🚀",
+  "bucle": true,
+  "sonidos": [
+   [
+    0.0,
+    "explosion",
+    0.25
+   ],
+   [
+    0.72,
+    "globo",
+    0.4
+   ],
+   [
+    1.08,
+    "globo",
+    0.4
+   ],
+   [
+    2.25,
+    "cohete",
+    0.75
+   ],
+   [
+    3.02,
+    "sello",
+    0.7
+   ],
+   [
+    3.72,
+    "salto",
+    0.45
+   ],
+   [
+    4.12,
+    "aire",
+    0.3
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/cierre_seq",
+   "n": 1,
+   "brillo": 1.06
+  }
+ },
+ "secretos": [
+  {
+   "titulo": "MIRA SUS OJOS",
+   "color": "#ef4444",
+   "imagen": "ojos",
+   "pildoras": [
+    [
+     "Rojos y acostados 👀",
+     "rojos"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.45,
+     "salto",
+     0.4
+    ],
+    [
+     0.95,
+     "salto",
+     0.35
+    ],
+    [
+     1.62,
+     "aire",
+     0.5
+    ],
+    [
+     2.4,
+     "zumbido",
+     0.35
+    ],
+    [
+     3.12,
+     "sello",
+     0.65
+    ],
+    [
+     3.85,
+     "apagon",
+     0.5
+    ],
+    [
+     4.36,
+     "rayo",
+     0.85
+    ],
+    [
+     4.7,
+     "rayo",
+     0.45
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/ojos_seq",
+    "n": 1,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "TRES GOLPES",
+   "color": "#f97316",
+   "imagen": "golpes",
+   "pildoras": [
+    [
+     "Va por tus lobos 🐺",
+     "lobos"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.3,
+     "globo",
+     0.35
+    ],
+    [
+     0.92,
+     "disparo",
+     0.45
+    ],
+    [
+     0.94,
+     "cristal",
+     0.5
+    ],
+    [
+     1.36,
+     "disparo",
+     0.45
+    ],
+    [
+     1.38,
+     "cristal",
+     0.5
+    ],
+    [
+     1.8,
+     "explosion",
+     0.4
+    ],
+    [
+     1.82,
+     "fallo",
+     0.55
+    ],
+    [
+     2.62,
+     "aire",
+     0.5
+    ],
+    [
+     3.16,
+     "ladrido",
+     0.6
+    ],
+    [
+     3.45,
+     "salto",
+     0.35
+    ],
+    [
+     3.75,
+     "salto",
+     0.35
+    ],
+    [
+     4.05,
+     "salto",
+     0.35
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/golpes_seq",
+    "n": 1,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "LO QUITARON",
+   "color": "#64748b",
+   "imagen": "quitado",
+   "pildoras": [
+    [
+     "Una muerte al azar 🎲",
+     "azar"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.2,
+     "campanitas",
+     0.45
+    ],
+    [
+     0.97,
+     "globo",
+     0.45
+    ],
+    [
+     1.12,
+     "globo",
+     0.45
+    ],
+    [
+     1.27,
+     "globo",
+     0.4
+    ],
+    [
+     1.42,
+     "globo",
+     0.4
+    ],
+    [
+     2.1,
+     "ascensor",
+     0.45
+    ],
+    [
+     2.72,
+     "sello",
+     0.5
+    ],
+    [
+     2.95,
+     "cohete",
+     0.4
+    ],
+    [
+     3.88,
+     "madera",
+     0.6
+    ],
+    [
+     4.1,
+     "madera",
+     0.55
+    ],
+    [
+     4.34,
+     "explosion",
+     0.4
+    ],
+    [
+     4.4,
+     "fallo",
+     0.5
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/quitado_seq",
+    "n": 1,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "SIGUE ESCONDIDO",
+   "color": "#a855f7",
+   "imagen": "comando",
+   "pildoras": [
+    [
+     "Solo con un comando ⌨️",
+     "comando"
+    ],
+    [
+     "Te sigue por comida 🥕",
+     "zanahoria"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.3,
+     "madera",
+     0.55
+    ],
+    [
+     0.45,
+     "susto",
+     0.4
+    ],
+    [
+     1.08,
+     "globo",
+     0.4
+    ],
+    [
+     1.2,
+     "globo",
+     0.4
+    ],
+    [
+     1.76,
+     "zumbido",
+     0.25
+    ],
+    [
+     1.8,
+     "telefono",
+     0.12
+    ],
+    [
+     2.93,
+     "rayo",
+     0.6
+    ],
+    [
+     3.3,
+     "idea",
+     0.6
+    ],
+    [
+     4.2,
+     "salto",
+     0.3
+    ],
+    [
+     4.6,
+     "salto",
+     0.3
+    ],
+    [
+     5.0,
+     "salto",
+     0.3
+    ],
+    [
+     5.12,
+     "campanitas",
+     0.45
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/comando_seq",
+    "n": 17,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  }
+ ]
+}

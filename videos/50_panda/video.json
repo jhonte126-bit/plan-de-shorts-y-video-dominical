@@ -1,0 +1,370 @@
+{
+ "numero": 50,
+ "slug": "minecraft_panda_cafe",
+ "juego": "Minecraft",
+ "emoji": "🐼",
+ "formato": "uno",
+ "archivo": "teylor_minecraft_animales_3.mp4",
+ "serie": {
+  "nombre": "ANIMALES DE MINECRAFT",
+  "n": 3,
+  "rotulo": "SUSCRÍBETE para el #4"
+ },
+ "titulo": "Minecraft: este panda café sí existe 🐼",
+ "descripcion": "El panda café es el panda más raro de Minecraft: sale menos de 2 veces de cada 100, porque cada panda del juego tiene dos genes y el café necesita los dos iguales. En la vida real pasa lo mismo. Se llama Qizai, lo encontraron abandonado cuando era bebé en las montañas Qinling, en China, y es el único panda café en cautiverio del mundo. En 2024 unos científicos descubrieron que a los pandas cafés les falta un pedacito del mismo gen en las dos copias. Ya tuvo varios hijos y ninguno salió café. ¿Ya te salió uno? Sí o no 👇 Animales de Minecraft #3. #minecraft #shorts #pandas",
+ "etiquetas": [
+  "minecraft",
+  "panda café",
+  "panda marrón minecraft",
+  "qizai",
+  "pandas minecraft",
+  "panda raro",
+  "animales de minecraft",
+  "curiosidades de minecraft",
+  "minecraft español",
+  "minecraft en la vida real",
+  "pandas de china",
+  "teylor gamers"
+ ],
+ "comentario_fijado": "¿Ya te salió un panda café en tu mundo? Sí o no 👇🐼 Hoy a las 6 va el #4: un conejo asesino 🐰",
+ "color": "#8b5a2b",
+ "musica": {
+  "estilo": "chip",
+  "compases": 15,
+  "brillos": [
+   1.0,
+   9.42,
+   16.08
+  ]
+ },
+ "resumen": "El panda café de Minecraft es el más raro (1 de cada 64, menos de 2 de cada 100) porque necesita los dos genes iguales; en la vida real Qizai, hallado de bebé en Qinling (China), es el único panda café en cautiverio, y la ciencia encontró en 2024 que también depende de las dos copias del gen Bace2; ninguno de sus hijos salió café",
+ "fuentes": [
+  "https://minecraft.wiki/w/Panda",
+  "https://www.scientificamerican.com/article/rare-brown-panda-mystery-solved-after-40-years/",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC10945837/",
+  "https://edition.cnn.com/2024/03/22/asia/brown-giant-panda-genetic-trait-scn/index.html",
+  "https://en.people.cn/n3/2025/1128/c90000-20396443.html",
+  "https://news.sbs.co.kr/english/article.do?news_id=N1008869962"
+ ],
+ "resaltar": [
+  "panda",
+  "existe",
+  "café",
+  "raro",
+  "dos",
+  "100",
+  "genes",
+  "iguales",
+  "qizai",
+  "único",
+  "mundo",
+  "ninguno",
+  "conejo",
+  "asesino",
+  "4"
+ ],
+ "retro": false,
+ "imagenes": {},
+ "correcciones": {
+  "Chizai": "Qizai"
+ },
+ "tempo": 1.12,
+ "gancho": {
+  "texto_pantalla": "Este panda sí existe",
+  "resaltar": [
+   "existe"
+  ],
+  "promesa": "EL MÁS RARO 🤎",
+  "tam": 116,
+  "sonidos": [
+   [
+    0.15,
+    "madera",
+    0.35
+   ],
+   [
+    0.55,
+    "madera",
+    0.3
+   ],
+   [
+    1.0,
+    "aire",
+    0.8
+   ],
+   [
+    1.05,
+    "campanitas",
+    0.55
+   ],
+   [
+    1.5,
+    "cristal",
+    0.35
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/hook_seq",
+   "n": 7,
+   "brillo": 1.06
+  }
+ },
+ "lineas": [
+  "Este panda de Minecraft sí existe.",
+  "Es el panda café, el más raro del juego: sale menos de dos veces de cada cien.",
+  "¿Por qué? Cada panda tiene dos genes, y el café necesita los dos iguales.",
+  "En la vida real pasa lo mismo. Se llama Chizái, lo encontraron solito de bebé, y es el único panda café en cautiverio del mundo.",
+  "Ya tuvo varios hijos, y ninguno salió café.",
+  "¿Ya te salió uno? Sí o no. A las seis va el número cuatro: un conejo asesino. Sígueme."
+ ],
+ "pausas": {
+  "entre_lineas": 0.17,
+  "dentro": 0.11,
+  "inicio": 0.04
+ },
+ "cierre": {
+  "pregunta": "¿YA TE<br><b>SALIÓ UNO?</b>",
+  "respuesta": "SÍ o NO 👇",
+  "tam": 112,
+  "motivo": "Hoy a las 6: el #4 🐰",
+  "bucle": true,
+  "sonidos": [
+   [
+    0.72,
+    "globo",
+    0.4
+   ],
+   [
+    1.25,
+    "globo",
+    0.4
+   ],
+   [
+    2.75,
+    "aire",
+    0.4
+   ],
+   [
+    3.2,
+    "susto",
+    0.75
+   ],
+   [
+    3.62,
+    "rugido",
+    0.35
+   ],
+   [
+    4.2,
+    "aire",
+    0.45
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/cierre_seq",
+   "n": 1,
+   "brillo": 1.06
+  }
+ },
+ "secretos": [
+  {
+   "titulo": "EL MÁS RARO",
+   "color": "#8b5a2b",
+   "imagen": "raro",
+   "pildoras": [
+    [
+     "Menos de 2 de cada 100 🤯",
+     "menos"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     1.15,
+     "globo",
+     0.6
+    ],
+    [
+     1.5,
+     "globo",
+     0.45
+    ],
+    [
+     1.9,
+     "globo",
+     0.4
+    ],
+    [
+     2.4,
+     "aire",
+     0.45
+    ],
+    [
+     3.12,
+     "campanitas",
+     0.8
+    ],
+    [
+     3.5,
+     "salto",
+     0.45
+    ],
+    [
+     4.05,
+     "salto",
+     0.4
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/raro_seq",
+    "n": 1,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "DOS GENES",
+   "color": "#22c55e",
+   "imagen": "genes",
+   "pildoras": [
+    [
+     "Los dos iguales 🧬",
+     "iguales"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.27,
+     "idea",
+     0.6
+    ],
+    [
+     1.24,
+     "globo",
+     0.55
+    ],
+    [
+     2.13,
+     "cristal",
+     0.6
+    ],
+    [
+     3.0,
+     "cristal",
+     0.65
+    ],
+    [
+     3.2,
+     "campanitas",
+     0.75
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/genes_seq",
+    "n": 1,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "SE LLAMA QIZAI",
+   "color": "#ef4444",
+   "imagen": "qizai",
+   "pildoras": [
+    [
+     "Montañas de China 🇨🇳",
+     "encontraron"
+    ],
+    [
+     "El único en cautiverio 🐼",
+     "único"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.3,
+     "aire",
+     0.35
+    ],
+    [
+     1.75,
+     "idea",
+     0.45
+    ],
+    [
+     2.62,
+     "aire",
+     0.55
+    ],
+    [
+     3.25,
+     "zumbido",
+     0.18
+    ],
+    [
+     4.05,
+     "cohete",
+     0.35
+    ],
+    [
+     5.2,
+     "globo",
+     0.45
+    ],
+    [
+     6.1,
+     "sello",
+     0.7
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/qizai_seq",
+    "n": 11,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "¿Y SUS HIJOS?",
+   "color": "#64748b",
+   "imagen": "hijos",
+   "pildoras": [
+    [
+     "Ninguno salió café 🖤",
+     "ninguno"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.27,
+     "globo",
+     0.5
+    ],
+    [
+     0.5,
+     "globo",
+     0.5
+    ],
+    [
+     0.72,
+     "globo",
+     0.5
+    ],
+    [
+     1.62,
+     "idea",
+     0.65
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/hijos_seq",
+    "n": 1,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  }
+ ]
+}

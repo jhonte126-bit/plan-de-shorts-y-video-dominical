@@ -1,0 +1,440 @@
+{
+ "numero": 48,
+ "slug": "brookhaven_tumba_agencia",
+ "juego": "Brookhaven",
+ "emoji": "⚰️",
+ "formato": "uno",
+ "archivo": "teylor_brookhaven_misterio_3.mp4",
+ "serie": {
+  "nombre": "MISTERIOS DE BROOKHAVEN",
+  "n": 3,
+  "rotulo": "SUSCRÍBETE para el #4"
+ },
+ "titulo": "Brookhaven: no te pares en esta tumba ⚰️",
+ "descripcion": "En el cementerio de Brookhaven, detrás del hospital, hay una tumba en la que te hundes: es la tercera desde la izquierda y su lápida dice «te dije que estaba enfermo». Abajo hay un ataúd marcado como propiedad de la Agencia. Si lo tocas suena algo horrible y, según los jugadores que investigan estos misterios, en el búnker secreto se enciende una luz con el mensaje «despierta a la bestia». Ninguna misión la usa todavía. ¿Y los creadores? En su página oficial dicen que nadie en Brookhaven te va a decir qué es la Agencia. ¿Tú lo tocarías? Sí o no 👇 Misterios de Brookhaven #3. #brookhaven #roblox #shorts",
+ "etiquetas": [
+  "brookhaven",
+  "roblox",
+  "brookhaven rp",
+  "secretos de brookhaven",
+  "misterios de brookhaven",
+  "la agencia brookhaven",
+  "cementerio brookhaven",
+  "tumba brookhaven",
+  "roblox español",
+  "curiosidades de roblox",
+  "bunker brookhaven",
+  "teylor gamers"
+ ],
+ "comentario_fijado": "¿Tú tocarías el ataúd? Sí o no 👇⚰️ El lunes va el #4 de Misterios de Brookhaven 👀",
+ "color": "#8b5cf6",
+ "musica": {
+  "estilo": "espacial",
+  "compases": 16,
+  "brillos": [
+   2.3,
+   9.03,
+   14.75,
+   24.27
+  ],
+  "suave": [
+   [
+    10.9,
+    12.0
+   ]
+  ]
+ },
+ "resumen": "En el cementerio de Brookhaven (detrás del hospital) la tercera tumba desde la izquierda, con la lápida «I TOLD YOU I WAS SICK», se puede atravesar: abajo hay un ataúd marcado como propiedad de la Agencia; si lo tocas suena algo horrible y, según los jugadores, en el búnker se enciende la luz A23 con el mensaje «Awaken the beast» (despierta a la bestia), que ninguna misión usa; los creadores dicen que nadie en Brookhaven te dirá qué es la Agencia",
+ "fuentes": [
+  "https://www.brookhavenrp.com/guides/secrets",
+  "https://brookhaven.fandom.com/wiki/Secrets_and_Easter_Eggs",
+  "https://ign.com/wikis/brookhaven-rp/All_Secret_Places_and_Rooms",
+  "https://solve.bhmystery.com/casebook/light_panel/",
+  "https://brook-haven.wiki/games/brookhaven-rp/map/cemetery-location",
+  "https://gulfjulu.weebly.com/blog/brookhaven-secrets"
+ ],
+ "resaltar": [
+  "tumba",
+  "tercera",
+  "enfermo",
+  "hundes",
+  "ataúd",
+  "agencia",
+  "horrible",
+  "búnker",
+  "luz",
+  "bestia",
+  "nadie",
+  "creadores",
+  "tocarías",
+  "lunes",
+  "cuatro"
+ ],
+ "retro": false,
+ "imagenes": {},
+ "correcciones": {},
+ "tempo": 1.12,
+ "gancho": {
+  "texto_pantalla": "No te pares aquí",
+  "resaltar": [
+   "No"
+  ],
+  "promesa": "¿QUÉ HAY ABAJO? 😨",
+  "tam": 124,
+  "sonidos": [
+   [
+    0,
+    "susto",
+    0.35
+   ],
+   [
+    0.14,
+    "bloque",
+    0.4
+   ],
+   [
+    0.46,
+    "bloque",
+    0.45
+   ],
+   [
+    0.8,
+    "madera",
+    0.7
+   ],
+   [
+    0.86,
+    "aire",
+    0.6
+   ],
+   [
+    1.4,
+    "explosion",
+    0.35
+   ],
+   [
+    1.62,
+    "zumba2",
+    0.3
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/hook_seq",
+   "n": 62,
+   "brillo": 1.06
+  }
+ },
+ "lineas": [
+  "No te pares en esta tumba de Brookhaven.",
+  "Es la tercera desde la izquierda. La lápida dice: te dije que estaba enfermo.",
+  "Das un paso y te hundes. Abajo hay un ataúd con una marca: propiedad de la Agencia.",
+  "Si lo tocas, suena algo horrible. Y según los jugadores, en el búnker secreto se enciende una luz con un mensaje: despierta a la bestia.",
+  "¿Cuál bestia? Todavía nadie lo sabe. Y los creadores avisan: nadie te va a decir qué es la Agencia.",
+  "¿Tú lo tocarías? Sí o no. El lunes va el número cuatro. Sígueme."
+ ],
+ "pausas": {
+  "entre_lineas": 0.17,
+  "dentro": 0.11,
+  "inicio": 0.04
+ },
+ "cierre": {
+  "pregunta": "¿TÚ LO<br><b>TOCARÍAS?</b>",
+  "respuesta": "SÍ o NO 👇",
+  "tam": 118,
+  "motivo": "El lunes va el #4 🔔",
+  "bucle": true,
+  "sonidos": [
+   [
+    0.02,
+    "globo",
+    0.3
+   ],
+   [
+    0.71,
+    "madera",
+    0.45
+   ],
+   [
+    1.13,
+    "niega",
+    0.35
+   ],
+   [
+    1.42,
+    "cristal",
+    0.45
+   ],
+   [
+    2.57,
+    "moneda",
+    0.65
+   ],
+   [
+    3.02,
+    "aire",
+    0.35
+   ],
+   [
+    3.36,
+    "salto",
+    0.4
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/cierre_seq",
+   "n": 123,
+   "brillo": 1.06
+  }
+ },
+ "secretos": [
+  {
+   "titulo": "LA TERCERA TUMBA",
+   "color": "#64748b",
+   "imagen": "lapida",
+   "pildoras": [
+    [
+     "Detrás del hospital 🏥",
+     "tercera"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.02,
+     "sello",
+     0.4
+    ],
+    [
+     0.2,
+     "sello",
+     0.42
+    ],
+    [
+     0.38,
+     "sello",
+     0.5
+    ],
+    [
+     0.72,
+     "moneda",
+     0.4
+    ],
+    [
+     1.2,
+     "aire",
+     0.45
+    ],
+    [
+     1.98,
+     "portal",
+     0.35
+    ],
+    [
+     2.55,
+     "lapiz",
+     0.35
+    ],
+    [
+     2.9,
+     "lapiz",
+     0.35
+    ],
+    [
+     3.36,
+     "aire",
+     0.6
+    ],
+    [
+     3.4,
+     "globo",
+     0.4
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/lapida_seq",
+    "n": 120,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "TE HUNDES",
+   "color": "#8b5cf6",
+   "imagen": "ataud",
+   "pildoras": [
+    [
+     "De la Agencia ⚠️",
+     "agencia"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.3,
+     "madera",
+     0.4
+    ],
+    [
+     1.02,
+     "madera",
+     0.65
+    ],
+    [
+     1.06,
+     "aire",
+     0.6
+    ],
+    [
+     1.66,
+     "madera",
+     0.8
+    ],
+    [
+     1.68,
+     "explosion",
+     0.4
+    ],
+    [
+     2.02,
+     "bloque",
+     0.5
+    ],
+    [
+     3.23,
+     "sello",
+     0.9
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/ataud_seq",
+    "n": 136,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "SI LO TOCAS",
+   "color": "#ef4444",
+   "imagen": "luz",
+   "pildoras": [
+    [
+     "Suena horrible 🔊",
+     "horrible"
+    ],
+    [
+     "Se enciende la A23 🔴",
+     "luz"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.27,
+     "madera",
+     0.55
+    ],
+    [
+     0.84,
+     "susto",
+     0.9
+    ],
+    [
+     0.86,
+     "apagon",
+     0.6
+    ],
+    [
+     1.93,
+     "ascensor",
+     0.5
+    ],
+    [
+     4.56,
+     "zumbido",
+     0.5
+    ],
+    [
+     4.58,
+     "moneda",
+     0.3
+    ],
+    [
+     5.15,
+     "retro",
+     0.5
+    ],
+    [
+     5.74,
+     "lapiz",
+     0.3
+    ],
+    [
+     6.0,
+     "lapiz",
+     0.3
+    ],
+    [
+     6.3,
+     "lapiz",
+     0.3
+    ],
+    [
+     6.6,
+     "susto",
+     0.4
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/luz_seq",
+    "n": 213,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "¿CUÁL BESTIA?",
+   "color": "#22c55e",
+   "imagen": "bestia",
+   "pildoras": [
+    [
+     "Nadie lo sabe 🤫",
+     "nadie"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.15,
+     "susto",
+     0.45
+    ],
+    [
+     0.58,
+     "idea",
+     0.5
+    ],
+    [
+     1.74,
+     "aire",
+     0.4
+    ],
+    [
+     2.84,
+     "papel",
+     0.5
+    ],
+    [
+     2.92,
+     "vapor",
+     0.45
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/bestia_seq",
+    "n": 141,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  }
+ ]
+}

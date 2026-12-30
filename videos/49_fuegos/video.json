@@ -1,0 +1,481 @@
+{
+ "numero": 49,
+ "slug": "minecraft_fuegos_creeper",
+ "juego": "Minecraft",
+ "emoji": "🎆",
+ "formato": "uno",
+ "archivo": "teylor_minecraft_truco_1.mp4",
+ "serie": {
+  "nombre": "TRUCOS DE MINECRAFT",
+  "n": 1,
+  "rotulo": "SUSCRÍBETE para el sábado"
+ },
+ "titulo": "Minecraft: fuegos artificiales de creeper 🎆",
+ "descripcion": "Para Año Nuevo: en Minecraft puedes lanzar un fuego artificial que dibuja la cara de un creeper en el cielo. Junta pólvora, un tinte verde y la cabeza de una criatura y te sale una estrella de fuegos artificiales. Une esa estrella con papel y más pólvora y ya tienes el cohete. Lo raro es que no importa de quién sea la cabeza: zombi, esqueleto o dragón, siempre sale la cara del creeper. Pero ojo: nunca vueles con élitros usando ese cohete. El sábado te cuento qué pasa. ¿Lo sabías? Sí o no 👇 Trucos de Minecraft #1. #minecraft #shorts #añonuevo",
+ "etiquetas": [
+  "minecraft",
+  "fuegos artificiales minecraft",
+  "creeper",
+  "cohete minecraft",
+  "estrella de fuegos artificiales",
+  "trucos de minecraft",
+  "año nuevo minecraft",
+  "como hacer fuegos artificiales en minecraft",
+  "curiosidades de minecraft",
+  "minecraft español",
+  "elitros minecraft",
+  "teylor gamers"
+ ],
+ "comentario_fijado": "¿Lo sabías? Sí o no 👇🎆 El sábado te cuento por qué nunca debes volar con ese cohete 👀 ¡Feliz Año Nuevo!",
+ "color": "#22c55e",
+ "musica": {
+  "estilo": "chip",
+  "compases": 15,
+  "brillos": [
+   0.62,
+   5.8,
+   9.79,
+   11.59,
+   17.75,
+   23.21
+  ]
+ },
+ "resumen": "En Minecraft, una estrella de fuegos artificiales hecha con pólvora, tinte y cualquier cabeza (zombi, esqueleto, dragón, jugador…) siempre explota con la forma de la cara del creeper; la estrella se une con papel y pólvora para hacer el cohete",
+ "fuentes": [
+  "https://minecraft.wiki/w/Firework_Star",
+  "https://minecraft.wiki/w/Firework_Rocket",
+  "https://sportskeeda.com/minecraft/all-firework-patterns-minecraft-craft",
+  "https://blog.curseforge.com/how-to-make-fireworks-in-minecraft/"
+ ],
+ "resaltar": [
+  "fuego",
+  "creeper",
+  "pólvora",
+  "verde",
+  "cabeza",
+  "estrella",
+  "papel",
+  "cohete",
+  "cielo",
+  "cara",
+  "zombi",
+  "esqueleto",
+  "dragón",
+  "siempre",
+  "nunca",
+  "sábado",
+  "feliz",
+  "año",
+  "nuevo"
+ ],
+ "retro": false,
+ "imagenes": {},
+ "correcciones": {
+  "zombie": "zombi"
+ },
+ "tempo": 1.12,
+ "gancho": {
+  "texto_pantalla": "Dibuja un creeper",
+  "resaltar": [
+   "creeper"
+  ],
+  "promesa": "HAZLO ESTA NOCHE 🎆",
+  "tam": 120,
+  "sonidos": [
+   [
+    0,
+    "cohete",
+    0.55
+   ],
+   [
+    0.62,
+    "explosion",
+    0.85
+   ],
+   [
+    0.8,
+    "fuego",
+    0.45
+   ],
+   [
+    1.02,
+    "campanitas",
+    0.35
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/hook_seq",
+   "n": 70,
+   "brillo": 1.06
+  }
+ },
+ "lineas": [
+  "Este fuego artificial dibuja un creeper.",
+  "Junta pólvora, un tinte verde y la cabeza de una criatura. Te sale una estrella.",
+  "Ahora une esa estrella con papel y más pólvora, y tienes el cohete.",
+  "Lo lanzas, y en el cielo aparece la cara del creeper. ¿Lo raro? No importa si la cabeza es de zombi, de esqueleto o de dragón: siempre sale él.",
+  "Pero nunca vueles con ese cohete. El sábado te cuento qué pasa.",
+  "¿Lo sabías? Sí o no. Sígueme, y feliz Año Nuevo."
+ ],
+ "pausas": {
+  "entre_lineas": 0.17,
+  "dentro": 0.11,
+  "inicio": 0.04
+ },
+ "cierre": {
+  "pregunta": "¿LO<br><b>SABÍAS?</b>",
+  "respuesta": "SÍ o NO 👇",
+  "tam": 132,
+  "motivo": "¡Feliz Año Nuevo! 🎉",
+  "bucle": true,
+  "sonidos": [
+   [
+    0.02,
+    "explosion",
+    0.55
+   ],
+   [
+    0.3,
+    "explosion",
+    0.4
+   ],
+   [
+    0.62,
+    "explosion",
+    0.45
+   ],
+   [
+    0.8,
+    "fuego",
+    0.35
+   ],
+   [
+    1.05,
+    "explosion",
+    0.42
+   ],
+   [
+    1.35,
+    "explosion",
+    0.4
+   ],
+   [
+    1.99,
+    "explosion",
+    0.8
+   ],
+   [
+    2.02,
+    "campanitas",
+    0.5
+   ],
+   [
+    2.12,
+    "aplauso",
+    0.4
+   ],
+   [
+    3.05,
+    "cohete",
+    0.5
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/cierre_seq",
+   "n": 103,
+   "brillo": 1.06
+  }
+ },
+ "secretos": [
+  {
+   "titulo": "LA ESTRELLA",
+   "color": "#22c55e",
+   "imagen": "estrella",
+   "pildoras": [
+    [
+     "Con una cabeza 💀",
+     "cabeza"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.2,
+     "globo",
+     0.35
+    ],
+    [
+     0.82,
+     "bloque",
+     0.5
+    ],
+    [
+     0.94,
+     "burbujas",
+     0.35
+    ],
+    [
+     1.54,
+     "bloque",
+     0.5
+    ],
+    [
+     1.92,
+     "susto",
+     0.35
+    ],
+    [
+     2.72,
+     "bloque",
+     0.6
+    ],
+    [
+     3.16,
+     "portal",
+     0.55
+    ],
+    [
+     3.6,
+     "cristal",
+     0.85
+    ],
+    [
+     3.62,
+     "moneda",
+     0.5
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/estrella_seq",
+    "n": 135,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "EL COHETE",
+   "color": "#ef4444",
+   "imagen": "cohete",
+   "pildoras": [
+    [
+     "Estrella + papel 🚀",
+     "papel"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.6,
+     "campanitas",
+     0.35
+    ],
+    [
+     1.02,
+     "aire",
+     0.3
+    ],
+    [
+     1.24,
+     "bloque",
+     0.4
+    ],
+    [
+     1.3,
+     "papel",
+     0.6
+    ],
+    [
+     1.66,
+     "papel",
+     0.5
+    ],
+    [
+     2.06,
+     "globo",
+     0.35
+    ],
+    [
+     2.42,
+     "papel",
+     0.35
+    ],
+    [
+     2.8,
+     "portal",
+     0.5
+    ],
+    [
+     3.24,
+     "moneda",
+     0.6
+    ],
+    [
+     3.28,
+     "fuego",
+     0.6
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/cohete_seq",
+    "n": 118,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "SIEMPRE ES ÉL",
+   "color": "#a855f7",
+   "imagen": "cielo",
+   "pildoras": [
+    [
+     "Con cualquier cabeza 🤯",
+     "importa"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.1,
+     "cohete",
+     0.6
+    ],
+    [
+     1.24,
+     "explosion",
+     0.85
+    ],
+    [
+     1.42,
+     "fuego",
+     0.45
+    ],
+    [
+     1.72,
+     "campanitas",
+     0.35
+    ],
+    [
+     2.66,
+     "idea",
+     0.5
+    ],
+    [
+     3.08,
+     "bloque",
+     0.4
+    ],
+    [
+     4.3,
+     "bloque",
+     0.6
+    ],
+    [
+     4.46,
+     "cohete",
+     0.3
+    ],
+    [
+     4.8,
+     "explosion",
+     0.5
+    ],
+    [
+     5.03,
+     "bloque",
+     0.6
+    ],
+    [
+     5.53,
+     "explosion",
+     0.5
+    ],
+    [
+     6.0,
+     "bloque",
+     0.6
+    ],
+    [
+     6.5,
+     "explosion",
+     0.5
+    ],
+    [
+     6.62,
+     "campanitas",
+     0.4
+    ],
+    [
+     7.06,
+     "portal",
+     0.4
+    ],
+    [
+     7.38,
+     "explosion",
+     0.9
+    ],
+    [
+     7.42,
+     "cristal",
+     0.5
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/cielo_seq",
+    "n": 235,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "PERO CUIDADO",
+   "color": "#f97316",
+   "imagen": "vuelo",
+   "pildoras": [
+    [
+     "Nunca vueles con él ⚠️",
+     "nunca"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0,
+     "aire",
+     0.4
+    ],
+    [
+     0.1,
+     "fuego",
+     0.4
+    ],
+    [
+     0.6,
+     "fallo",
+     0.55
+    ],
+    [
+     0.62,
+     "sello",
+     0.6
+    ],
+    [
+     1.56,
+     "aire",
+     0.4
+    ],
+    [
+     1.76,
+     "moneda",
+     0.55
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/vuelo_seq",
+    "n": 99,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  }
+ ]
+}

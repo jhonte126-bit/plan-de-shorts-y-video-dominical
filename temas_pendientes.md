@@ -52,11 +52,38 @@ Por qué este orden: en los últimos 28 días lo que más retuvo fueron los jueg
 - #47 «MINECRAFT EN LA VIDA REAL #1» (la cueva de los cristales de Naica): miércoles 30 de diciembre, 6:00 p. m. (https://www.youtube.com/watch?v=VXcVDkbKdK4)
 
 ## PROMETIDO al público (no fallar)
-- Jueves 31 de diciembre: MISTERIOS DE BROOKHAVEN #3 (idea: el panel azul cuya clave es tu propio nombre de usuario;
-  comprobar que el lugar todavía existe en el mapa)
-- Viernes 1 de enero: ANIMALES DE MINECRAFT #3 (otro animal con historia de la vida real; se prometió en el #45)
-- Sábado 2 de enero: NUNCA HAGAS ESTO EN MINECRAFT #4 y MINECRAFT EN LA VIDA REAL #2 (el cubo dorado que se ve al final
-  del #47: los cubos de pirita de Navajún, España)
+- Jueves 31 de diciembre, 12:00 p. m.: MISTERIOS DE BROOKHAVEN #3 = LA TUMBA (la idea del panel azul queda DESCARTADA:
+  estaba en Brookhaven Electric, que la planta nuclear reemplazó en 2025). Cementerio detrás del hospital, tercera tumba
+  desde la izquierda, lápida «I TOLD YOU I WAS SICK» (te dije que estaba enfermo); se puede entrar y abajo hay un ataúd
+  marcado como propiedad de la Agencia (oficial: brookhavenrp.com/guides/secrets, 23 ago 2026; también fandom y
+  brook-haven.wiki). Si lo tocas suena algo horrible (IGN y gulfjulu.weebly.com). Según los jugadores que investigan
+  (solve.bhmystery.com/casebook/light_panel, luz A23) en el búnker se enciende una luz con el mensaje «Awaken the beast»
+  (despierta a la bestia) que ninguna misión usa. Los creadores: «Nobody in Brookhaven will tell you what it is».
+- Jueves 31 de diciembre, cupo libre (6:00 p. m.): FUEGOS ARTIFICIALES CON CARA DE CREEPER, por Año Nuevo. Estrella de
+  fuegos (pólvora + tinte) + CABEZA de cualquier mob o jugador = la explosión dibuja la cara de un creeper (la forma se
+  llama «creeper»). Fuentes: minecraft.wiki/w/Firework_Star y sportskeeda.com/minecraft/all-firework-patterns-minecraft-craft. Al final avisa del
+  NUNCA #4: con ese mismo cohete no se vuela.
+- Viernes 1 de enero: ANIMALES DE MINECRAFT #3 (se prometió en el #45) = EL PANDA CAFÉ. En el juego es el panda más
+  raro: menos de 2 de cada 100 (1 de cada 64 según minecraft.wiki/w/Panda; cuentas viejas dicen 1 de cada 49), porque
+  los pandas del juego tienen genes y el café necesita los dos iguales. En la vida real existe: Qizai, el único panda
+  café en cautiverio del mundo; lo encontraron abandonado de bebé en las montañas Qinling (China). Solo se han
+  documentado 7, todos de ahí, y en 2024 descubrieron que les falta un pedacito del gen Bace2 en las dos copias: ¡igual
+  que en el juego, hacen falta los dos genes! Fuentes: scientificamerican.com/article/rare-brown-panda-mystery-solved-after-40-years,
+  pmc.ncbi.nlm.nih.gov/articles/PMC10945837, phys.org (marzo 2024), minecraft.wiki/w/Panda.
+  Tuvo varios hijos y ninguno salió café: news.sbs.co.kr/english (N1008869962) y en.people.cn/n3/2025/1128/c90000-20396443.html.
+- Viernes 1 de enero, cupo libre (6:00 p. m.): ANIMALES DE MINECRAFT #4 = EL CONEJO ASESINO (se avisa en el #50). Parece un
+  conejo blanco, pero tiene los ojos rojos y acostados. En las versiones de prueba de julio de 2014 salía solo, 1 de cada 1.000;
+  Jeb lo sacó: «un chiste muy repetido» y «una muerte al azar». Sigue en la versión Java, solo con un comando; ataca a los
+  lobos aunque sean tuyos, quita 8 puntos en normal (3 golpes sin armadura) y si llevas una zanahoria te sigue. Viene de una
+  película de Monty Python. Fuentes: minecraft.net/en-us/article/who-framed-killer-rabbit y minecraft.wiki/w/Rabbit.
+  Distinto del conejo Toast (ya usado).
+- Sábado 2 de enero: NUNCA HAGAS ESTO EN MINECRAFT #4 (volar con élitros usando un cohete que lleva estrella: explota y te
+  hace daño, 7 puntos con una estrella y 2 más por cada otra; minecraft.wiki/w/Firework_Rocket y minecraft.wiki/w/Damage;
+  vintageisthenewold.com, how-do-you-use-elytra-with-fireworks-without-damage) y MINECRAFT EN LA VIDA REAL #2 (el cubo dorado que se ve al final
+  del #47: los cubos de pirita de Navajún, España: mina Ampliación a Victoria, pirita hallada en 1965 buscando galena; cubos
+  casi perfectos hechos por calor y agua dentro de la roca, de hasta unos 12 cm según el museo de la Universidad de Valencia; mucha gente cree
+  que los hizo una máquina. Fuentes: uv.es (Museu, pieza de enero 2020), geoinfo.nmt.edu/museum/nmms/abstracts/view.cfm?aid=607)
+- Lunes 4 de enero: MISTERIOS DE BROOKHAVEN #4 (se promete en el #48; falta escoger el misterio y confirmarlo con 2 fuentes)
 
 ## Falta hacer
 - Domingo 3 de enero, 3:00 p. m.: historia de Mortal Kombat. Investigación y guion listos el miércoles 30

@@ -52,6 +52,7 @@ solo con un enfoque distinto (por ejemplo, "5 bugs de Minecraft") y 5 secretos 1
 - Animales de minecraft #2: Minecraft: el ajolote solo vive en México 🇲🇽 (Short #45: teylor_minecraft_animales_2.mp4)
 - Nunca hagas esto en minecraft #3: Minecraft: nunca le des esto a una abeja 🐝 (Short #46: teylor_minecraft_nunca_3.mp4)
 - Minecraft en la vida real #1: Minecraft: esta cueva existe en México 🇲🇽 (Short #47: teylor_minecraft_vida_real_1.mp4)
+- Misterios de brookhaven #3: Brookhaven: no te pares en esta tumba ⚰️ (Short #48: teylor_brookhaven_misterio_3.mp4)
 
 ## Secretos ya contados (no repetir)
 ### GTA 6
@@ -344,3 +345,6 @@ solo con un enfoque distinto (por ejemplo, "5 bugs de Minecraft") y 5 secretos 1
 
 ### Minecraft (Short #47)
 - La Cueva de los Cristales de Naica (Chihuahua, México) parece una geoda de Minecraft: a unos 300 m bajo tierra, hallada por mineros en 2000, cristales de hasta 11 m, más de 45 °C, unos 10 minutos sin traje con hielo; desde que la mina apagó las bombas quedó bajo el agua
+
+### Brookhaven (Short #48)
+- En el cementerio de Brookhaven (detrás del hospital) la tercera tumba desde la izquierda, con la lápida «I TOLD YOU I WAS SICK», se puede atravesar: abajo hay un ataúd marcado como propiedad de la Agencia; si lo tocas suena algo horrible y, según los jugadores, en el búnker se enciende la luz A23 con el mensaje «Awaken the beast» (despierta a la bestia), que ninguna misión usa; los creadores dicen que nadie en Brookhaven te dirá qué es la Agencia
