@@ -50,6 +50,16 @@ Por qué este orden: en los últimos 28 días lo que más retuvo fueron los jueg
 - #45 «ANIMALES DE MINECRAFT #2» (el ajolote de Xochimilco y el azul): martes 29 de diciembre, 6:00 p. m. (https://www.youtube.com/watch?v=HkBpklbZR4E)
 - #46 «NUNCA HAGAS ESTO EN MINECRAFT #3» (la abeja y la rosa del Wither): miércoles 30 de diciembre, 12:00 p. m. (https://www.youtube.com/watch?v=fYG9rb12bck)
 - #47 «MINECRAFT EN LA VIDA REAL #1» (la cueva de los cristales de Naica): miércoles 30 de diciembre, 6:00 p. m. (https://www.youtube.com/watch?v=VXcVDkbKdK4)
+- #48 «MISTERIOS DE BROOKHAVEN #3» (la tumba): jueves 31 de diciembre, 12:00 p. m. (https://www.youtube.com/watch?v=qkSfCvi0UfE)
+- #49 «TRUCOS DE MINECRAFT #1» (fuegos artificiales con cara de creeper): jueves 31 de diciembre, 6:00 p. m. (terminado, en borrador)
+- #50 «ANIMALES DE MINECRAFT #3» (el panda café): viernes 1 de enero, 12:00 p. m. (terminado, en borrador)
+- #51 «ANIMALES DE MINECRAFT #4» (el conejo asesino): viernes 1 de enero, 6:00 p. m. (terminado, en borrador)
+- #52 «NUNCA HAGAS ESTO EN MINECRAFT #4» (el cohete con estrella): sábado 2 de enero, 12:00 p. m. (terminado, en borrador)
+- #53 «MINECRAFT EN LA VIDA REAL #2» (la pirita de Navajún): sábado 2 de enero, 6:00 p. m. (terminado, en borrador)
+- Video largo #4, historia de Mortal Kombat (documental 3D): domingo 3 de enero, 3:00 p. m. (terminado, en borrador)
+- #54 «MISTERIOS DE BROOKHAVEN #4» (el tercer piso prohibido): lunes 4 de enero, 12:00 p. m. (en montaje)
+- #55 «NUNCA HAGAS ESTO EN MINECRAFT #5» (el aldeano y el rayo): lunes 4 de enero, 6:00 p. m. (en montaje)
+Cupo de YouTube en vidIQ: 3 publicaciones al día, se renueva a las 3 a. m. de Colombia. Los borradores se publican con ese cupo.
 
 ## PROMETIDO al público (no fallar)
 - Jueves 31 de diciembre, 12:00 p. m.: MISTERIOS DE BROOKHAVEN #3 = LA TUMBA (la idea del panel azul queda DESCARTADA:
@@ -106,8 +116,21 @@ Por qué este orden: en los últimos 28 días lo que más retuvo fueron los jueg
   gatita de un creador de contenido que murió (bloxodes.com/wiki/brookhaven-rp/secrets y games.gg, la misma guía). Tratarlo con cariño.
 
 ## Falta hacer
-- Domingo 3 de enero, 3:00 p. m.: historia de Mortal Kombat. Investigación y guion listos el miércoles 30
-  (videos/L04_historia_mk); siguen la voz y las escenas. Avisa al final que el 10 de enero va Subway Surfers.
+- PROMETIDO en el #55: el miércoles 6 de enero va NUNCA HAGAS ESTO EN MINECRAFT #6 = NUNCA TE PONGAS ESTA CALABAZA. Una calabaza
+  tallada con la Maldición de ligamiento no se puede quitar en supervivencia: te tapa casi toda la pantalla y solo sale si mueres
+  (no se gasta como un casco, así que nunca se rompe). En extremo (hardcore) se queda para siempre. Un amigo te la puede poner con un
+  dispensador. La piedra de afilar NO quita las maldiciones; ponerla en el suelo y romperla sí borra la maldición. Con keepInventory
+  activado sigue puesta aunque mueras. Fuentes: minecraft.wiki/w/Carved_Pumpkin, minecraft.wiki/w/Curse_of_Binding,
+  minecraft.fandom.com/wiki/Pumpkin, techyorker.com/how-to-remove-carved-pumpkin-with-curse-of-binding.
+- Martes 5 de enero, uno de los 2 Shorts: ANIMALES DE MINECRAFT #5 = LA CABRA QUE GRITA. 2 de cada 100 cabras gritan como una persona;
+  se ven IGUAL a las demás (no se sabe hasta que grita), embisten cada 5 a 15 segundos (las normales, cada 30 a 300) y sueltan 4 cuernos
+  que las otras no dan. Dos que gritan tienen casi siempre hijos que gritan. Mojang escribió su leyenda: si una cabra te grita, grítale de
+  vuelta. En la vida real también gritan: fue un video viral. Fuentes: minecraft.wiki/w/Goat, minecraft.fandom.com/wiki/Goat,
+  minecraft.net/en-us/article/the-legend-screaming-goat (25 may 2021). Parte real: cada cabra tiene su voz y algunas
+  suenan como una persona gritando; gritan para llamar a sus crías o cuando creen que les van a dar comida (slate.com, 2013;
+  nhm.ac.uk/discover/why-do-goats-faint-and-scream.html, Museo de Historia Natural de Londres). Ojo: varios videos virales eran ovejas (npr.org, 2015).
+- Martes 5 de enero, el otro Short: cupo libre (Minecraft en la vida real #3 o Brookhaven #5).
+- Domingo 10 de enero, 3:00 p. m.: historia de Subway Surfers (se avisa al final del documental de Mortal Kombat).
 
 ## En cola
 Desde el 28 de diciembre todos los Shorts usan la fórmula "uno" (ver pipeline/competencia.md): Minecraft y Roblox, series numeradas.
@@ -119,7 +142,7 @@ REGLA DEL DUEÑO DEL CANAL: el domingo es la historia de un videojuego, NUNCA un
 Los de «20 secretos» ya recopilaron los Shorts #10 al #29. Desde el 27 de diciembre cada domingo cuenta la historia de
 un solo juego que todavía no tenga Short, en 15 a 20 minutos:
 1. Domingo 27 de diciembre: Call of Duty (hecho)
-2. Domingo 3 de enero (retro): Mortal Kombat
+2. Domingo 3 de enero (retro): Mortal Kombat (hecho)
 3. Domingo 10 de enero: Subway Surfers
 4. Domingo 17 de enero: Flappy Bird
 

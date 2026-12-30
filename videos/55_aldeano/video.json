@@ -107,7 +107,7 @@
   ],
   "secuencia": {
    "carpeta": "img/hook_seq",
-   "n": 1,
+   "n": 67,
    "brillo": 1.06
   }
  },
@@ -159,7 +159,7 @@
   ],
   "secuencia": {
    "carpeta": "img/cierre_seq",
-   "n": 1,
+   "n": 117,
    "brillo": 1.06
   }
  },
@@ -234,7 +234,7 @@
    ],
    "secuencia": {
     "carpeta": "img/rayo_seq",
-    "n": 1,
+    "n": 101,
     "brillo": 1.06,
     "accion": "abajo"
    }
@@ -329,7 +329,7 @@
    ],
    "secuencia": {
     "carpeta": "img/bruja_seq",
-    "n": 15,
+    "n": 121,
     "brillo": 1.06,
     "accion": "abajo"
    }
@@ -418,7 +418,7 @@
    ],
    "secuencia": {
     "carpeta": "img/otros_seq",
-    "n": 9,
+    "n": 183,
     "brillo": 1.06,
     "accion": "abajo"
    }
@@ -439,6 +439,26 @@
    ],
    "vis": [],
    "sonidos": [
+    [
+     0.04,
+     "globo",
+     0.4
+    ],
+    [
+     0.15,
+     "globo",
+     0.45
+    ],
+    [
+     0.26,
+     "globo",
+     0.5
+    ],
+    [
+     0.75,
+     "aire",
+     0.35
+    ],
     [
      1.05,
      "bloque",
@@ -507,7 +527,7 @@
    ],
    "secuencia": {
     "carpeta": "img/pararrayos_seq",
-    "n": 13,
+    "n": 164,
     "brillo": 1.06,
     "accion": "abajo"
    }
