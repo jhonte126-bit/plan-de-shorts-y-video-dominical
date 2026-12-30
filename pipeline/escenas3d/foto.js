@@ -12,7 +12,7 @@ const T0=Date.now(),seg=()=>((Date.now()-T0)/1000).toFixed(1)+'s';
 const srv=http.createServer((q,r)=>{const u=decodeURIComponent(q.url.split('?')[0]);const f=u.startsWith('/node_modules/')?path.join(nm,u):path.join(dir,u);
  fs.readFile(f,(e,b)=>{if(e){r.writeHead(404);return r.end();}r.writeHead(200,{'Content-Type':f.endsWith('.js')?'text/javascript':'text/html'});r.end(b);});}).listen(0,async()=>{
  const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});
- const p=await b.newPage({viewport:{width:AN,height:AL}});p.on('pageerror',e=>console.log('ERROR',e.message));
+ const p=await b.newPage({viewport:{width:AN,height:AL}});p.on('pageerror',e=>console.log('ERROR',e.message));p.on('console',m=>{if(m.text().startsWith('INFO'))console.log(m.text());});
  await p.goto(`http://127.0.0.1:${srv.address().port}/${esc}?salto=${op('salto','0.01')}&t=${op('t','2.2')}&escena=${op('escena','')}&w=${AN}&h=${AL}&cam=${encodeURIComponent(op('cam',''))}`);await p.waitForFunction(()=>document.title==='listo',null,{timeout:180000});
  console.log('cargada en',seg());
  if(SEG>0){fs.mkdirSync(out,{recursive:true});const N=Math.ceil(SEG*30);

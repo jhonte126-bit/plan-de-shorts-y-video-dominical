@@ -4,7 +4,7 @@ Proyecto aparte de Teylor Gamers.
 
 **Permiso para publicar (30 dic 2026):** el dueño del canal eligió que los reels terminados y revisados se programen directamente en la página de Facebook BILLARES MARIELA y se le avise después. Es solo para los reels de este plan: no incluye compras, promocionar publicaciones, borrar videos ni cambiar la cuenta. El reel #1 lo sube él mismo.
 
-**Pendiente antes de programar el #2:** la conexión (vidIQ → Facebook) no tiene opción de etiqueta de IA y la voz es realista. No programar sin resolver la etiqueta.
+**Etiqueta de IA (obligatoria, la voz es realista):** la conexión vidIQ → Facebook no tiene esa opción y desde el 2 dic 2026 Meta deja de recomendar lo que no la lleve. No programar por la conexión sin acordar antes con el dueño quién y cuándo la activa; si lo sube él, la activa en la pantalla de compartir.
 
 ## Cómo se hace un reel
 Usa las mismas piezas de `../pipeline/`:
@@ -18,7 +18,7 @@ Reglas de la casa (pedidas por el dueño del canal):
 - Las bolas llevan su número (la blanca no) y se ve la **mesa completa** con sus seis troneras; se acerca la cámara solo para explicar el detalle.
 - Voz **suave** y sin prisa: velocidad 0.93 al generarla, `tempo` 1.04 y brillo rebajado en `voz.wav`.
 - Al final se invita a **seguir** la página y a **comentar** con una pregunta de verdad (nunca "comenta SÍ" ni "síguenos para ver la parte 2").
-- La física del tiro debe ser correcta; todo en español. Subtítulos arriba, debajo del título (`sub_y`), para no tapar la mesa.
+- La física del tiro debe ser correcta; todo en español. Textos y mesa subidos (`sube` 170) para no dejar espacio vacío arriba. Subtítulos arriba, debajo del título (`sub_y`), para no tapar la mesa.
 
 ## Qué está funcionando (medido el 30 dic 2026)
 | Reel (Facebook) | Vistas | Dura | Tema |
@@ -44,4 +44,6 @@ Reglas de la casa (pedidas por el dueño del canal):
 Fuentes: facebook.com/business/help/1348682518563619 (contenido), /1049081556813520 (programa), /169845596919485 (socios), transparency.meta.com (etiqueta de IA).
 
 ## Próximos temas
-2. Tiro de banda: dónde pegar · 3. Por qué la blanca se te va a la tronera · 4. La bola tapada: cómo salvarla · 5. ¿Las bolas de billar explotaban? (el mito)
+Hechos: 1 bola fantasma (publicado 30 dic 2026) · 2 tiro de banda, la X (`02_tiro_de_banda`, escena `billar2.html`)
+
+Siguen: 3. Por qué la blanca se te va a la tronera · 4. La bola tapada: cómo salvarla · 5. ¿Las bolas de billar explotaban? (el mito)
