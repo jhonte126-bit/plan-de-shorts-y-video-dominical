@@ -184,6 +184,8 @@ window.ready=document.fonts.ready.then(()=>ajustar()).then(()=>Promise.all(Objec
  // secuencia.sub_y: altura propia de los subtítulos (px, borde de arriba) para que no tapen una cara; la franja oscura los acompaña
  if(UNO&&q3&&q3.sub_y){const c=(q3.sub_y+37)/19.2;sh.style.background=`linear-gradient(to bottom,rgba(7,10,20,.74) 0%,rgba(7,10,20,.50) 22%,rgba(7,10,20,.16) 31%,rgba(7,10,20,.02) 37%,rgba(7,10,20,.02) ${(c-8).toFixed(1)}%,rgba(7,10,20,.36) ${c.toFixed(1)}%,rgba(7,10,20,.04) ${(c+9).toFixed(1)}%,rgba(7,10,20,.4) 100%)`;}
  if(k==='outro'&&CI.secuencia)sh.style.background='linear-gradient(to bottom,rgba(7,10,20,.74) 0%,rgba(7,10,20,.42) 22%,rgba(7,10,20,.22) 34%,rgba(7,10,20,.02) 40%,rgba(7,10,20,.02) 88%,rgba(7,10,20,.45) 100%)';
+ // "sube": píxeles que se suben todos los textos para no dejar vacío arriba; sin texto abajo, la sombra de abajo casi desaparece
+ if(V.sube)sh.style.background='linear-gradient(to bottom,rgba(7,10,20,.55) 0%,rgba(7,10,20,.36) 18%,rgba(7,10,20,.12) 28%,rgba(7,10,20,0) 34%,rgba(7,10,20,0) 90%,rgba(7,10,20,.28) 100%)';
  w.appendChild(im);w.appendChild(sh);document.getElementById('imgs').appendChild(w);imgEls[k]={w,im};return im.decode();}))).then(()=>crt());
 // Fondo animado: secretos[i].secuencia = {"carpeta":"img/record_seq","n":261} -> 0001.jpg... a 30 fps (ver escenas3d/). La cámara queda fija.
 window.PEND=[];
@@ -324,6 +326,7 @@ function render(t){
 }
 window.SAFE=SAFE;
 window.render=render;
+if(V.sube){document.getElementById('stage').style.top=-V.sube+'px';window.SAFE.top-=V.sube;}
 window.ready.then(()=>render(0));
 
 // si hay fondo animado, render espera a que el cuadro esté cargado antes de la foto
