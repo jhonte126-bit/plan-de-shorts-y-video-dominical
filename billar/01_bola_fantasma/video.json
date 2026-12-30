@@ -14,22 +14,22 @@
  "retro": false,
  "imagenes": {},
  "correcciones": {},
- "tempo": 1.12,
+ "tempo": 1.04,
  "lineas": [
   "Para meter esta bola, apúntale a una bola que no existe.",
   "Casi todos apuntan al centro de la bola de color. La blanca le pega de lleno, y la bola se va derecho. Falla.",
   "El truco se llama la bola fantasma. Traza una línea desde la tronera hasta el centro de la bola.",
   "Ahora imagina otra bola, pegada justo detrás, sobre esa misma línea.",
-  "Apunta el centro de la blanca al centro del fantasma. Cuando la blanca llega ahí, la bola solo puede salir hacia la tronera.",
-  "Pruébalo suave, y con la bola cerca. ¿Qué tiro te cuesta más a ti?"
+  "Lleva la blanca hasta el centro del fantasma. Cuando la blanca llega ahí, la bola solo puede salir hacia la tronera.",
+  "Pruébalo suave, y con la bola cerca. ¿Qué tiro te cuesta más a ti? Síguenos, y aprende más trucos como este."
  ],
  "pausas": {
-  "entre_lineas": 0.17,
-  "dentro": 0.12,
+  "entre_lineas": 0.26,
+  "dentro": 0.18,
   "inicio": 0.04
  },
  "titulo": "La bola fantasma: el truco para meter más bolas 🎱",
- "descripcion": "Si apuntas al centro de la bola de color, fallas casi todos los tiros con ángulo. El truco de la bola fantasma: 1) traza una línea de la tronera al centro de la bola, 2) imagina otra bola pegada detrás, sobre esa línea, 3) manda la blanca justo a ese lugar. Empieza con la bola cerca de la tronera: el roce puede desviarla un poquito y eso se aprende practicando. ¿Qué tiro te cuesta más a ti?\n\nBILLARES MARIELA · Trucos de billar #1\nAnimación 3D propia, voz hecha con IA.\n\n#billar #pool #bola8",
+ "descripcion": "Si apuntas al centro de la bola de color, fallas casi todos los tiros con ángulo. El truco de la bola fantasma: 1) traza una línea de la tronera al centro de la bola, 2) imagina otra bola pegada detrás, sobre esa línea, 3) lleva la blanca justo a ese lugar. Empieza con la bola cerca de la tronera: el roce puede desviarla un poquito y eso se aprende practicando. ¿Qué tiro te cuesta más a ti? Cuéntamelo en los comentarios.\n\nSigue a BILLARES MARIELA para aprender más trucos como este.\n\nBILLARES MARIELA · Trucos de billar #1\nAnimación 3D propia, voz hecha con IA.\n\n#billar #pool #bola8",
  "comentario_fijado": "El próximo truco es el tiro de banda 🎱 ¿Qué otro tiro quieres entender mejor?",
  "resumen": "Bola fantasma: apuntar el centro de la blanca al centro de una bola imaginaria pegada detrás de la bola objetivo, sobre la línea de la tronera",
  "fuentes": [
@@ -79,15 +79,16 @@
   ],
   "secuencia": {
    "carpeta": "img/hook_seq",
-   "n": 87,
+   "n": 93,
    "brillo": 1.08
-  }
+  },
+  "promesa_y": 1200
  },
  "cierre": {
   "pregunta": "¿QUÉ TIRO<br><b>TE CUESTA?</b>",
-  "respuesta": "Te leo en los comentarios",
-  "tam": 112,
-  "motivo": "Próximo: el tiro de banda 🎱",
+  "respuesta": "Cuéntame en comentarios",
+  "tam": 104,
+  "motivo": "SÍGUENOS · más trucos 🎱",
   "bucle": true,
   "sonidos": [
    [
@@ -99,14 +100,20 @@
     0.42,
     "globo",
     0.25
+   ],
+   [
+    3.2,
+    "campanitas",
+    0.4
    ]
   ],
   "secuencia": {
    "carpeta": "img/cierre_seq",
-   "n": 114,
+   "n": 181,
    "brillo": 1.08
   },
-  "y": 846
+  "y": 632,
+  "motivo_t": 3.2
  },
  "secretos": [
   {
@@ -127,31 +134,32 @@
      0.25
     ],
     [
-     2.13,
+     2.68,
      "taco",
      1
     ],
     [
-     2.66,
+     3.21,
      "choque",
      1
     ],
     [
-     3.09,
+     3.64,
      "banda",
      0.9
     ],
     [
-     4.54,
+     5.34,
      "niega",
      0.7
     ]
    ],
    "secuencia": {
     "carpeta": "img/error_seq",
-    "n": 152,
+    "n": 179,
     "brillo": 1.08,
-    "accion": "abajo"
+    "accion": "abajo",
+    "sub_y": 614
    }
   },
   {
@@ -172,26 +180,27 @@
      0.45
     ],
     [
-     2.62,
+     3.05,
      "globo",
      0.3
     ],
     [
-     2.75,
+     3.2,
      "aire",
      0.35
     ],
     [
-     3.66,
+     4.1,
      "idea",
      0.35
     ]
    ],
    "secuencia": {
     "carpeta": "img/linea_seq",
-    "n": 140,
+    "n": 152,
     "brillo": 1.08,
-    "accion": "abajo"
+    "accion": "abajo",
+    "sub_y": 614
    }
   },
   {
@@ -202,26 +211,27 @@
    "vis": [],
    "sonidos": [
     [
-     0.5,
+     1.0,
      "aire",
      0.35
     ],
     [
-     1.1,
+     1.6,
      "choque",
      0.5
     ],
     [
-     3.0,
+     3.6,
      "globo",
      0.3
     ]
    ],
    "secuencia": {
     "carpeta": "img/fantasma_seq",
-    "n": 109,
+    "n": 128,
     "brillo": 1.08,
-    "accion": "abajo"
+    "accion": "abajo",
+    "sub_y": 614
    }
   },
   {
@@ -247,31 +257,32 @@
      0.3
     ],
     [
-     2.86,
+     2.8,
      "taco",
      1
     ],
     [
-     3.4,
+     3.34,
      "choque",
      1
     ],
     [
-     5.15,
+     5.1,
      "tronera",
      1
     ],
     [
-     5.2,
+     5.15,
      "campanitas",
      0.5
     ]
    ],
    "secuencia": {
     "carpeta": "img/tiro_seq",
-    "n": 176,
+    "n": 182,
     "brillo": 1.08,
-    "accion": "abajo"
+    "accion": "abajo",
+    "sub_y": 614
    }
   }
  ]

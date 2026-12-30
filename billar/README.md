@@ -10,7 +10,11 @@ Usa las mismas piezas de `../pipeline/`:
 4. `node pipeline/render.js billar/NN_nombre --check` y luego `--partes 3`
 5. `python3 pipeline/sfx.py …` (sonidos propios de billar: taco, choque, banda, tronera) y `bash pipeline/mezcla.sh …`
 
-Reglas de la casa: las bolas llevan su número (la blanca no); la física del tiro debe ser correcta; todo en español.
+Reglas de la casa (pedidas por el dueño del canal):
+- Las bolas llevan su número (la blanca no) y se ve la **mesa completa** con sus seis troneras; se acerca la cámara solo para explicar el detalle.
+- Voz **suave** y sin prisa: velocidad 0.93 al generarla, `tempo` 1.04 y brillo rebajado en `voz.wav`.
+- Al final se invita a **seguir** la página y a **comentar** con una pregunta de verdad (nunca "comenta SÍ" ni "síguenos para ver la parte 2").
+- La física del tiro debe ser correcta; todo en español. Subtítulos arriba, debajo del título (`sub_y`), para no tapar la mesa.
 
 ## Qué está funcionando (medido el 30 dic 2026)
 | Reel (Facebook) | Vistas | Dura | Tema |

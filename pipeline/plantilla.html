@@ -278,14 +278,14 @@ function render(t){
   const hs=1+0.03*(1-easeOut(lt/0.5));const hot=(V.gancho.resaltar||[]).map(x=>x.toLowerCase());
   let txt=esc(V.gancho.texto_pantalla.toUpperCase());hot.forEach(k=>{const K=esc(k.toUpperCase());txt=txt.split(K).join(`<span style="color:${AMARILLO}">${K}</span>`);});
   g+=bloque(UNO?466:450,540,920,`<span class="t o" style="--sw:16px;font-size:${FIT.hook}px;font-weight:900;line-height:1.06;transform:scale(${hs.toFixed(3)})">${txt}</span>`);
-  if(lt>=PROMESA_T){const a=easeSoft((lt-PROMESA_T)/0.4);g+=pildora(UNO?1186:990,CX_LOW,800,esc(V.gancho.promesa||'EL ÚLTIMO ES EL MEJOR 👀'),AMARILLO,'#111',50,`rotate(-3deg) scale(${a.toFixed(3)})`,clamp(a).toFixed(2));}
+  if(lt>=PROMESA_T){const a=easeSoft((lt-PROMESA_T)/0.4);g+=pildora(V.gancho.promesa_y||(UNO?1186:990),CX_LOW,800,esc(V.gancho.promesa||'EL ÚLTIMO ES EL MEJOR 👀'),AMARILLO,'#111',50,`rotate(-3deg) scale(${a.toFixed(3)})`,clamp(a).toFixed(2));}
  } else if(sc.k==='outro'){
   const a1=easeBack(lt/0.45),a2=easeSoft((lt-0.35)/0.4),a3=easeSoft((lt-0.7)/0.45);const pulse=1+Math.max(0,Math.sin((lt-1.1)*Math.PI*2.2))*0.05;
   g+=bloque(400,540,960,`<span class="t o" style="font-size:${CI.tam||108}px;font-weight:900;line-height:1.05;transform:scale(${a1.toFixed(3)})">${CI.pregunta?CI.pregunta.replace('<b>',`<span style="color:${AMARILLO}">`).replace('</b>','</span>'):`¿CUÁL NO<br><span style="color:${AMARILLO}">SABÍAS?</span>`}</span>`);
   g+=pildora(CI.y||(UNO?1096:990),CX_LOW,800,CI.respuesta?esc(CI.respuesta):`Comenta ${Array.from({length:NS-1},(_,i)=>i+1).join(', ')} o ${NS} 👇`,'#fff','#111',52,`scale(${a2.toFixed(3)})`,clamp(a2).toFixed(2));
   if(!UNO)g+=pildora(1120,CX_LOW,800,'SÍGUEME','#e53935','#fff',62,`scale(${(a3*pulse).toFixed(3)})`,clamp(a3).toFixed(2));
   // motivo para seguir el canal, debajo del botón
-  if(CI.motivo){const a4=easeSoft((lt-1.0)/0.4);g+=pildora(CI.y?CI.y+102:UNO?1210:1236,CX_LOW,800,esc(CI.motivo),UNO?'#e53935':'rgba(7,10,20,.82)','#fff',UNO?46:34,`scale(${a4.toFixed(3)})`,clamp(a4).toFixed(2));}
+  if(CI.motivo){const a4=easeSoft((lt-(CI.motivo_t||1.0))/0.4);g+=pildora(CI.y?CI.y+102:UNO?1210:1236,CX_LOW,800,esc(CI.motivo),UNO?'#e53935':'rgba(7,10,20,.82)','#fff',UNO?46:34,`scale(${a4.toFixed(3)})`,clamp(a4).toFixed(2));}
  } else {
   // número gigante que cae de golpe al empezar el secreto y luego se va
   if(!UNO&&lt<0.8){const sIn=easeOut(lt/0.2);const sc2=lt<0.2?lerp(2.6,1,sIn):1+0.3*easeOut((lt-0.5)/0.3);const op=lt<0.5?clamp(lt/0.08):1-clamp((lt-0.5)/0.3);

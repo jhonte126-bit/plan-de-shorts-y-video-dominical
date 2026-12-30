@@ -6,27 +6,37 @@ import {baja,T,cl,sm,mix,V,tr,rebote,pulso,s,cam,mat,luz,caja,cil,grupo,lienzo,f
 const PI=Math.PI,RB=.5,U=V(-.577,0,-.817).normalize(),O=V(-.9,RB,-2),P=O.clone().addScaledVector(U,3.9),G=O.clone().addScaledVector(U,-1);
 const D=V(-.1,0,-.995).normalize(),B=G.clone().addScaledVector(D,-4.2),DM=O.clone().sub(B).setY(0).normalize();
 const XB=P.x+.12,ZB=P.z+.12;                                  // borde de las bandas (nariz del caucho)
-// --- mesa: paño, bandas, madera, tronera ---
-function mesa(dy=165){
- baja(dy);s.background=lienzo(540,960,g=>{g.fillStyle='#120b09';g.fillRect(0,0,540,960);for(const [x,y,q,k] of [[70,60,70,'255,150,60'],[230,25,50,'60,150,255'],[400,90,85,'255,120,50'],[500,20,55,'255,200,110'],[150,150,38,'255,90,70']]){const d=g.createRadialGradient(x,y,q*.55,x,y,q);d.addColorStop(0,`rgba(${k},.20)`);d.addColorStop(1,`rgba(${k},0)`);g.fillStyle=d;g.fillRect(0,0,540,960);}});s.environmentIntensity=.3;
+// --- mesa completa 2:1 con seis troneras (la acción pasa en la esquina de arriba a la izquierda) ---
+const AW=8.4,AL2=16.8,X1=XB+AW,Z1=ZB+AL2,CX=XB+AW/2,CZ=ZB+AL2/2;
+function mesa(){
+ s.background=lienzo(540,960,g=>{g.fillStyle='#120b09';g.fillRect(0,0,540,960);for(const [x,y,q,k] of [[70,60,70,'255,150,60'],[230,25,50,'60,150,255'],[400,90,85,'255,120,50'],[500,20,55,'255,200,110'],[150,150,38,'255,90,70']]){const d=g.createRadialGradient(x,y,q*.55,x,y,q);d.addColorStop(0,`rgba(${k},.20)`);d.addColorStop(1,`rgba(${k},0)`);g.fillStyle=d;g.fillRect(0,0,540,960);}const d=g.createRadialGradient(270,640,120,270,640,520);d.addColorStop(0,'#4a2a1a');d.addColorStop(1,'rgba(18,11,9,0)');g.fillStyle=d;g.fillRect(0,0,540,960);});s.environmentIntensity=.3;
  const tx=lienzo(1024,1024,g=>{g.fillStyle='#0c7a4c';g.fillRect(0,0,1024,1024);for(let i=0;i<26000;i++){const a=(i*7919)%1024,b=(i*104729)%1021;g.fillStyle=i%2?'rgba(255,255,255,.035)':'rgba(0,0,0,.05)';g.fillRect(a,b,2,2);}});
- tx.wrapS=tx.wrapT=T.RepeatWrapping;tx.repeat.set(5,5);
- const pa=new T.Mesh(new T.PlaneGeometry(40,40),new T.MeshStandardMaterial({map:tx,roughness:.95}));pa.rotation.x=-PI/2;pa.position.set(XB+19.4,0,ZB+19.4);pa.receiveShadow=true;s.add(pa);
- const ca=mat('#0a6b42',{roughness:.9}),ma=mat('#5b2a14',{roughness:.32,metalness:.05}),osc=mat('#2a1209',{roughness:.4});
- // banda con la punta cortada en diagonal hacia la tronera
- const banda=(L)=>{const f=new T.Shape();f.moveTo(1.0,0);f.lineTo(L,0);f.lineTo(L,-1);f.lineTo(.25,-1);f.closePath();const m=new T.Mesh(new T.ExtrudeGeometry(f,{depth:.55,bevelEnabled:true,bevelSize:.05,bevelThickness:.06,bevelSegments:2}),ca);m.rotation.x=-PI/2;m.castShadow=m.receiveShadow=true;return m;};
- const a=banda(40);a.position.set(XB,.05,ZB);a.scale.y=-1;a.material=ca;const g1=grupo(a);s.add(g1);a.rotation.x=PI/2;a.scale.y=1;a.position.y=.62;
- const b=a.clone();b.position.set(0,0,0);const g2=grupo(b);b.rotation.set(PI/2,0,0);g2.position.set(XB,.62,ZB);g2.rotation.y=-PI/2;g2.scale.z=-1;b.material=mat('#0a6b42',{roughness:.9,side:2});s.add(g2);
- a.scale.y=1;
- s.add(caja(42,.95,1.5,ma,XB+20.9,.28,ZB-1.72,.12),caja(1.5,.95,42,ma,XB-1.72,.28,ZB+20.9,.12));
- for(let i=1;i<6;i++){const k=mat('#f5efe0',{roughness:.3});const c1=cil(.13,.13,.03,k,XB+i*3.4,.76,ZB-1.75,4),c2=cil(.13,.13,.03,k,XB-1.75,.76,ZB+i*3.4,4);s.add(c1,c2);}
- // tronera: hueco negro + aro de cuero
- const h=new T.Mesh(new T.CircleGeometry(.93,48),new T.MeshBasicMaterial({color:'#020202'}));h.rotation.x=-PI/2;h.position.set(P.x-.12,.012,P.z-.12);s.add(h);
- const cu=new T.Mesh(new T.TorusGeometry(1.06,.2,14,48,PI*1.18),mat('#17100d',{roughness:.45}));cu.rotation.x=-PI/2;cu.rotation.z=PI*.16+PI/2-PI*.41;cu.position.set(P.x-.12,.62,P.z-.12);cu.castShadow=true;s.add(cu);
- const fo=new T.Mesh(new T.CylinderGeometry(1.0,.93,.62,48,1,true),new T.MeshStandardMaterial({color:'#0b0706',side:1,roughness:.9}));fo.position.set(P.x-.12,.31,P.z-.12);s.add(fo);
- const es=caja(2.3,.8,2.3,ma,P.x-1.45,.28,P.z-1.45,.5);s.add(es,caja(3.4,.9,1.1,ma,P.x-.4,.26,P.z-1.9,.2),caja(1.1,.9,3.4,ma,P.x-1.9,.26,P.z-.4,.2));
- const ma2=placa(5.2,1.5,1024,(g,c)=>{g.fillStyle='rgba(3,48,29,.62)';g.textAlign='center';g.font='900 150px Inter';g.fillText('BILLARES',512,140);g.fillText('MARIELA',512,280);});ma2.rotation.x=-PI/2;ma2.position.set(1.95,.015,-1.0);ma2.scale.setScalar(.56);s.add(ma2);
- const f=foco('#fff0d2',430,-1.5,15,1.5,-1.2,0,-1);f.angle=.62;f.penumbra=.85;s.add(new T.HemisphereLight('#cfe4ff','#1a120c',.45));punto('#ff9a4a',30,-9,5,-9,20);punto('#4aa8ff',26,8,6,3,20);
+ tx.wrapS=tx.wrapT=T.RepeatWrapping;tx.repeat.set(1.4,2.6);
+ const pa=new T.Mesh(new T.PlaneGeometry(AW+2,AL2+2),new T.MeshStandardMaterial({map:tx,roughness:.95}));pa.rotation.x=-PI/2;pa.position.set(CX,0,CZ);pa.receiveShadow=true;s.add(pa);
+ const ca=mat('#0a6b42',{roughness:.9}),ma=mat('#6a3218',{roughness:.32,metalness:.05}),ne=new T.MeshBasicMaterial({color:'#020202'}),cu=mat('#17100d',{roughness:.45});
+ // bandas: cuatro puntos en el plano de la mesa (x,z), con las puntas cortadas hacia cada tronera
+ const banda=(q)=>{const f=new T.Shape();q.forEach(([x,z],i)=>i?f.lineTo(x,-z):f.moveTo(x,-z));f.closePath();const m=new T.Mesh(new T.ExtrudeGeometry(f,{depth:.55,bevelEnabled:true,bevelSize:.04,bevelThickness:.05,bevelSegments:2}),ca);m.rotation.x=-PI/2;m.castShadow=m.receiveShadow=true;s.add(m);};
+ for(const [z,k] of [[ZB,-1],[Z1,1]])banda([[XB+1,z],[X1-1,z],[X1-.25,z+k],[XB+.25,z+k]]);
+ for(const [x,k] of [[XB,-1],[X1,1]]){banda([[x,ZB+1],[x,CZ-.85],[x+k,CZ-.6],[x+k,ZB+.25]]);banda([[x,Z1-1],[x,CZ+.85],[x+k,CZ+.6],[x+k,Z1-.25]]);}
+ // marco de madera, faldón y rombos
+ for(const [z,k] of [[ZB,-1],[Z1,1]])s.add(caja(AW-1.0,.95,1.5,ma,CX,.28,z+k*1.72,.12));
+ for(const [x,k] of [[XB,-1],[X1,1]])s.add(caja(1.5,.95,AL2-1.0,ma,x+k*1.72,.28,CZ,.12));
+ s.add(caja(AW+4.2,1.6,AL2+4.2,mat('#2f150a',{roughness:.5}),CX,-1.0,CZ,.5));
+ const k=mat('#f5efe0',{roughness:.3});for(const f of [.25,.5,.75])for(const z of [ZB-1.75,Z1+1.75])s.add(cil(.12,.12,.03,k,XB+AW*f,.76,z,4));
+ for(const f of [.125,.25,.375,.625,.75,.875])for(const x of [XB-1.95,X1+1.95])s.add(cil(.12,.12,.03,k,x,.76,ZB+AL2*f,4));
+ // troneras de esquina: se arma una y se refleja
+ for(const [cx,sx] of [[XB-.12,1],[X1+.12,-1]])for(const [cz,sz] of [[ZB-.12,1],[Z1+.12,-1]]){const g=grupo();
+  const d=new T.Mesh(new T.CircleGeometry(.95,48),ne);d.rotation.x=-PI/2;d.position.set(-.12,.012,-.12);
+  const ar=new T.Mesh(new T.TorusGeometry(1.06,.2,14,48,PI*1.18),cu);ar.rotation.x=-PI/2;ar.rotation.z=PI*.25;ar.position.set(-.12,.68,-.12);ar.castShadow=true;ar.rotation.z=PI*.75-PI*.59;
+  const fo=new T.Mesh(new T.CylinderGeometry(1.02,.95,.66,48,1,true),new T.MeshStandardMaterial({color:'#0b0706',side:2,roughness:.9}));fo.position.set(-.12,.33,-.12);
+  g.add(d,ar,fo);g.position.set(cx,0,cz);g.scale.set(sx,1,sz);s.add(g);
+  // cuña de madera redonda detrás del aro
+  const f=new T.Shape();f.moveTo(-2.35,0);f.absarc(-1.45,1.45,.9,PI,PI/2,true);f.lineTo(1.4,2.35);f.lineTo(1.4,.85);f.lineTo(.5,.85);f.absarc(-.12,.12,1.0,PI*.24,PI*1.26,false);f.lineTo(-.85,-1.4);f.lineTo(-2.35,-1.4);f.closePath();
+  const w=new T.Mesh(new T.ExtrudeGeometry(f,{depth:.9,bevelEnabled:true,bevelSize:.04,bevelThickness:.05,bevelSegments:2}),ma);w.rotation.x=-PI/2;w.position.y=-.2;w.castShadow=w.receiveShadow=true;g.add(w);}
+ // troneras del medio
+ for(const [x,k2] of [[XB,-1],[X1,1]]){const d=new T.Mesh(new T.CylinderGeometry(.74,.74,.03,40),ne);d.position.set(x+k2*.8,.765,CZ);const ar=new T.Mesh(new T.TorusGeometry(.8,.15,12,40,PI),cu);ar.rotation.set(-PI/2,0,k2>0?-PI/2:PI/2);ar.position.set(x+k2*.8,.77,CZ);s.add(d,ar);}
+ const ma2=placa(5.2,1.5,1024,(g,c)=>{g.fillStyle='rgba(3,48,29,.62)';g.textAlign='center';g.font='900 150px Inter';g.fillText('BILLARES',512,140);g.fillText('MARIELA',512,280);});ma2.rotation.x=-PI/2;ma2.position.set(CX,.015,ZB+AL2*.735);ma2.scale.setScalar(1.0);s.add(ma2);
+ const f=foco('#fff0d2',1500,CX-1,24,CZ+2,CX,0,CZ);f.angle=.5;f.penumbra=.8;s.add(new T.HemisphereLight('#cfe4ff','#1a120c',.5));punto('#ff9a4a',40,-9,5,-7,22);punto('#4aa8ff',34,11,6,6,22);
 }
 // --- bolas ---
 function bolaN(col,num,raya=0){const m=new T.MeshPhysicalMaterial({map:lienzo(1024,512,g=>{g.fillStyle=raya?'#fffaf0':col;g.fillRect(0,0,1024,512);if(raya){g.fillStyle=col;g.fillRect(0,130,1024,252);}if(num)for(const x of [0,256,512,768,1024]){g.fillStyle='#fffaf0';g.beginPath();g.arc(x,256,100,0,7);g.fill();g.fillStyle='#111';g.font='900 150px Inter';g.textAlign='center';g.textBaseline='middle';g.fillText(num,x,267);}else for(const [x,y] of [[128,256],[384,256],[640,256],[896,256]]){g.fillStyle='#d92f2f';g.beginPath();g.arc(x,y,20,0,7);g.fill();}}),roughness:.12,clearcoat:1,clearcoatRoughness:.05});
@@ -49,7 +59,7 @@ function trazo(a,b,c,w=.1,rayas=0){const L=a.distanceTo(b),d=b.clone().sub(a).no
 function punta(c,q=.13){const g=grupo(),z=new T.Mesh(new T.CircleGeometry(q*1.4,32),enc('#04120c',.6)),k=new T.Mesh(new T.CircleGeometry(q,32),enc(c));z.renderOrder=22;k.renderOrder=23;g.add(z,k);g.rotation.x=-PI/2;s.add(g);return (p,e)=>{g.visible=e>.01;g.position.copy(p);g.scale.setScalar(Math.max(.001,e));};}
 function aro(c){const k=new T.Mesh(new T.RingGeometry(1.0,1.17,64),enc(c));k.rotation.x=-PI/2;k.position.set(P.x-.12,.64,P.z-.12);k.renderOrder=19;s.add(k);return (o,e=1)=>{k.visible=o>.01;k.material.opacity=o;k.scale.setScalar(e);};}
 // --- taco: la punta queda a "hueco" de la blanca; golpea en t0 ---
-function taco(){const g=grupo(),l=24,pal=cil(.12,.2,l*.6,mat('#e9c48a',{roughness:.3})),cul=cil(.2,.27,l*.4,mat('#3a1010',{roughness:.25})),vi=cil(.12,.12,.3,mat('#f8f4ea')),su=cil(.115,.12,.12,mat('#2a6fd6',{roughness:.9}));
+function taco(){const g=grupo(),l=15,pal=cil(.12,.2,l*.6,mat('#e9c48a',{roughness:.3})),cul=cil(.2,.27,l*.4,mat('#3a1010',{roughness:.25})),vi=cil(.12,.12,.3,mat('#f8f4ea')),su=cil(.115,.12,.12,mat('#2a6fd6',{roughness:.9}));
  pal.position.y=-.42-l*.3;vi.position.y=-.27;su.position.y=-.06;cul.position.y=-.42-l*.8;const e=grupo(su,vi,pal,cul);s.add(g);g.add(e);
  return (p,dir,hueco,o=1)=>{g.visible=o>0;const c=dir.clone();c.y=-.075;c.normalize();e.quaternion.setFromUnitVectors(V(0,1,0),c);g.position.copy(p).addScaledVector(c,-(RB+hueco));};}
 const hueco=(t,t0)=>{const d=t-t0;if(d<-.75)return .22+.16*Math.sin(t*5.2);if(d<-.16)return mix(.22+.16*Math.sin((t0-.75)*5.2),1.5,sm((d+.75)/.59));if(d<0)return mix(1.5,0,Math.pow((d+.16)/.16,1.6));if(d<.12)return -.55*sm(d/.12)*0+mix(0,-.0,1);return mix(0,2.6,sm((d-.12)/.6));};
@@ -60,36 +70,36 @@ function tiro(W,C3,F,t,t0,v,lento=1){const a=1.1,tc=t0+(v-Math.sqrt(v*v-2*a*4.2)
  W.position.copy(B).addScaledVector(D,x).addScaledVector(tg,y);W.rueda([[D,x],[tg,y]]);
  const z=rec(vc*ct,1.0,q);C3.position.copy(O).addScaledVector(U,Math.min(z,4.15));C3.rueda([[U,z]]);const cae=cl((z-3.55)/1.3);C3.position.y=RB-2.2*cae*cae;C3.visible=cae<1;
  return {tc,cae,tp:tc+3.9/(vc*ct*.96)/lento};}
-const camara=(k)=>{const [x,y,z,a,b,c]=k;mira(x,y,z,a,b,c);};
-const LEJ=[-1.0,20.6,12.4,-1.0,0,-.75],CER=[-1.0,15.6,9.6,-.95,0,-1.75],me=(A,B2,k)=>A.map((v,i)=>mix(v,B2[i],k));
+const camara=(k)=>{const [x,y,z,a,b,c,dy]=k;baja(dy);mira(x,y,z,a,b,c);};      // el último número baja la imagen en píxeles
+const LEJ=[CX,37.3,CZ+23.5,CX,0,CZ,318],CER=[-1.0,15.6,9.6,-.95,0,-1.75,300],me=(A,B2,k)=>A.map((v,i)=>mix(v,B2[i],k));
 // otras bolas numeradas sobre la mesa, lejos del recorrido del tiro
-function resto(){for(const [col,n,ra,x,z,gi] of [['#f2b705','1',0,-2.05,2.0,.25],['#15151a','8',0,2.1,1.7,-.2],['#f2b705','9',1,2.25,4.6,.3],['#f26a1b','5',0,1.95,-4.0,-.15]]){const k=bolaN(col,n,ra);k.position.set(x,RB,z);k.rueda([]);k.quaternion.premultiply(new T.Quaternion().setFromAxisAngle(V(0,1,0),gi));}}
+function resto(){for(const [col,n,ra,x,z,gi] of [['#f2b705','1',0,-2.05,2.0,.25],['#15151a','8',0,2.1,1.7,-.2],['#f2b705','9',1,2.25,4.6,.3],['#f26a1b','5',0,1.95,-3.7,-.15],['#1f4fc4','2',0,-1.75,6.9,.2],['#6b2fa8','4',0,4.3,7.6,-.25],['#d61f26','11',1,3.9,.4,.15],['#1f4fc4','10',1,-1.5,10.3,-.2]]){const k=bolaN(col,n,ra);k.position.set(x,RB,z);k.rueda([]);k.quaternion.premultiply(new T.Quaternion().setFromAxisAngle(V(0,1,0),gi));}}
 // aro alrededor del número de la bola 3: señala el centro sin taparlo
 function marca(c2){const g=grupo();for(const [a,b,c3,r2] of [[.30,.47,'#04120c',22],[.335,.435,c2,23]]){const k=new T.Mesh(new T.RingGeometry(a,b,48),enc(c3,c3===c2?1:.6));k.renderOrder=r2;g.add(k);}s.add(g);return (p,e)=>{g.visible=e>.01;const n=cam.position.clone().sub(p).normalize();g.position.copy(p).addScaledVector(n,RB);g.lookAt(cam.position);g.scale.setScalar(Math.max(.001,e));};}
 const O1=O.clone().addScaledVector(U,.44);            // la línea amarilla llega hasta el aro
 const E={
-hook(){mesa(280);resto();const W=bolaN('#fbf6e9'),C3=bolaN('#d61f26','3'),F=fantasma(),K=taco(),L=trazo(B,G,'#ffffff',.09,.42),A=aro('#ffd54f');const t0=.92,v=8.6;const i=tiro(W,C3,F,0,t0,v,.8);chispa(i.tc,O.clone().add(G).multiplyScalar(.5),'#ffe58a',16,.45);confeti(i.tp,P.clone().setY(1),60,undefined,.7);
- return t=>{camara(me(LEJ,CER,.18*sm(t/2.8)));const e=tiro(W,C3,F,t,t0,v,.8);F.pon(G,1-tr(t,e.tc-.1,e.tc+.02),t+.3);K(B,D,hueco(t,t0),1);L(1,1-tr(t,t0,t0+.25),t);A(pulso(t-e.tp,.05,.2,.5),1+.25*cl((t-e.tp)*2));chispas(t);};},
-error(){mesa();resto();const W=bolaN('#fbf6e9'),C3=bolaN('#d61f26','3'),K=taco(),L=trazo(B,O.clone().addScaledVector(DM,-.44),'#ff4d4d',.1),d=marca('#ff4d4d'),t0=2.13,v=8.4,a=1.1,L1=B.distanceTo(O)-1;
+hook(){mesa();resto();const W=bolaN('#fbf6e9'),C3=bolaN('#d61f26','3'),F=fantasma(),K=taco(),L=trazo(B,G,'#ffffff',.09,.42),A=aro('#ffd54f');const t0=.92,v=8.6;const i=tiro(W,C3,F,0,t0,v,.8);chispa(i.tc,O.clone().add(G).multiplyScalar(.5),'#ffe58a',16,.45);confeti(i.tp,P.clone().setY(1),60,undefined,.7);
+ return t=>{camara(me(LEJ,CER,.05*sm(t/2.8)));const e=tiro(W,C3,F,t,t0,v,.8);F.pon(G,1-tr(t,e.tc-.1,e.tc+.02),t+.3);K(B,D,hueco(t,t0),1);L(1,1-tr(t,t0,t0+.25),t);A(pulso(t-e.tp,.05,.2,.5),1+.25*cl((t-e.tp)*2));chispas(t);};},
+error(){mesa();resto();const W=bolaN('#fbf6e9'),C3=bolaN('#d61f26','3'),K=taco(),L=trazo(B,O.clone().addScaledVector(DM,-.44),'#ff4d4d',.1),d=marca('#ff4d4d'),t0=2.68,v=8.4,a=1.1,L1=B.distanceTo(O)-1;
  const tc=t0+(v-Math.sqrt(v*v-2*a*L1))/a,zc=(O.z-(ZB+RB))/-DM.z,REB=V(DM.x,0,-DM.z);chispa(tc,O.clone().addScaledVector(DM,-.5),'#ffd0d0',16,.45);
- const X=placa(2.3,2.3,512,g=>{g.lineCap='round';for(const [c,w] of [['#1a0404',120],['#ff3b3b',84]]){g.strokeStyle=c;g.lineWidth=w;g.beginPath();g.moveTo(110,110);g.lineTo(402,402);g.moveTo(402,110);g.lineTo(110,402);g.stroke();}},{brilla:1});X.material.depthTest=false;X.renderOrder=40;s.add(X);
- return t=>{camara(me(LEJ,CER,.12*sm(t/5)));const x=t<t0?0:Math.min(L1,rec(v,a,t-t0)),q=Math.max(0,t-tc),y=rec(1.5,1.6,q);W.position.copy(B).addScaledVector(DM,x+y);W.rueda([[DM,x+y]]);
+ const X=placa(2.9,2.9,512,g=>{g.lineCap='round';for(const [c,w] of [['#1a0404',120],['#ff3b3b',84]]){g.strokeStyle=c;g.lineWidth=w;g.beginPath();g.moveTo(110,110);g.lineTo(402,402);g.moveTo(402,110);g.lineTo(110,402);g.stroke();}},{brilla:1});X.material.depthTest=false;X.renderOrder=40;s.add(X);
+ return t=>{camara(me(LEJ,CER,.05*sm(t/5.5)));const x=t<t0?0:Math.min(L1,rec(v,a,t-t0)),q=Math.max(0,t-tc),y=rec(1.5,1.6,q);W.position.copy(B).addScaledVector(DM,x+y);W.rueda([[DM,x+y]]);
   const z=rec(6.6,2.6,q),z1=Math.min(z,zc),z2=Math.max(0,z-zc)*.62;C3.position.copy(O).addScaledVector(DM,z1).addScaledVector(REB,z2);C3.rueda([[DM,z1],[REB,z2]]);
   K(B,DM,hueco(t,t0));const o=1-tr(t,t0,t0+.3);L(tr(t,.45,1.15),o);d(O.clone().setY(RB),o*rebote((t-1.0)/.5));
-  const k=rebote((t-4.5)/.45);X.visible=t>4.5;X.position.set(P.x+.35,1.4,P.z+.5);X.lookAt(cam.position);X.scale.setScalar(Math.max(.001,k));};},
+  const k=rebote((t-5.32)/.45);X.visible=t>5.32;X.position.set(P.x+.35,1.4,P.z+.5);X.lookAt(cam.position);X.scale.setScalar(Math.max(.001,k));};},
 linea(){mesa();resto();const W=bolaN('#fbf6e9'),C3=bolaN('#d61f26','3'),F=fantasma(),L=trazo(P.clone().setY(RB),O1,'#ffd54f',.12),d=marca('#ffd54f'),d2=punta('#ffd54f',.16),A=aro('#ffd54f');W.position.copy(B);W.rueda([]);C3.position.copy(O);C3.rueda([]);
- return t=>{camara(me(LEJ,CER,.35+.45*sm((t-1.4)/2.4)));const a=rebote((t-.5)/.5)*(1-tr(t,1.75,2.1));const p=G.clone();p.y=RB+.22*Math.sin(t*4)*a+.25*a;F.pon(p,cl(a),t);F.scale.setScalar(.6+.4*cl(a));
-  A(tr(t,2.5,2.75)*(.75+.25*Math.sin(t*9)),1+.18*(1-tr(t,2.5,2.9)));d2(P.clone().setY(RB),rebote((t-2.62)/.4));L(tr(t,2.72,3.75));d(O,rebote((t-3.66)/.45)*(1+.12*Math.sin(t*8)));};},
+ return t=>{camara(me(LEJ,CER,.8*sm((t-.6)/2.2)));const a=rebote((t-.5)/.5)*(1-tr(t,1.75,2.1));const p=G.clone();p.y=RB+.22*Math.sin(t*4)*a+.25*a;F.pon(p,cl(a),t);F.scale.setScalar(.6+.4*cl(a));
+  A(tr(t,2.9,3.15)*(.75+.25*Math.sin(t*9)),1+.18*(1-tr(t,2.9,3.3)));d2(P.clone().setY(RB),rebote((t-3.05)/.4));L(tr(t,3.2,4.2));d(O,rebote((t-4.1)/.45)*(1+.12*Math.sin(t*8)));};},
 fantasma(){mesa();resto();const W=bolaN('#fbf6e9'),C3=bolaN('#d61f26','3'),F=fantasma(),L=trazo(P.clone().setY(RB),O1,'#ffd54f',.12),L2=trazo(O.clone().addScaledVector(U,-.44),G.clone().addScaledVector(U,-1.1),'#ffd54f',.12,.3),d=marca('#ffd54f'),d2=punta('#38e1ff',.15);W.position.copy(B);W.rueda([]);C3.position.copy(O);C3.rueda([]);chispa(1.12,O.clone().add(G).multiplyScalar(.5),'#bff0ff',14,.4,{soloChispas:1});
- const M=[-.75,12.4,8.2,-.72,0,-1.35];
- return t=>{camara(me(me(LEJ,CER,.8),M,sm(t/1.6)));const a=sm((t-.5)/.6),b=rebote((t-1.0)/.5);const p=G.clone().addScaledVector(U,-1.5*(1-a));p.y=RB+2.2*(1-a);F.pon(p,cl((t-.45)/.25),t,1-tr(t,2.1,2.4));F.scale.setScalar(t>1.0&&t<1.5?1+.1*Math.sin((t-1)*PI/.5):1);
-  L(1,1);d(O,1);L2(tr(t,2.3,3.0),1,0);d2(G,rebote((t-3.0)/.4));};},
+ const M=[-.75,12.4,8.2,-.72,0,-1.35,330];
+ return t=>{camara(me(me(LEJ,CER,.8),M,sm(t/1.6)));const a=sm((t-1.0)/.6),b=rebote((t-1.5)/.5);const p=G.clone().addScaledVector(U,-1.5*(1-a));p.y=RB+2.2*(1-a);F.pon(p,cl((t-.65)/.25),t,1-tr(t,2.6,2.9));F.scale.setScalar(t>1.0&&t<1.5?1+.1*Math.sin((t-1)*PI/.5):1);
+  L(1,1);d(O,1);L2(tr(t,2.85,3.55),1,0);d2(G,rebote((t-3.6)/.4));};},
 tiro(){mesa();resto();const W=bolaN('#fbf6e9'),C3=bolaN('#d61f26','3'),F=fantasma(),K=taco(),LP=trazo(P.clone().setY(RB),O1,'#ffd54f',.1),L=trazo(B,G,'#38e1ff',.11),d=punta('#38e1ff',.15),d2=punta('#38e1ff',.15),A=aro('#ffd54f');
- const v=8,t0=2.86,i=tiro(W,C3,F,0,t0,v,1),SL=.36,tp=tiro(W,C3,F,0,t0,v,SL).tp;chispa(i.tc,O.clone().add(G).multiplyScalar(.5),'#bff0ff',18,.5);confeti(tp,P.clone().setY(1),110,undefined,.9);window.INFO={tc:i.tc,tp};console.log(JSON.stringify(window.INFO));
- return t=>{camara(me(LEJ,CER,.3+.35*sm((t-3)/2)));const e=tiro(W,C3,F,t,t0,v,SL);const o=1-tr(t,t0,t0+.25);K(B,D,hueco(t,t0));F.pon(G,1-tr(t,e.tc-.08,e.tc+.1),t,1-tr(t,1.3,1.6));
+ const v=8,t0=2.8,i=tiro(W,C3,F,0,t0,v,1),SL=.36,tp=tiro(W,C3,F,0,t0,v,SL).tp;chispa(i.tc,O.clone().add(G).multiplyScalar(.5),'#bff0ff',18,.5);confeti(tp,P.clone().setY(1),110,undefined,.9);window.INFO={tc:i.tc,tp};console.log(JSON.stringify(window.INFO));
+ return t=>{camara(me(CER,LEJ,sm((t-1.0)/1.7)));const e=tiro(W,C3,F,t,t0,v,SL);const o=1-tr(t,t0,t0+.25);K(B,D,hueco(t,t0));F.pon(G,1-tr(t,e.tc-.08,e.tc+.1),t,1-tr(t,1.3,1.6));
   d(B,o*rebote((t-.4)/.4));L(tr(t,.75,1.75),o);d2(G,o*rebote((t-1.7)/.4));LP(cl(1-C3.position.clone().setY(RB).distanceTo(O)/3.46),.9);A(pulso(t-e.tp,.05,.4,.6),1+.3*cl((t-e.tp)*1.6));chispas(t);};},
-cierre(){mesa(280);resto();const W=bolaN('#fbf6e9'),C3=bolaN('#d61f26','3'),F=fantasma(),K=taco(),L=trazo(B,G,'#ffffff',.09,.42),LP=trazo(O1,P.clone().setY(RB),'#ffd54f',.1,.42);W.position.copy(B);W.rueda([]);
- return t=>{const k=sm(t/3.5);camara(me(me(LEJ,CER,.45),LEJ,k));C3.position.copy(O);C3.position.y=RB+3*(1-sm(t/.3))*(t<.3?1:0);C3.rueda([]);F.pon(G,cl((t-.2)/.3),t);K(B,D,.22+.16*Math.sin((t-3.74)*5.2));L(1,1,t-3.74+4.2);LP(1,.95*(1-tr(t,3.1,3.45)),t);};}
+cierre(){mesa();resto();const W=bolaN('#fbf6e9'),C3=bolaN('#d61f26','3'),F=fantasma(),K=taco(),L=trazo(B,G,'#ffffff',.09,.42),LP=trazo(O1,P.clone().setY(RB),'#ffd54f',.1,.42);W.position.copy(B);W.rueda([]);
+ return t=>{const k=sm(t/4);camara(me(me(LEJ,CER,.05),LEJ,k));C3.position.copy(O);C3.position.y=RB+3*(1-sm(t/.3))*(t<.3?1:0);C3.rueda([]);F.pon(G,cl((t-.2)/.3),t);K(B,D,.22+.16*Math.sin((t-5.98)*5.2));L(1,1,t-5.98+8.4);LP(1,.95*(1-tr(t,3.1,3.45)),t);};}
 };
 await document.fonts.ready;arranca(E,[.16,.45,.95]);
 </script></body></html>
