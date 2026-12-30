@@ -15,6 +15,7 @@ Usa las mismas piezas de `../pipeline/`:
 5. `python3 pipeline/sfx.py …` (sonidos propios de billar: taco, choque, banda, tronera) y `bash pipeline/mezcla.sh …`
 
 Reglas de la casa (pedidas por el dueño del canal):
+- **Mejorar siempre:** antes de cada reel nuevo, mirar vistas y comentarios de los anteriores y cambiar al menos una cosa concreta; anotar aquí qué se cambió y si funcionó.
 - Las bolas llevan su número (la blanca no) y se ve la **mesa completa** con sus seis troneras; se acerca la cámara solo para explicar el detalle.
 - Voz **suave** y sin prisa: velocidad 0.93 al generarla, `tempo` 1.04 y brillo rebajado en `voz.wav`.
 - Al final se invita a **seguir** la página y a **comentar** con una pregunta de verdad (nunca "comenta SÍ" ni "síguenos para ver la parte 2").
