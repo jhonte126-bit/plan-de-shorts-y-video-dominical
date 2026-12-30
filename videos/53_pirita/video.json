@@ -106,7 +106,7 @@
   ],
   "secuencia": {
    "carpeta": "img/hook_seq",
-   "n": 1,
+   "n": 41,
    "brillo": 1.06
   }
  },
@@ -168,7 +168,7 @@
   ],
   "secuencia": {
    "carpeta": "img/cierre_seq",
-   "n": 39,
+   "n": 150,
    "brillo": 1.06
   }
  },
@@ -243,7 +243,7 @@
    ],
    "secuencia": {
     "carpeta": "img/tierra_seq",
-    "n": 40,
+    "n": 144,
     "brillo": 1.06,
     "accion": "abajo"
    }
@@ -333,7 +333,7 @@
    ],
    "secuencia": {
     "carpeta": "img/atomos_seq",
-    "n": 61,
+    "n": 171,
     "brillo": 1.06,
     "accion": "abajo"
    }
@@ -379,6 +379,21 @@
      1.0,
      "campanitas",
      0.5
+    ],
+    [
+     1.2,
+     "aire",
+     0.28
+    ],
+    [
+     1.5,
+     "papel",
+     0.32
+    ],
+    [
+     2.08,
+     "papel",
+     0.32
     ],
     [
      2.62,
@@ -433,7 +448,7 @@
    ],
    "secuencia": {
     "carpeta": "img/mina_seq",
-    "n": 1,
+    "n": 135,
     "brillo": 1.06,
     "accion": "abajo"
    }
@@ -508,7 +523,7 @@
    ],
    "secuencia": {
     "carpeta": "img/lobos_seq",
-    "n": 1,
+    "n": 134,
     "brillo": 1.06,
     "accion": "abajo"
    }

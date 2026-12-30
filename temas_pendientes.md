@@ -87,7 +87,23 @@ Por qué este orden: en los últimos 28 días lo que más retuvo fueron los jueg
   existe desde la 1.11.1; el cohete seguro es papel + pólvora sin estrella (salen 3). Pirita: «el oro de los tontos»; en la sierra le decían
   «cantalobos» y «piedras de Santa Casilda», y los pastores las lanzaban con honda para espantar a los lobos (earthwonders.com/guides/navajn_spain_176725
   y espeleogel.blogspot.com, abril 2021); Navajún tenía 9 habitantes en 2021 (lanacion.com.ar, 17 mayo 2021). NO usar «19 cm y 9,5 kg» (no cuadra).
-- Lunes 4 de enero: MISTERIOS DE BROOKHAVEN #4 (se promete en el #48; falta escoger el misterio y confirmarlo con 2 fuentes)
+- Lunes 4 de enero: MISTERIOS DE BROOKHAVEN #4 = LA RADIOGRAFÍA QUE ES UNA PUERTA. En el hospital St. Luke's, en la sala de rayos X,
+  se atraviesa la pared detrás del esqueleto: hay un cuarto secreto con una mesa y una nota («todos dijeron que esta vez sería
+  distinto, pero la historia se repitió; no puedo ubicar la fuente de energía, parece venir de más allá de este mundo»). Debajo de la mesa
+  hay un botón azul: el cuarto se llena de agua verde y se llega a un cuarto oscuro («Quantum room»; otra guía dice que adentro
+  se lee «Server Disruption»); otro botón, bajo un banquito, te manda al lago Madison / al yate. Fuentes:
+  sportskeeda.com/roblox-news/st-luke-s-hospital-roblox-brookhaven-rp-departments-uses (nov. 2023, trae la nota completa),
+  games.gg/brookhaven-rp/guides/brookhaven-rp-secrets-easter-eggs (marzo 2026), thegameslayer.com/guides/all-secret-places-rooms-in-brookhaven-rp,
+  gamertweak.com/brookhaven-rp-secret-places. Las guías no coinciden en el destino final: decir «te manda al lago» con «según las guías».
+- Lunes 4 de enero, cupo libre (6:00 p. m.): NUNCA HAGAS ESTO EN MINECRAFT #5 = NUNCA DEJES A UN ALDEANO BAJO LA TORMENTA. Si un rayo cae
+  a 4 bloques o menos, el aldeano se convierte en bruja, y no hay forma de devolverlo (no desaparece y te ataca aunque le hayas
+  comprado antes). Otros cambios por rayo: cerdo = piglin zombificado; creeper = creeper cargado; champivaca roja = café. Cómo
+  salvarlo: techo de 4 bloques de más hacia cada lado o un pararrayos (3 lingotes de cobre en fila vertical; atrae los rayos a 128 bloques en
+  Java y 64 en Bedrock), puesto LEJOS del aldeano y sobre piedra. Fuentes: minecraft.wiki/w/Thunderstorm, minecraft.wiki/w/Witch,
+  minecraft.fandom.com/wiki/Lightning_Rod, vintageisthenewold.com/faq/how-do-i-protect-my-villagers-from-lightning,
+  prenoca.com/en/games/minecraft/guides/minecraft-first-lightning-rod-placement. (La serie NUNCA tiene el mejor Short del canal: el loro, 10.000 vistas.)
+- Candidato para MISTERIOS DE BROOKHAVEN #5: el gato ángel del gimnasio de Rosie (segundo piso de Haven Plaza), un homenaje de Wolfpaq a la
+  gatita de un creador de contenido que murió (bloxodes.com/wiki/brookhaven-rp/secrets y games.gg, la misma guía). Tratarlo con cariño.
 
 ## Falta hacer
 - Domingo 3 de enero, 3:00 p. m.: historia de Mortal Kombat. Investigación y guion listos el miércoles 30
