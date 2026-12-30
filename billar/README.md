@@ -1,6 +1,10 @@
 # BILLARES MARIELA · reels de billar para Facebook
 
-Proyecto aparte de Teylor Gamers. Los videos se le muestran al dueño del canal **antes** de publicarlos.
+Proyecto aparte de Teylor Gamers.
+
+**Permiso para publicar (30 dic 2026):** el dueño del canal eligió que los reels terminados y revisados se programen directamente en la página de Facebook BILLARES MARIELA y se le avise después. Es solo para los reels de este plan: no incluye compras, promocionar publicaciones, borrar videos ni cambiar la cuenta. El reel #1 lo sube él mismo.
+
+**Pendiente antes de programar el #2:** la conexión (vidIQ → Facebook) no tiene opción de etiqueta de IA y la voz es realista. No programar sin resolver la etiqueta.
 
 ## Cómo se hace un reel
 Usa las mismas piezas de `../pipeline/`:
