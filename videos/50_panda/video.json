@@ -105,7 +105,7 @@
   ],
   "secuencia": {
    "carpeta": "img/hook_seq",
-   "n": 7,
+   "n": 58,
    "brillo": 1.06
   }
  },
@@ -162,7 +162,7 @@
   ],
   "secuencia": {
    "carpeta": "img/cierre_seq",
-   "n": 1,
+   "n": 157,
    "brillo": 1.06
   }
  },
@@ -217,7 +217,7 @@
    ],
    "secuencia": {
     "carpeta": "img/raro_seq",
-    "n": 1,
+    "n": 136,
     "brillo": 1.06,
     "accion": "abajo"
    }
@@ -262,7 +262,7 @@
    ],
    "secuencia": {
     "carpeta": "img/genes_seq",
-    "n": 1,
+    "n": 118,
     "brillo": 1.06,
     "accion": "abajo"
    }
@@ -321,7 +321,7 @@
    ],
    "secuencia": {
     "carpeta": "img/qizai_seq",
-    "n": 11,
+    "n": 204,
     "brillo": 1.06,
     "accion": "abajo"
    }
@@ -361,7 +361,7 @@
    ],
    "secuencia": {
     "carpeta": "img/hijos_seq",
-    "n": 1,
+    "n": 73,
     "brillo": 1.06,
     "accion": "abajo"
    }

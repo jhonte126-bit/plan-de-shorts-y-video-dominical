@@ -1,0 +1,423 @@
+{
+ "text": "Nunca vueles con este cohete. Si lleva una estrella, explota al final del vuelo. ¿Y quién está al lado? Tú. Con una estrella te quita hasta tres corazones y medio. Con siete, nueve y medio. Casi todos. ¿Cómo lo reconoces? Míralo en tu inventario. Si salen colores, no lo uses. Para volar, usa el más barato, papel y pólvora, sin estrella. Y te salen tres. ¿Ya te explotó uno? ¿Sí o no? A las 6: un bloque que salió de la tierra. Sígueme.",
+ "language": "es",
+ "provider": "gemini",
+ "model": "gemini-3.5-transcribe",
+ "words": [
+  {
+   "text": "Nunca",
+   "start_ms": 100,
+   "end_ms": 400
+  },
+  {
+   "text": "vueles",
+   "start_ms": 400,
+   "end_ms": 700
+  },
+  {
+   "text": "con",
+   "start_ms": 700,
+   "end_ms": 800
+  },
+  {
+   "text": "este",
+   "start_ms": 800,
+   "end_ms": 1000
+  },
+  {
+   "text": "cohete.",
+   "start_ms": 1000,
+   "end_ms": 1400
+  },
+  {
+   "text": "Si",
+   "start_ms": 1800,
+   "end_ms": 2000
+  },
+  {
+   "text": "lleva",
+   "start_ms": 2000,
+   "end_ms": 2200
+  },
+  {
+   "text": "una",
+   "start_ms": 2200,
+   "end_ms": 2300
+  },
+  {
+   "text": "estrella,",
+   "start_ms": 2300,
+   "end_ms": 3100
+  },
+  {
+   "text": "explota",
+   "start_ms": 3200,
+   "end_ms": 3700
+  },
+  {
+   "text": "al",
+   "start_ms": 3700,
+   "end_ms": 3800
+  },
+  {
+   "text": "final",
+   "start_ms": 3800,
+   "end_ms": 4100
+  },
+  {
+   "text": "del",
+   "start_ms": 4100,
+   "end_ms": 4200
+  },
+  {
+   "text": "vuelo.",
+   "start_ms": 4200,
+   "end_ms": 4500
+  },
+  {
+   "text": "¿Y",
+   "start_ms": 5200,
+   "end_ms": 5300
+  },
+  {
+   "text": "quién",
+   "start_ms": 5300,
+   "end_ms": 5500
+  },
+  {
+   "text": "está",
+   "start_ms": 5500,
+   "end_ms": 5800
+  },
+  {
+   "text": "al",
+   "start_ms": 5800,
+   "end_ms": 5800
+  },
+  {
+   "text": "lado?",
+   "start_ms": 5800,
+   "end_ms": 6100
+  },
+  {
+   "text": "Tú.",
+   "start_ms": 7100,
+   "end_ms": 7300
+  },
+  {
+   "text": "Con",
+   "start_ms": 7900,
+   "end_ms": 8100
+  },
+  {
+   "text": "una",
+   "start_ms": 8100,
+   "end_ms": 8200
+  },
+  {
+   "text": "estrella",
+   "start_ms": 8200,
+   "end_ms": 8700
+  },
+  {
+   "text": "te",
+   "start_ms": 8700,
+   "end_ms": 8800
+  },
+  {
+   "text": "quita",
+   "start_ms": 8800,
+   "end_ms": 9000
+  },
+  {
+   "text": "hasta",
+   "start_ms": 9000,
+   "end_ms": 9300
+  },
+  {
+   "text": "tres",
+   "start_ms": 9300,
+   "end_ms": 9700
+  },
+  {
+   "text": "corazones",
+   "start_ms": 9700,
+   "end_ms": 10300
+  },
+  {
+   "text": "y",
+   "start_ms": 10300,
+   "end_ms": 10400
+  },
+  {
+   "text": "medio.",
+   "start_ms": 10400,
+   "end_ms": 10700
+  },
+  {
+   "text": "Con",
+   "start_ms": 11100,
+   "end_ms": 11400
+  },
+  {
+   "text": "siete,",
+   "start_ms": 11400,
+   "end_ms": 12000
+  },
+  {
+   "text": "nueve",
+   "start_ms": 12200,
+   "end_ms": 12600
+  },
+  {
+   "text": "y",
+   "start_ms": 12600,
+   "end_ms": 12600
+  },
+  {
+   "text": "medio.",
+   "start_ms": 12600,
+   "end_ms": 13100
+  },
+  {
+   "text": "Casi",
+   "start_ms": 13300,
+   "end_ms": 13600
+  },
+  {
+   "text": "todos.",
+   "start_ms": 13600,
+   "end_ms": 14100
+  },
+  {
+   "text": "¿Cómo",
+   "start_ms": 14700,
+   "end_ms": 14900
+  },
+  {
+   "text": "lo",
+   "start_ms": 14900,
+   "end_ms": 15000
+  },
+  {
+   "text": "reconoces?",
+   "start_ms": 15000,
+   "end_ms": 15700
+  },
+  {
+   "text": "Míralo",
+   "start_ms": 16300,
+   "end_ms": 16600
+  },
+  {
+   "text": "en",
+   "start_ms": 16600,
+   "end_ms": 16700
+  },
+  {
+   "text": "tu",
+   "start_ms": 16700,
+   "end_ms": 16800
+  },
+  {
+   "text": "inventario.",
+   "start_ms": 16800,
+   "end_ms": 17500
+  },
+  {
+   "text": "Si",
+   "start_ms": 17700,
+   "end_ms": 17900
+  },
+  {
+   "text": "salen",
+   "start_ms": 17900,
+   "end_ms": 18200
+  },
+  {
+   "text": "colores,",
+   "start_ms": 18200,
+   "end_ms": 18900
+  },
+  {
+   "text": "no",
+   "start_ms": 19100,
+   "end_ms": 19300
+  },
+  {
+   "text": "lo",
+   "start_ms": 19300,
+   "end_ms": 19400
+  },
+  {
+   "text": "uses.",
+   "start_ms": 19400,
+   "end_ms": 19900
+  },
+  {
+   "text": "Para",
+   "start_ms": 20400,
+   "end_ms": 20500
+  },
+  {
+   "text": "volar,",
+   "start_ms": 20500,
+   "end_ms": 21000
+  },
+  {
+   "text": "usa",
+   "start_ms": 21000,
+   "end_ms": 21300
+  },
+  {
+   "text": "el",
+   "start_ms": 21300,
+   "end_ms": 21300
+  },
+  {
+   "text": "más",
+   "start_ms": 21300,
+   "end_ms": 21500
+  },
+  {
+   "text": "barato,",
+   "start_ms": 21500,
+   "end_ms": 22000
+  },
+  {
+   "text": "papel",
+   "start_ms": 22200,
+   "end_ms": 22800
+  },
+  {
+   "text": "y",
+   "start_ms": 22900,
+   "end_ms": 23000
+  },
+  {
+   "text": "pólvora,",
+   "start_ms": 23000,
+   "end_ms": 23600
+  },
+  {
+   "text": "sin",
+   "start_ms": 23700,
+   "end_ms": 24000
+  },
+  {
+   "text": "estrella.",
+   "start_ms": 24000,
+   "end_ms": 24600
+  },
+  {
+   "text": "Y",
+   "start_ms": 25000,
+   "end_ms": 25100
+  },
+  {
+   "text": "te",
+   "start_ms": 25100,
+   "end_ms": 25200
+  },
+  {
+   "text": "salen",
+   "start_ms": 25200,
+   "end_ms": 25500
+  },
+  {
+   "text": "tres.",
+   "start_ms": 25500,
+   "end_ms": 26000
+  },
+  {
+   "text": "¿Ya",
+   "start_ms": 26500,
+   "end_ms": 26600
+  },
+  {
+   "text": "te",
+   "start_ms": 26600,
+   "end_ms": 26700
+  },
+  {
+   "text": "explotó",
+   "start_ms": 26700,
+   "end_ms": 27100
+  },
+  {
+   "text": "uno?",
+   "start_ms": 27100,
+   "end_ms": 27400
+  },
+  {
+   "text": "¿Sí",
+   "start_ms": 27900,
+   "end_ms": 28400
+  },
+  {
+   "text": "o",
+   "start_ms": 28500,
+   "end_ms": 28600
+  },
+  {
+   "text": "no?",
+   "start_ms": 28600,
+   "end_ms": 28800
+  },
+  {
+   "text": "A",
+   "start_ms": 29400,
+   "end_ms": 29400
+  },
+  {
+   "text": "las",
+   "start_ms": 29400,
+   "end_ms": 29600
+  },
+  {
+   "text": "6:",
+   "start_ms": 29600,
+   "end_ms": 30200
+  },
+  {
+   "text": "un",
+   "start_ms": 30500,
+   "end_ms": 30700
+  },
+  {
+   "text": "bloque",
+   "start_ms": 30700,
+   "end_ms": 31000
+  },
+  {
+   "text": "que",
+   "start_ms": 31000,
+   "end_ms": 31100
+  },
+  {
+   "text": "salió",
+   "start_ms": 31100,
+   "end_ms": 31400
+  },
+  {
+   "text": "de",
+   "start_ms": 31400,
+   "end_ms": 31400
+  },
+  {
+   "text": "la",
+   "start_ms": 31400,
+   "end_ms": 31600
+  },
+  {
+   "text": "tierra.",
+   "start_ms": 31600,
+   "end_ms": 32000
+  },
+  {
+   "text": "Sígueme.",
+   "start_ms": 32300,
+   "end_ms": 32800
+  }
+ ]
+}

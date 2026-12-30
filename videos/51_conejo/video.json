@@ -107,7 +107,7 @@
   ],
   "secuencia": {
    "carpeta": "img/hook_seq",
-   "n": 1,
+   "n": 65,
    "brillo": 1.06
   }
  },
@@ -169,7 +169,7 @@
   ],
   "secuencia": {
    "carpeta": "img/cierre_seq",
-   "n": 1,
+   "n": 143,
    "brillo": 1.06
   }
  },
@@ -229,7 +229,7 @@
    ],
    "secuencia": {
     "carpeta": "img/ojos_seq",
-    "n": 1,
+    "n": 162,
     "brillo": 1.06,
     "accion": "abajo"
    }
@@ -309,7 +309,7 @@
    ],
    "secuencia": {
     "carpeta": "img/golpes_seq",
-    "n": 1,
+    "n": 135,
     "brillo": 1.06,
     "accion": "abajo"
    }
@@ -389,7 +389,7 @@
    ],
    "secuencia": {
     "carpeta": "img/quitado_seq",
-    "n": 1,
+    "n": 150,
     "brillo": 1.06,
     "accion": "abajo"
    }
@@ -473,7 +473,7 @@
    ],
    "secuencia": {
     "carpeta": "img/comando_seq",
-    "n": 17,
+    "n": 177,
     "brillo": 1.06,
     "accion": "abajo"
    }

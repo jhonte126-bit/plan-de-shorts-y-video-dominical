@@ -83,6 +83,10 @@ Por qué este orden: en los últimos 28 días lo que más retuvo fueron los jueg
   del #47: los cubos de pirita de Navajún, España: mina Ampliación a Victoria, pirita hallada en 1965 buscando galena; cubos
   casi perfectos hechos por calor y agua dentro de la roca, de hasta unos 12 cm según el museo de la Universidad de Valencia; mucha gente cree
   que los hizo una máquina. Fuentes: uv.es (Museu, pieza de enero 2020), geoinfo.nmt.edu/museum/nmms/abstracts/view.cfm?aid=607)
+  Datos nuevos confirmados el 30 dic: 1 estrella = 7 puntos (3 corazones y medio), 7 estrellas = 19 puntos (9 corazones y medio); el daño
+  existe desde la 1.11.1; el cohete seguro es papel + pólvora sin estrella (salen 3). Pirita: «el oro de los tontos»; en la sierra le decían
+  «cantalobos» y «piedras de Santa Casilda», y los pastores las lanzaban con honda para espantar a los lobos (earthwonders.com/guides/navajn_spain_176725
+  y espeleogel.blogspot.com, abril 2021); Navajún tenía 9 habitantes en 2021 (lanacion.com.ar, 17 mayo 2021). NO usar «19 cm y 9,5 kg» (no cuadra).
 - Lunes 4 de enero: MISTERIOS DE BROOKHAVEN #4 (se promete en el #48; falta escoger el misterio y confirmarlo con 2 fuentes)
 
 ## Falta hacer

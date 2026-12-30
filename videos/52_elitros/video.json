@@ -1,0 +1,422 @@
+{
+ "numero": 52,
+ "slug": "minecraft_cohete_elitros",
+ "juego": "Minecraft",
+ "emoji": "🚀",
+ "formato": "uno",
+ "archivo": "teylor_minecraft_nunca_4.mp4",
+ "serie": {
+  "nombre": "NUNCA HAGAS ESTO EN MINECRAFT",
+  "n": 4,
+  "rotulo": "SUSCRÍBETE para el #5"
+ },
+ "titulo": "Minecraft: nunca vueles con este cohete 🚀",
+ "descripcion": "Si vuelas con élitros en Minecraft, mira bien qué cohete usas. Si el cohete lleva una estrella de fuegos artificiales, explota al final del impulso y tú estás al lado: con una estrella te quita hasta tres corazones y medio, y con siete estrellas hasta nueve y medio, casi toda la vida. ¿Cómo lo reconoces? Míralo en tu inventario: si salen formas y colores, no lo uses para volar. El que sirve es el más barato: papel y pólvora, sin estrella, y te salen tres. ¿Ya te explotó uno? Sí o no 👇 Nunca hagas esto en Minecraft #4. #minecraft #shorts #elitros",
+ "etiquetas": [
+  "minecraft",
+  "elitros minecraft",
+  "elytra",
+  "cohete minecraft",
+  "fuegos artificiales minecraft",
+  "como volar en minecraft",
+  "nunca hagas esto en minecraft",
+  "trucos de minecraft",
+  "curiosidades de minecraft",
+  "minecraft español",
+  "errores en minecraft",
+  "teylor gamers"
+ ],
+ "comentario_fijado": "¿Ya te explotó un cohete volando? Sí o no 👇🚀 Hoy a las 6: un bloque de Minecraft que salió de la tierra 🟨",
+ "color": "#f97316",
+ "musica": {
+  "estilo": "chip",
+  "compases": 17,
+  "brillos": [
+   2.49,
+   8.24,
+   17.3
+  ]
+ },
+ "resumen": "En Minecraft, usar para volar con élitros un cohete que lleva estrella de fuegos artificiales hace que explote junto al jugador: hasta 7 puntos (tres corazones y medio) con una estrella y hasta 19 (nueve y medio) con siete; el cohete seguro es papel y pólvora sin estrella (salen 3)",
+ "fuentes": [
+  "https://minecraft.wiki/w/Firework_Rocket",
+  "https://minecraft.wiki/w/Elytra",
+  "https://minecraft.wiki/w/Damage",
+  "https://www.vintageisthenewold.com/game-pedia/how-do-you-use-elytra-with-fireworks-without-damage"
+ ],
+ "resaltar": [
+  "nunca",
+  "cohete",
+  "estrella",
+  "explota",
+  "tú",
+  "tres",
+  "corazones",
+  "siete",
+  "nueve",
+  "todos",
+  "colores",
+  "barato",
+  "papel",
+  "pólvora",
+  "bloque",
+  "tierra"
+ ],
+ "retro": false,
+ "imagenes": {},
+ "correcciones": {},
+ "tempo": 1.14,
+ "gancho": {
+  "texto_pantalla": "Nunca vueles así",
+  "resaltar": [
+   "Nunca"
+  ],
+  "promesa": "¿SABES CUÁL ES? 😨",
+  "tam": 120,
+  "sonidos": [
+   [
+    0.05,
+    "cohete",
+    0.45
+   ],
+   [
+    0.35,
+    "aire",
+    0.35
+   ],
+   [
+    1.02,
+    "susto",
+    0.45
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/hook_seq",
+   "n": 44,
+   "brillo": 1.06
+  }
+ },
+ "lineas": [
+  "Nunca vueles con este cohete.",
+  "Si lleva una estrella, explota al final del vuelo. ¿Y quién está al lado? Tú.",
+  "Con una estrella te quita hasta tres corazones y medio. Con siete, nueve y medio: casi todos.",
+  "¿Cómo lo reconoces? Míralo en tu inventario: si salen colores, no lo uses.",
+  "Para volar usa el más barato: papel y pólvora, sin estrella. Y te salen tres.",
+  "¿Ya te explotó uno? Sí o no. A las seis: un bloque que salió de la tierra. Sígueme."
+ ],
+ "pausas": {
+  "entre_lineas": 0.17,
+  "dentro": 0.11,
+  "inicio": 0.04
+ },
+ "cierre": {
+  "pregunta": "¿YA TE<br><b>EXPLOTÓ?</b>",
+  "respuesta": "SÍ o NO 👇",
+  "tam": 118,
+  "motivo": "Hoy a las 6: el bloque 🟨",
+  "bucle": true,
+  "sonidos": [
+   [
+    0.1,
+    "aire",
+    0.35
+   ],
+   [
+    0.95,
+    "campanitas",
+    0.5
+   ],
+   [
+    2.38,
+    "madera",
+    0.5
+   ],
+   [
+    2.8,
+    "campanitas",
+    0.5
+   ],
+   [
+    3.95,
+    "cohete",
+    0.55
+   ],
+   [
+    4.2,
+    "aire",
+    0.4
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/cierre_seq",
+   "n": 140,
+   "brillo": 1.06
+  }
+ },
+ "secretos": [
+  {
+   "titulo": "LLEVA ESTRELLA",
+   "color": "#ef4444",
+   "imagen": "estrella",
+   "pildoras": [
+    [
+     "Explota a tu lado 💥",
+     "lado"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.44,
+     "campanitas",
+     0.5
+    ],
+    [
+     1.17,
+     "explosion",
+     0.85
+    ],
+    [
+     1.22,
+     "fuego",
+     0.45
+    ],
+    [
+     1.75,
+     "zumbido",
+     0.22
+    ],
+    [
+     3.29,
+     "susto",
+     0.7
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/estrella_seq",
+    "n": 110,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "¿CUÁNTO QUITA?",
+   "color": "#e11d48",
+   "imagen": "vida",
+   "pildoras": [
+    [
+     "Con 7: casi todos 💔",
+     "siete"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.7,
+     "idea",
+     0.35
+    ],
+    [
+     1.22,
+     "cristal",
+     0.5
+    ],
+    [
+     1.41,
+     "cristal",
+     0.5
+    ],
+    [
+     1.59,
+     "cristal",
+     0.5
+    ],
+    [
+     1.77,
+     "cristal",
+     0.5
+    ],
+    [
+     1.96,
+     "cristal",
+     0.5
+    ],
+    [
+     2.15,
+     "cristal",
+     0.5
+    ],
+    [
+     2.33,
+     "cristal",
+     0.5
+    ],
+    [
+     3.4,
+     "explosion",
+     0.5
+    ],
+    [
+     3.45,
+     "cristal",
+     0.45
+    ],
+    [
+     3.6,
+     "cristal",
+     0.45
+    ],
+    [
+     3.75,
+     "cristal",
+     0.45
+    ],
+    [
+     3.9,
+     "cristal",
+     0.45
+    ],
+    [
+     4.05,
+     "cristal",
+     0.45
+    ],
+    [
+     4.3,
+     "fallo",
+     0.6
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/vida_seq",
+    "n": 160,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "ASÍ LO RECONOCES",
+   "color": "#8b5cf6",
+   "imagen": "inventario",
+   "pildoras": [
+    [
+     "Con colores, no ❌",
+     "colores"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.1,
+     "globo",
+     0.45
+    ],
+    [
+     0.98,
+     "aire",
+     0.35
+    ],
+    [
+     1.42,
+     "cajita",
+     0.5
+    ],
+    [
+     2.06,
+     "globo",
+     0.55
+    ],
+    [
+     2.24,
+     "globo",
+     0.5
+    ],
+    [
+     2.42,
+     "globo",
+     0.45
+    ],
+    [
+     3.08,
+     "niega",
+     0.8
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/inventario_seq",
+    "n": 121,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "USA ESTE",
+   "color": "#22c55e",
+   "imagen": "barato",
+   "pildoras": [
+    [
+     "Papel + pólvora 📜",
+     "papel"
+    ],
+    [
+     "Te salen 3 🚀",
+     "tres"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.09,
+     "cohete",
+     0.3
+    ],
+    [
+     1.4,
+     "papel",
+     0.75
+    ],
+    [
+     2.06,
+     "globo",
+     0.5
+    ],
+    [
+     2.3,
+     "vapor",
+     0.4
+    ],
+    [
+     2.66,
+     "sello",
+     0.55
+    ],
+    [
+     2.96,
+     "campanitas",
+     0.55
+    ],
+    [
+     3.42,
+     "moneda",
+     0.55
+    ],
+    [
+     3.62,
+     "moneda",
+     0.5
+    ],
+    [
+     3.82,
+     "moneda",
+     0.45
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/barato_seq",
+    "n": 135,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  }
+ ]
+}
