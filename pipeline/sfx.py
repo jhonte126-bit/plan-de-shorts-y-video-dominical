@@ -7,7 +7,7 @@ Golpe grave en el segundo 0 (gancho), whoosh en cada cambio de secreto, pop en c
 moneda cuando termina un contador y al llegar al cierre, tic de reloj por cada año de una línea de tiempo.
 Las escenas 3D pueden pedir sonidos con nombre: resortera, estira, madera, explosion, disparo, fuego,
 lapiz, papel, niega, cascabel, idea, motor, cohete, moneda, fallo, portal, rayo, ascensor, apagon, susto, globo,
-agua, ladrido, lancha, retro, rugido, guitarra, meteoro, salto, bloque, telefono, cajita, aire, maullido, miau2, ronroneo, burbujas, aplauso, campanitas.
+agua, ladrido, lancha, retro, rugido, guitarra, meteoro, salto, bloque, telefono, cajita, aire, maullido, miau2, ronroneo, burbujas, aplauso, campanitas. Billar: taco, choque, banda, tronera.
 """
 import json, math, os, random, struct, sys, wave
 
@@ -299,6 +299,22 @@ def s_aplauso():  # público que aplaude: muchas palmas sueltas
 
 def s_campanitas():  # brillo de estrellas: notas altas y suaves que caen una tras otra
     return suma(*[tarde(i * 0.09, suma(tono(lambda x, f=f: f, 1.1, 0.10, 4), tono(lambda x, f=f: 2.76 * f, 0.5, 0.02, 9))) for i, f in enumerate((1568, 1976, 2349, 2637, 3136, 2637, 3520))])
+
+
+def s_taco():  # la punta del taco le pega a la blanca: seco y con algo de madera
+    return suma(tono(lambda x: 420 + 500 * math.exp(-90 * x), 0.09, 0.5, 48), ruido(0.05, lambda x: 0.5, lambda x: 0.6 * math.exp(-90 * x), 131), tono(lambda x: 165, 0.12, 0.25, 32))
+
+
+def s_choque():  # dos bolas de billar que chocan: clic duro, agudo y muy corto
+    return suma(tono(lambda x: 2350, 0.07, 0.5, 75), tono(lambda x: 3900, 0.05, 0.3, 95), tono(lambda x: 1150, 0.06, 0.35, 70), ruido(0.02, lambda x: 0.95, lambda x: 0.5 * math.exp(-220 * x), 133))
+
+
+def s_banda():  # la bola rebota en la banda de caucho
+    return suma(tono(lambda x: 105 + 70 * math.exp(-40 * x), 0.2, 0.6, 24), ruido(0.05, lambda x: 0.25, lambda x: 0.5 * math.exp(-60 * x), 137))
+
+
+def s_tronera():  # la bola cae en la tronera: golpe en el cuero y dos rebotes de madera
+    return suma(*[tarde(a, suma(tono(lambda x, f=f: f * (1 + 0.5 * math.exp(-50 * x)), 0.2, v, 20), ruido(0.07, lambda x: 0.35, lambda x, v=v: v * math.exp(-55 * x), 141 + i))) for i, (a, f, v) in enumerate(((0, 120, 0.8), (0.11, 175, 0.42), (0.2, 150, 0.26)))])
 
 
 _mem = {}

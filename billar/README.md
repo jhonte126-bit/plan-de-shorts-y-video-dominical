@@ -1,0 +1,39 @@
+# BILLARES MARIELA · reels de billar para Facebook
+
+Proyecto aparte de Teylor Gamers. Los videos se le muestran al dueño del canal **antes** de publicarlos.
+
+## Cómo se hace un reel
+Usa las mismas piezas de `../pipeline/`:
+1. `video.json` con el guion → voz → `python3 pipeline/audio.py billar/NN_nombre --transcripcion billar/NN_nombre/transcripcion.json`
+2. Escenas 3D en `pipeline/escenas3d/billarN.html` (se graban con `foto.js --secuencia`).
+3. `python3 billar/musica_billar.py billar/NN_nombre` (música propia, sin derechos de nadie)
+4. `node pipeline/render.js billar/NN_nombre --check` y luego `--partes 3`
+5. `python3 pipeline/sfx.py …` (sonidos propios de billar: taco, choque, banda, tronera) y `bash pipeline/mezcla.sh …`
+
+Reglas de la casa: las bolas llevan su número (la blanca no); la física del tiro debe ser correcta; todo en español.
+
+## Qué está funcionando (medido el 30 dic 2026)
+| Reel (Facebook) | Vistas | Dura | Tema |
+|---|---|---|---|
+| J.billiard | 11,3 M | 12 s | media bola tapada: tiro massé |
+| CueRunner (animado) | 1,56 M | 74 s | dónde pegar en la banda: "haz una X" |
+| CalBilliards | 820 mil | 16 s | tiro de banda sin fallar |
+| 3D Billiards (animado) | 524 mil | 36 s | sistema para tiros de banda |
+
+- Lo que más se ve es **cómo apuntar o salvar un tiro difícil**, no la historia del billar.
+- Son los éxitos, no lo normal: en sus 10 reels más recientes (de 0 a 3 días de publicados), la mediana es 9.950 vistas (3D Billiards) y 1.098 (CueRunner). Sirven para comparar temas, no como promesa.
+- En CueRunner, lo que más superó su mediana fue "quizá no eres tú, es tu taco" (16.000, 15 veces) y "la raya no está pintada" (4.200, 4 veces).
+
+## Reglas de Meta que cuidamos
+- Contenido propio; nada de clips ajenos ni música con derechos.
+- Nada de "comenta SÍ", "etiqueta a un amigo" o "comparte": es cebo de interacción y no monetiza. Una pregunta sincera sí vale.
+- No producción en serie: cada reel lleva idea, tiro y escena propios. Mejor pocos y buenos.
+- No monetizan: imagen fija, pase de fotos, videos en bucle repetido, montajes de texto, encuestas de imagen.
+- Sin apuestas, alcohol, armas ni groserías.
+- La voz es realista y hecha con IA: activar siempre la etiqueta de IA.
+- Reels de 10 s o más; las vistas de menos de 5 s no cuentan.
+
+Fuentes: facebook.com/business/help/1348682518563619 (contenido), /1049081556813520 (programa), /169845596919485 (socios), transparency.meta.com (etiqueta de IA).
+
+## Próximos temas
+2. Tiro de banda: dónde pegar · 3. Por qué la blanca se te va a la tronera · 4. La bola tapada: cómo salvarla · 5. ¿Las bolas de billar explotaban? (el mito)

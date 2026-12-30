@@ -34,3 +34,14 @@ videos/*/url.txt
 videos/*/sid_*.txt
 up*.sh
 videos/*/voz_raw_in
+
+# Proyecto de billar (mismos resultados generados)
+billar/**/*_seq/
+billar/**/pv/
+billar/*/events.json
+billar/*/words.json
+billar/*/safezone.json
+billar/*/partes.txt
+billar/*/*.mp4
+billar/*/*.wav
+billar/*/img/*.jpg
