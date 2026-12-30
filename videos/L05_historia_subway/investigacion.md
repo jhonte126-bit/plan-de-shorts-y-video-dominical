@@ -20,6 +20,23 @@ Regla: cada dato con 2 fuentes o más; lo que solo cuente una persona se dice «
 - Junio de 2022: Miniclip (de Tencent) compra SYBO. Marzo de 2023: 4.000 millones de descargas; en 2026 se habla de casi 5.000 millones. (gamearchiveproject, pódcast)
 - Febrero de 2026: sale Subway Surfers City en todo el mundo. (gamearchiveproject; falta segunda fuente)
 
+- World Tour: empezó en Nueva York el 3 de enero de 2013 (versión 1.6.0; personaje Tony); siguieron Río de Janeiro, Roma/Sídney (revisar), Tokio, Miami, Pekín. (fandom: World Tour New York y Version History)
+- «Contenido sludge»: videos con pantalla partida y Subway Surfers debajo; nació para esquivar los detectores de copia en recopilaciones de YouTube. (en.wikipedia.org/wiki/Sludge_content; charla de DevGAMM habla del crecimiento viral por TikTok en 2022)
+- Después de separarse de Kiloo reconstruyeron el juego completo. (charla DevGAMM, minuto 13:30: leerla)
+
+## Momentos para contar (minidocumental oficial de SYBO, contados por la propia gente del estudio: decir «según ellos»)
+- El nombre SYBO = SYlvester + BOdie. Salieron de la escuela queriendo ser animadores; llegó el celular inteligente y cambiaron de plan.
+- Antes hicieron Cosmic Cab, Spray Can King y Graffiti Wars (pocketgamer nombra Cosmic Cab y Powerflow), recibidos sin mucho ruido.
+- El sueño de los primeros días era un juego de aventura de PIRATAS, no de trenes. Eran cuatro personas.
+- «Cinco personas en un sótano»; un verano hizo tanto calor, con las puertas cerradas, que trabajaban en ropa interior (contarlo suave: «casi sin ropa del calor» o dejarlo fuera).
+- Vieron el éxito de Temple Run (2011) y apostaron por el corredor infinito. Primeros prototipos: enero de 2012.
+- Uno entró dos semanas a hacer camisetas y se quedó nueve años.
+- Un día alguien borró por accidente los archivos de TODA la empresa y tuvieron que ver cómo recuperarlos.
+- El juego nació como carta de amor al hip-hop de los 80 y 90. Los fans mandaban cartas pidiendo su ciudad: ahí entendieron que era más que un juego.
+- El actual jefe venía de un banco de inversión; sus compañeros creyeron que era una locura. Jefe desde 2017.
+- «En el segundo en que publicas algo, deja de ser cien por ciento tuyo: ahora es también de los fans». (posible cierre)
+- Más descargado de la década 2012-2019. (pocketgamer, businessinsider)
+
 ## Preguntas que falta responder
 - ¿Qué juegos hizo SYBO antes y cómo le fue? (el minidocumental oficial nombra dos o tres)
 - ¿Cómo se repartió el trabajo con Kiloo y por qué se separaron?
@@ -41,3 +58,6 @@ Regla: cada dato con 2 fuentes o más; lo que solo cuente una persona se dice «
 - https://subwaysurf.fandom.com/wiki/Trainbombing
 - https://gamearchiveproject.org/article/subway-surfers-2012 y https://gamearchiveproject.org/article/sybo-games-2010
 - https://gamearchitectsai.com/en/stories/subway-surfers-history
+- https://naavik.co/podcast/inside-subway-surfers-mobile-gamings-most-enduring-hit (2026)
+- https://en.wikipedia.org/wiki/Sludge_content
+- https://subwaysurf.fandom.com/wiki/Version_History
