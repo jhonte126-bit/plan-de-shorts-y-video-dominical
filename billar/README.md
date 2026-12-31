@@ -47,6 +47,6 @@ Reglas de la casa (pedidas por el dueño del canal):
 Fuentes: facebook.com/business/help/1348682518563619 (contenido), /1049081556813520 (programa), /169845596919485 (socios), transparency.meta.com (etiqueta de IA).
 
 ## Próximos temas
-Hechos: 1 bola fantasma (publicado 30 dic 2026) · 2 tiro de banda, la X (`02_tiro_de_banda`, escena `billar2.html`)
+Hechos: 1 bola fantasma (publicado 30 dic 2026) · 2 tiro de banda, la X (publicado 31 dic 2026, facebook.com/reel/1489339903319804; `02_tiro_de_banda`, escena `billar2.html`)
 
 Siguen: 3. Por qué la blanca se te va a la tronera · 4. La bola tapada: cómo salvarla · 5. ¿Las bolas de billar explotaban? (el mito)
