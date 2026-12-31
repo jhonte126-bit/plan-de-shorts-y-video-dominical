@@ -4,7 +4,9 @@ Proyecto aparte de Teylor Gamers.
 
 **Permiso para publicar (30 dic 2026):** el dueño del canal eligió que los reels terminados y revisados se programen directamente en la página de Facebook BILLARES MARIELA y se le avise después. Es solo para los reels de este plan: no incluye compras, promocionar publicaciones, borrar videos ni cambiar la cuenta. El reel #1 lo sube él mismo.
 
-**Etiqueta de IA (obligatoria, la voz es realista):** la conexión vidIQ → Facebook no tiene esa opción y desde el 2 dic 2026 Meta deja de recomendar lo que no la lleve. No programar por la conexión sin acordar antes con el dueño quién y cuándo la activa; si lo sube él, la activa en la pantalla de compartir.
+**Confirmado el 31 dic 2026: no volver a pedirle permiso para programar cada reel.** Se programa a las 7:00 a. m. (hora de Bogotá) en esa página y se le avisa. Sigue valiendo el límite de arriba.
+
+**Etiqueta de IA (obligatoria, la voz es realista):** la conexión vidIQ → Facebook no tiene esa opción. El dueño aceptó activarla él apenas sale cada reel (tres puntos → Editar → Añadir etiqueta de IA); dejarle siempre un recordatorio a las 7:03 a. m. con el enlace.
 
 ## Cómo se hace un reel
 Usa las mismas piezas de `../pipeline/`:
