@@ -1,5 +1,7 @@
 # Mortal Kombat iba a ser un juego de Van Damme | La historia completa
 
+YouTube: https://www.youtube.com/watch?v=sdG4ep1EaTY (programado para el domingo 3 de enero de 2027, 3:00 p. m., hora de Colombia)
+
 ## El actor que no estuvo
 Mortal Kombat iba a ser de Van Damme. En mil novecientos noventa y uno, una empresa de Chicago quería un videojuego con Jean-Claude Van Damme, la estrella de cine. Pero el trato no se dio. Así que cuatro personas y un grupo de amigos hicieron otro juego, con una cámara de video casera, en un cuarto lleno de trastos. Esperaban vender unas doscientas máquinas. Dos años después, el Senado de Estados Unidos estaba reunido para hablar de ese juego. En esta historia hay una máscara que le arrancó la piel a un actor, un error que se convirtió en personaje, y un código que pasó de boca en boca por los colegios de medio mundo. Y el actor que no estuvo al principio aparece al final, treinta y dos años más tarde.
 

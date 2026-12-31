@@ -1,7 +1,7 @@
 # Short #49: TRUCOS DE MINECRAFT #1 (Minecraft)
 
 Video: teylor_minecraft_truco_1.mp4. Voz "Dario" de Cartesia vía Speko. Hecho con la plantilla nueva (pipeline/).
-YouTube: todavía no se ha subido.
+YouTube: https://www.youtube.com/watch?v=WcvS-CMOAvU (programado para el jueves 31 de diciembre de 2026, 6:00 p. m., hora de Colombia)
 
 ## Guion
 Este fuego artificial dibuja un creeper.

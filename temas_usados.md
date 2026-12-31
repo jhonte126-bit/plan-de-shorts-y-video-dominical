@@ -53,6 +53,8 @@ solo con un enfoque distinto (por ejemplo, "5 bugs de Minecraft") y 5 secretos 1
 - Nunca hagas esto en minecraft #3: Minecraft: nunca le des esto a una abeja 🐝 (Short #46: teylor_minecraft_nunca_3.mp4)
 - Minecraft en la vida real #1: Minecraft: esta cueva existe en México 🇲🇽 (Short #47: teylor_minecraft_vida_real_1.mp4)
 - Misterios de brookhaven #3: Brookhaven: no te pares en esta tumba ⚰️ (Short #48: teylor_brookhaven_misterio_3.mp4)
+- Trucos de minecraft #1: Minecraft: fuegos artificiales de creeper 🎆 (Short #49: teylor_minecraft_truco_1.mp4)
+- Animales de minecraft #3: Minecraft: este panda café sí existe 🐼 (Short #50: teylor_minecraft_animales_3.mp4)
 
 ## Secretos ya contados (no repetir)
 ### GTA 6
@@ -348,3 +350,20 @@ solo con un enfoque distinto (por ejemplo, "5 bugs de Minecraft") y 5 secretos 1
 
 ### Brookhaven (Short #48)
 - En el cementerio de Brookhaven (detrás del hospital) la tercera tumba desde la izquierda, con la lápida «I TOLD YOU I WAS SICK», se puede atravesar: abajo hay un ataúd marcado como propiedad de la Agencia; si lo tocas suena algo horrible y, según los jugadores, en el búnker se enciende la luz A23 con el mensaje «Awaken the beast» (despierta a la bestia), que ninguna misión usa; los creadores dicen que nadie en Brookhaven te dirá qué es la Agencia
+
+### Minecraft (Short #49)
+- En Minecraft, una estrella de fuegos artificiales hecha con pólvora, tinte y cualquier cabeza (zombi, esqueleto, dragón, jugador…) siempre explota con la forma de la cara del creeper; la estrella se une con papel y pólvora para hacer el cohete
+
+### Minecraft (Short #50)
+- El panda café de Minecraft es el más raro (1 de cada 64, menos de 2 de cada 100) porque necesita los dos genes iguales; en la vida real Qizai, hallado de bebé en Qinling (China), es el único panda café en cautiverio, y la ciencia encontró en 2024 que también depende de las dos copias del gen Bace2; ninguno de sus hijos salió café
+
+### Mortal Kombat (video largo #4, historia completa; no repetir en Shorts)
+- Mortal Kombat iba a ser un juego con Jean-Claude Van Damme (Soldado Universal); el trato no se cerró y Johnny Cage nació de él (mismas iniciales, golpe bajo de Bloodsport). Volvió como traje de Johnny Cage en Mortal Kombat 1 (2023), 32 años después
+- Lo filmaron con la cámara de video de John Tobias en un cuarto que parecía un clóset de trastos; al actor de Kano se le fue la piel con la máscara pegada con pegamento normal; Goro era un muñeco de unos 30 centímetros
+- Scorpion, Sub-Zero y Reptile son el mismo actor (Daniel Pesina) con el traje cambiado de color; «get over here» lo dice Ed Boon, con Récord Guinness
+- El fatality nació porque Boon odiaba quedar mareado en otros juegos; el nombre tardó seis meses y lo propuso Steve Ritchie al ver «kombat» en la pizarra
+- Esperaban vender unas 200 máquinas y se vendieron 24.000; la probaron la noche en que los Bulls ganaron el campeonato de 1992
+- Ermac salió de «error macros», un contador de fallos; el público creyó que era un ninja rojo y en 1995 lo crearon
+- Mortal Monday: 13 de septiembre de 1993, cuatro versiones el mismo día y tres millones de copias en tres semanas; en Nintendo la sangre era sudor gris y en Sega se activaba con una clave (ABACABB)
+- La audiencia del Senado del 9 de diciembre de 1993 llevó a crear la ESRB; en 2011 la jueza Elena Kagan lo mencionó en la Corte Suprema (7 contra 2)
+- A los actores les ofrecían tres mil dólares o una máquina; fueron a juicio y perdieron. Midway quebró en 2009 y Warner compró casi todo por unos 33 millones

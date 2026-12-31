@@ -1,7 +1,7 @@
 # Short #50: ANIMALES DE MINECRAFT #3 (Minecraft)
 
 Video: teylor_minecraft_animales_3.mp4. Voz "Dario" de Cartesia vía Speko. Hecho con la plantilla nueva (pipeline/).
-YouTube: todavía no se ha subido.
+YouTube: https://www.youtube.com/watch?v=oHvowSoP7lI (programado para el viernes 1 de enero de 2027, 12:00 p. m., hora de Colombia)
 
 ## Guion
 Este panda de Minecraft sí existe.
