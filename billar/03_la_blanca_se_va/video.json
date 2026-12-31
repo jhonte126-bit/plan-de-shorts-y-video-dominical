@@ -1,0 +1,256 @@
+{
+ "numero": 3,
+ "slug": "la_blanca_se_va",
+ "juego": "billar",
+ "formato": "uno",
+ "archivo": "billares_mariela_03_la_blanca_se_va.mp4",
+ "aviso_imagenes": "Animación 3D · voz con IA",
+ "serie": {
+  "nombre": "TRUCOS DE BILLAR",
+  "n": 3,
+  "rotulo": "BILLARES MARIELA"
+ },
+ "color": "#0e9f6e",
+ "retro": false,
+ "imagenes": {},
+ "correcciones": {},
+ "tempo": 1.06,
+ "lineas": [
+  "Metes la bola, y la blanca se va detrás.",
+  "¿Por qué pasa? Porque le pegas muy arriba. Así la blanca llega rodando, choca, y sigue derecho a la tronera.",
+  "Para frenarla, baja la punta del taco. Pégale un poquito debajo del centro, con el taco lo más acostado que puedas.",
+  "Ahora sí, tira firme. La blanca llega sin rodar, choca, y se queda quieta.",
+  "Si la bola está más lejos, pega un poco más abajo. ¿Cuántas veces te ha pasado? Cuéntame en los comentarios. Y síguenos, para mejorar tu juego."
+ ],
+ "pausas": {
+  "entre_lineas": 0.26,
+  "dentro": 0.18,
+  "inicio": 0.04
+ },
+ "titulo": "Metes la bola… y la blanca se va detrás: así la frenas 🎱",
+ "descripcion": "Metes la bola… y la blanca se va detrás: así la frenas 🎱\n\nEn un tiro derecho, si le pegas arriba, la blanca llega rodando y sigue el mismo camino. Baja la punta del taco: pégale un poquito debajo del centro, con el taco lo más acostado que puedas, y tira firme. Así llega sin rodar, choca y se queda quieta. Si la bola está más lejos, pega un poco más abajo. ¿Cuántas veces te ha pasado? Cuéntamelo en los comentarios.\n\nSigue a BILLARES MARIELA para mejorar tu juego.\n\nAnimación 3D propia, voz hecha con IA.\n\n#billar #pool #bola8",
+ "comentario_fijado": "",
+ "resumen": "Tiro derecho: pegar arriba hace que la blanca siga a la bola; debajo del centro llega resbalando y se frena. Primer reel con jugador en 3D",
+ "fuentes": [
+  "https://leaguepool.com/guides/stop-shot-in-pool",
+  "https://onlinegames.net/pool/how-to-play/cue-ball-control",
+  "https://aimgeometry.com/blog/pool-stop-shot"
+ ],
+ "resaltar": [
+  "blanca",
+  "detrás",
+  "arriba",
+  "rodando",
+  "choca",
+  "abajo",
+  "debajo",
+  "centro",
+  "firme",
+  "quieta",
+  "acostado"
+ ],
+ "gancho": {
+  "texto_pantalla": "¿Se te va la blanca?",
+  "resaltar": [
+   "la blanca"
+  ],
+  "promesa": "ASÍ LA FRENAS",
+  "promesa_t": 1.55,
+  "tam": 100,
+  "sonidos": [
+   [
+    0.38,
+    "taco",
+    1
+   ],
+   [
+    0.86,
+    "choque",
+    1
+   ],
+   [
+    1.12,
+    "tronera",
+    0.9
+   ],
+   [
+    2.0,
+    "tronera",
+    0.8
+   ],
+   [
+    2.08,
+    "niega",
+    0.6
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/hook_seq",
+   "n": 69,
+   "brillo": 1.08
+  },
+  "promesa_y": 1350
+ },
+ "cierre": {
+  "pregunta": "¿TE HA<br><b>PASADO?</b>",
+  "respuesta": "Cuéntame en comentarios",
+  "tam": 104,
+  "motivo": "SÍGUENOS · más trucos 🎱",
+  "bucle": true,
+  "sonidos": [
+   [
+    0.3,
+    "bloque",
+    0.4
+   ],
+   [
+    1.5,
+    "globo",
+    0.3
+   ],
+   [
+    6.0,
+    "campanitas",
+    0.4
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/cierre_seq",
+   "n": 227,
+   "brillo": 1.08
+  },
+  "y": 632,
+  "motivo_t": 6.0
+ },
+ "secretos": [
+  {
+   "titulo": "¿Por qué pasa?",
+   "color": "#ef4444",
+   "imagen": "porque",
+   "pildoras": [],
+   "vis": [],
+   "sonidos": [
+    [
+     0.4,
+     "globo",
+     0.3
+    ],
+    [
+     1.1,
+     "aire",
+     0.25
+    ],
+    [
+     2.2,
+     "taco",
+     1
+    ],
+    [
+     4.0,
+     "choque",
+     1
+    ],
+    [
+     4.4,
+     "tronera",
+     0.9
+    ],
+    [
+     5.55,
+     "tronera",
+     0.8
+    ],
+    [
+     5.6,
+     "niega",
+     0.6
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/porque_seq",
+    "n": 181,
+    "brillo": 1.08,
+    "accion": "abajo",
+    "sub_y": 614
+   }
+  },
+  {
+   "titulo": "1. Pega más abajo",
+   "color": "#ffd54f",
+   "imagen": "baja",
+   "pildoras": [],
+   "vis": [],
+   "sonidos": [
+    [
+     0.15,
+     "globo",
+     0.3
+    ],
+    [
+     1.4,
+     "aire",
+     0.3
+    ],
+    [
+     3.15,
+     "idea",
+     0.4
+    ],
+    [
+     4.4,
+     "aire",
+     0.3
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/baja_seq",
+    "n": 188,
+    "brillo": 1.08,
+    "accion": "abajo",
+    "sub_y": 614
+   }
+  },
+  {
+   "titulo": "2. Tira firme",
+   "color": "#22c55e",
+   "imagen": "tiro",
+   "pildoras": [
+    [
+     "¡QUIETA! 🎱",
+     "quieta"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     1.15,
+     "taco",
+     1
+    ],
+    [
+     2.75,
+     "choque",
+     1
+    ],
+    [
+     3.14,
+     "tronera",
+     1
+    ],
+    [
+     3.2,
+     "campanitas",
+     0.5
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/tiro_seq",
+    "n": 136,
+    "brillo": 1.08,
+    "accion": "abajo",
+    "sub_y": 614
+   }
+  }
+ ],
+ "sube": 170
+}
