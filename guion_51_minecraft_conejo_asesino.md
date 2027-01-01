@@ -1,7 +1,7 @@
 # Short #51: ANIMALES DE MINECRAFT #4 (Minecraft)
 
 Video: teylor_minecraft_animales_4.mp4. Voz "Dario" de Cartesia vía Speko. Hecho con la plantilla nueva (pipeline/).
-YouTube: todavía no se ha subido.
+YouTube: https://www.youtube.com/watch?v=QqCMOcKwkhI (programado para el viernes 1 de enero de 2027, 6:00 p. m., hora de Colombia)
 
 ## Guion
 Nunca te acerques a este conejo de Minecraft.

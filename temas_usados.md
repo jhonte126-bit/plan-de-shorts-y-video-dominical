@@ -55,6 +55,8 @@ solo con un enfoque distinto (por ejemplo, "5 bugs de Minecraft") y 5 secretos 1
 - Misterios de brookhaven #3: Brookhaven: no te pares en esta tumba ⚰️ (Short #48: teylor_brookhaven_misterio_3.mp4)
 - Trucos de minecraft #1: Minecraft: fuegos artificiales de creeper 🎆 (Short #49: teylor_minecraft_truco_1.mp4)
 - Animales de minecraft #3: Minecraft: este panda café sí existe 🐼 (Short #50: teylor_minecraft_animales_3.mp4)
+- Animales de minecraft #4: Minecraft: nunca te acerques a este conejo 🐰 (Short #51: teylor_minecraft_animales_4.mp4)
+- Nunca hagas esto en minecraft #4: Minecraft: nunca vueles con este cohete 🚀 (Short #52: teylor_minecraft_nunca_4.mp4)
 
 ## Secretos ya contados (no repetir)
 ### GTA 6
@@ -367,3 +369,9 @@ solo con un enfoque distinto (por ejemplo, "5 bugs de Minecraft") y 5 secretos 1
 - Mortal Monday: 13 de septiembre de 1993, cuatro versiones el mismo día y tres millones de copias en tres semanas; en Nintendo la sangre era sudor gris y en Sega se activaba con una clave (ABACABB)
 - La audiencia del Senado del 9 de diciembre de 1993 llevó a crear la ESRB; en 2011 la jueza Elena Kagan lo mencionó en la Corte Suprema (7 contra 2)
 - A los actores les ofrecían tres mil dólares o una máquina; fueron a juicio y perdieron. Midway quebró en 2009 y Warner compró casi todo por unos 33 millones
+
+### Minecraft (Short #51)
+- El conejo asesino de Minecraft (The Killer Bunny) es blanco con ojos rojos horizontales, tumba en tres golpes sin armadura y ataca a los lobos; salía solo en las versiones de prueba de 2014 (1 de cada 1.000) y Jeb lo quitó por ser «una muerte al azar»; sigue en Java solo con un comando y sigue a quien lleve una zanahoria
+
+### Minecraft (Short #52)
+- En Minecraft, usar para volar con élitros un cohete que lleva estrella de fuegos artificiales hace que explote junto al jugador: hasta 7 puntos (tres corazones y medio) con una estrella y hasta 19 (nueve y medio) con siete; el cohete seguro es papel y pólvora sin estrella (salen 3)

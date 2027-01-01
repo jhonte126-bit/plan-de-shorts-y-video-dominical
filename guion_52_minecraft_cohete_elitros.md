@@ -1,7 +1,7 @@
 # Short #52: NUNCA HAGAS ESTO EN MINECRAFT #4 (Minecraft)
 
 Video: teylor_minecraft_nunca_4.mp4. Voz "Dario" de Cartesia vía Speko. Hecho con la plantilla nueva (pipeline/).
-YouTube: todavía no se ha subido.
+YouTube: https://www.youtube.com/watch?v=_8_r_vQKkEo (programado para el sábado 2 de enero de 2027, 12:00 p. m., hora de Colombia)
 
 ## Guion
 Nunca vueles con este cohete.
