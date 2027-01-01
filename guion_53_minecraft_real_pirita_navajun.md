@@ -1,7 +1,7 @@
 # Short #53: MINECRAFT EN LA VIDA REAL #2 (Minecraft)
 
 Video: teylor_minecraft_vida_real_2.mp4. Voz "Dario" de Cartesia vía Speko. Hecho con la plantilla nueva (pipeline/).
-YouTube: todavía no se ha subido.
+YouTube: https://www.youtube.com/watch?v=qVVIR-udpVc (programado para el sábado 2 de enero de 2027, 6:00 p. m., hora de Colombia)
 
 ## Guion
 Nadie talló este cubo.

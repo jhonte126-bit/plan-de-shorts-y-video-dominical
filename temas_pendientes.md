@@ -55,7 +55,7 @@ Por qué este orden: en los últimos 28 días lo que más retuvo fueron los jueg
 - #50 «ANIMALES DE MINECRAFT #3» (el panda café): viernes 1 de enero, 12:00 p. m. (https://www.youtube.com/watch?v=oHvowSoP7lI)
 - #51 «ANIMALES DE MINECRAFT #4» (el conejo asesino): viernes 1 de enero, 6:00 p. m. (https://www.youtube.com/watch?v=QqCMOcKwkhI)
 - #52 «NUNCA HAGAS ESTO EN MINECRAFT #4» (el cohete con estrella): sábado 2 de enero, 12:00 p. m. (https://www.youtube.com/watch?v=_8_r_vQKkEo)
-- #53 «MINECRAFT EN LA VIDA REAL #2» (la pirita de Navajún): sábado 2 de enero, 6:00 p. m. (terminado, en borrador)
+- #53 «MINECRAFT EN LA VIDA REAL #2» (la pirita de Navajún): sábado 2 de enero, 6:00 p. m. (https://www.youtube.com/watch?v=qVVIR-udpVc)
 - Video largo #4, historia de Mortal Kombat (documental 3D): domingo 3 de enero, 3:00 p. m. (https://www.youtube.com/watch?v=sdG4ep1EaTY)
 - #54 «MISTERIOS DE BROOKHAVEN #4» (el tercer piso prohibido): lunes 4 de enero, 12:00 p. m. (listo; en borrador, se publica el 2 de enero a las 3 a. m. con el cupo nuevo)
 - #55 «NUNCA HAGAS ESTO EN MINECRAFT #5» (el aldeano y el rayo): lunes 4 de enero, 6:00 p. m. (listo; en borrador, se publica el 2 de enero a las 3 a. m. con el cupo nuevo)

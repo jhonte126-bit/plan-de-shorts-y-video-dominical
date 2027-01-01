@@ -57,6 +57,7 @@ solo con un enfoque distinto (por ejemplo, "5 bugs de Minecraft") y 5 secretos 1
 - Animales de minecraft #3: Minecraft: este panda café sí existe 🐼 (Short #50: teylor_minecraft_animales_3.mp4)
 - Animales de minecraft #4: Minecraft: nunca te acerques a este conejo 🐰 (Short #51: teylor_minecraft_animales_4.mp4)
 - Nunca hagas esto en minecraft #4: Minecraft: nunca vueles con este cohete 🚀 (Short #52: teylor_minecraft_nunca_4.mp4)
+- Minecraft en la vida real #2: Minecraft: nadie talló este cubo 🟨 (Short #53: teylor_minecraft_vida_real_2.mp4)
 
 ## Secretos ya contados (no repetir)
 ### GTA 6
@@ -375,3 +376,6 @@ solo con un enfoque distinto (por ejemplo, "5 bugs de Minecraft") y 5 secretos 1
 
 ### Minecraft (Short #52)
 - En Minecraft, usar para volar con élitros un cohete que lleva estrella de fuegos artificiales hace que explote junto al jugador: hasta 7 puntos (tres corazones y medio) con una estrella y hasta 19 (nueve y medio) con siete; el cohete seguro es papel y pólvora sin estrella (salen 3)
+
+### Minecraft (Short #53)
+- Los cubos de pirita de Navajún (La Rioja, España) son naturales: el «oro de los tontos» crece en forma de cubo por el orden de sus átomos, se saca a mano, el pueblo tenía 9 habitantes en 2021 y se cuenta que los pastores los lanzaban con honda contra los lobos («cantalobos»)
