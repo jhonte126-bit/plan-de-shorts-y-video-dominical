@@ -47,11 +47,14 @@ Reglas de la casa (pedidas por el dueño del canal):
 Fuentes: facebook.com/business/help/1348682518563619 (contenido), /1049081556813520 (programa), /169845596919485 (socios), transparency.meta.com (etiqueta de IA).
 
 ## Próximos temas
-Hechos: 1 bola fantasma (publicado 30 dic 2026) · 2 tiro de banda, la X (publicado 31 dic 2026, facebook.com/reel/1489339903319804; `02_tiro_de_banda`, escena `billar2.html`) · 3 la blanca se va a la tronera (programado 1 ene 2027, 7:00 a. m.; `03_la_blanca_se_va`, escena `billar3.html`)
+Hechos: 1 bola fantasma (publicado 30 dic 2026) · 2 tiro de banda, la X (publicado 31 dic 2026, facebook.com/reel/1489339903319804; `02_tiro_de_banda`, escena `billar2.html`) · 3 la blanca se va a la tronera (publicado 1 ene 2027, facebook.com/reel/1175154861981686; `03_la_blanca_se_va`, escena `billar3.html`)
 
 **Qué se cambió en cada uno**
 - Vistas medidas el 31 dic 2026, 8:20 a. m.: reel 1 = 980 en un día; reel 2 = 133 recién salido.
 - Reel 3: por primera vez sale una **persona atacando** (pedido por el dueño del canal), dura menos (26,7 s en vez de 32) y tiene 3 partes en vez de 4. Pendiente: comparar sus vistas con las de los reels 1 y 2 a la misma edad.
 - El jugador (`jugador()` y `ataque()` en `billar3.html`) se puede reutilizar: ataca, se lamenta y celebra.
+- Para el reel 4: poner la invitación a seguir también a mitad del video (31 dic 2026: 1.336 vistas en 28 días y solo 1 seguidor nuevo).
+
+**Monetización (revisado el 31 dic 2026):** página tipo Creador, en regla, recomendaciones activas, 142 seguidores; estado "aún no cumple los requisitos". El programa es por invitación y Meta no publica un mínimo de seguidores. Meta propia, no de Facebook: 500 seguidores.
 
 Siguen: 4. La bola tapada: cómo salvarla · 5. ¿Las bolas de billar explotaban? (el mito)
