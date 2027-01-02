@@ -8,7 +8,8 @@ moneda cuando termina un contador y al llegar al cierre, tic de reloj por cada a
 Las escenas 3D pueden pedir sonidos con nombre: resortera, estira, madera, explosion, disparo, fuego,
 lapiz, papel, niega, cascabel, idea, motor, cohete, moneda, fallo, portal, rayo, ascensor, apagon, susto, globo,
 agua, ladrido, lancha, retro, rugido, guitarra, meteoro, salto, bloque, telefono, cajita, aire, maullido, miau2, ronroneo, burbujas, aplauso, campanitas,
-zumbido, zumba2, sello, marchita, miel, gotera, cristal, vapor, grito, grito2, balido, balido2, balido3, cuerno, cuerno2, cuerno3, cuerno4, viento, hielo.
+zumbido, zumba2, sello, marchita, miel, gotera, cristal, vapor, grito, grito2, balido, balido2, balido3, cuerno, cuerno2, cuerno3, cuerno4, viento, hielo,
+spray, silbato, tren, bocina, teclado, monedas, mareo.
 """
 import json, math, os, random, struct, sys, wave
 
@@ -422,11 +423,49 @@ def s_hielo():  # hielo que cruje y se abre: chasquidos secos con brillo de cris
     return suma(*L, tono(lambda x: 92 - 30 * x, 0.5, 0.22, 7))
 
 
+def s_spray():  # lata de pintura: dos golpecitos de la bolita y el chorro
+    return suma(tono(lambda x: 2300, 0.05, 0.16, 70), tarde(0.09, tono(lambda x: 2600, 0.05, 0.14, 70)), tarde(0.16, ruido(0.6, lambda x: 0.92, lambda x: 0.17 * min(1, x * 22) * min(1, (0.6 - x) * 9), 61)))
+
+
+def s_silbato():  # silbato de guardia, con su bolita que tiembla
+    return _n(0.5, lambda x: 0.15 * min(1, x * 40) * min(1, (0.5 - x) * 12) * (math.sin(2 * math.pi * (2350 * x + 7 * math.sin(2 * math.pi * 38 * x))) + 0.45 * math.sin(2 * math.pi * 2790 * x)) * (0.7 + 0.3 * math.sin(2 * math.pi * 38 * x)))
+
+
+def s_tren():  # tren que pasa de cerca: retumbo, aire y traqueteo de las ruedas en las uniones
+    D = 1.25; e = lambda x: math.sin(math.pi * min(1, x / D)) ** 1.3
+    L = [ruido(D, lambda x: 0.05 + 0.22 * e(x), lambda x: 1.5 * e(x), 62), _n(D, lambda x: 0.26 * e(x) * math.sin(2 * math.pi * 52 * x))]
+    for i, t in enumerate((0.2, 0.3, 0.5, 0.6, 0.8, 0.9)): L.append(tarde(t, suma(tono(lambda x: 210 - 500 * x, 0.1, 0.32 * e(t), 32), ruido(0.05, lambda x: 0.6, lambda x, t=t: 0.5 * e(t) * math.exp(-70 * x), 63 + i))))
+    return suma(*L)
+
+
+def s_bocina():  # bocina de tren a lo lejos: acorde de dos notas
+    return _n(0.95, lambda x: 0.10 * min(1, x * 18) * min(1, (0.95 - x) * 5) * sum(math.sin(2 * math.pi * f * k * x) / k for f in (311, 370, 466) for k in (1, 2, 3)) * 0.6)
+
+
+def s_teclado():  # dedos que escriben rápido en la pantalla
+    random.seed(64); L = []; t = 0.0
+    for i in range(9):
+        L.append(tarde(t, suma(ruido(0.03, lambda x: 0.8, lambda x: 0.34 * math.exp(-130 * x), 70 + i), tono(lambda x, f=random.uniform(900, 1300): f, 0.03, 0.13, 90)))); t += random.uniform(0.06, 0.12)
+    return suma(*L)
+
+
+def s_monedas():  # racha de monedas, cada una un poco más aguda
+    return suma(*[tarde(i * 0.085, suma(sq(880 * 1.06 ** i, 0.05, 0.10, 16), tarde(0.045, sq(1175 * 1.06 ** i, 0.16, 0.10, 14)))) for i in range(7)])
+
+
+def s_mareo():  # el mundo da vueltas: silbido que sube y baja cada vez más lento
+    return _n(1.1, lambda x: 0.17 * math.sin(math.pi * min(1, x / 1.1)) * math.sin(2 * math.pi * (430 * x - 95 * x * x + 9 * math.sin(2 * math.pi * 4.2 * x))))
+
+
 _mem = {}
 for t, nombre, vol in ev.get('sonidos', []):
     if nombre not in _mem: _mem[nombre] = globals()['s_' + nombre]()
     add(t, [v * vol for v in _mem[nombre]])
-for t in ev.get('scenes', []): add(t - 0.12, whoosh())
+if ev.get('cambio'):  # el documental puede pedir otro sonido al cambiar de capítulo: "cambio": ["tren", 0.55, 0.9] = nombre, segundos antes y volumen
+    _c = [v * ev['cambio'][2] for v in globals()['s_' + ev['cambio'][0]]()]
+    for t in ev.get('scenes', []): add(t - ev['cambio'][1], _c)
+else:
+    for t in ev.get('scenes', []): add(t - 0.12, whoosh())
 for t in ev.get('pops', []): add(t, pop())
 for t in ev.get('coins', []): moneda(t)
 for t in ev.get('ticks', []): add(t, sq(2600, 0.025, 0.07, 160))  # tic de reloj por cada año de la línea de tiempo

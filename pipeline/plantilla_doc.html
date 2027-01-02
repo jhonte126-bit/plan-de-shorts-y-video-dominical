@@ -47,7 +47,7 @@ const pinta=w=>{const n=norm(w);return /\d/.test(n)||KW.includes(n)?`<span style
 // --- eventos para los efectos de sonido ---
 const E=V.efectos||{},SON=(V.sonidos||[]).slice();
 TOM.forEach(o=>(E[o.clave]||[]).forEach(([a,n,v])=>{const t=o.t+(a-o.ini)/o.vel;if(t>=o.t-.05&&t<o.fin)SON.push([+t.toFixed(3),n,v??.6]);}));
-window.EVENTS={hits:[0],scenes:CAP.slice(1).map(c=>c.t),pops:[...(V.nombres||[]),...(V.citas||[]),...(V.notas||[])].map(x=>x.t).sort((a,b)=>a-b),coins:[],ticks:(V.anos||[]).filter(a=>a[1]&&!a[2]).map(a=>a[0]),sonidos:SON.sort((a,b)=>a[0]-b[0]),outro:V.outro_t||VOZ_FIN,total:TOTAL};
+window.EVENTS={hits:[0],scenes:CAP.slice(1).map(c=>c.t),cambio:V.sonido_cambio,pops:[...(V.nombres||[]),...(V.citas||[]),...(V.notas||[])].map(x=>x.t).sort((a,b)=>a-b),coins:[],ticks:(V.anos||[]).filter(a=>a[1]&&!a[2]).map(a=>a[0]),sonidos:SON.sort((a,b)=>a[0]-b[0]),outro:V.outro_t||VOZ_FIN,total:TOTAL};
 window.CHAPTERS=CAP.map((c,i)=>({t:c.t,n:i,titulo:c.titulo}));
 
 // --- cuadros de las escenas ---
@@ -75,7 +75,7 @@ async function render(t){
  // capítulo
  if(ci>0&&lt<4.4&&!fin){const a=easeOut((lt-.15)/.45),s=1-suave((lt-3.9)/.45),x=60-(1-a)*90;
   h+=`<div style="position:absolute;left:0;top:0;width:1500px;height:330px;background:linear-gradient(120deg,rgba(5,7,13,.86) 0%,rgba(5,7,13,.5) 42%,rgba(5,7,13,0) 72%);-webkit-mask-image:linear-gradient(180deg,#000 35%,transparent);opacity:${(a*s).toFixed(3)}"></div><div style="position:absolute;left:${x.toFixed(1)}px;top:50px;opacity:${(clamp(a*1.2)*s).toFixed(3)}"><div style="display:flex;gap:26px;align-items:stretch"><div style="width:12px;border-radius:6px;background:${c.color||V.color}"></div><div><div class="t" style="font-size:32px;font-weight:900;letter-spacing:5px;color:${c.color||V.color}">CAPÍTULO ${ci}</div><br><div class="t" style="font-size:70px;font-weight:900;line-height:1.08;white-space:nowrap">${esc(c.titulo)}</div></div></div></div>`;}
- if(ci>0&&lt<.55){const f=suave(lt/.5),x=-1100+f*3500;h+=`<div style="position:absolute;top:-100px;left:${x.toFixed(0)}px;width:760px;height:1300px;background:linear-gradient(90deg,transparent,${c.color||V.color} 40%,${c.color||V.color} 60%,transparent);transform:skewX(-18deg);opacity:${(.85*(1-clamp((lt-.35)/.2))).toFixed(3)}"></div>`;}
+ if(ci>0&&lt<.55&&!V.sin_barrido){const f=suave(lt/.5),x=-1100+f*3500;h+=`<div style="position:absolute;top:-100px;left:${x.toFixed(0)}px;width:760px;height:1300px;background:linear-gradient(90deg,transparent,${c.color||V.color} 40%,${c.color||V.color} 60%,transparent);transform:skewX(-18deg);opacity:${(.85*(1-clamp((lt-.35)/.2))).toFixed(3)}"></div>`;}
  // nombres
  (V.nombres||[]).forEach(n=>{const d=t-n.t;if(d<0||d>=n.d)return;const a=back(d/.35),s=1-suave((d-n.d+.25)/.25);
   h+=`<div style="position:absolute;left:${n.x-360}px;top:${n.y}px;width:720px;text-align:center;opacity:${s.toFixed(3)}"><div class="t" style="transform:scale(${a.toFixed(3)});transform-origin:50% 100%;background:rgba(5,7,13,.86);border:4px solid ${n.color||'#fff'};border-radius:16px;padding:12px 28px;white-space:nowrap"><div style="font-size:42px;font-weight:900;line-height:1.1">${esc(n.texto)}</div>${n.sub?`<div style="font-size:26px;font-weight:700;color:rgba(255,255,255,.82);line-height:1.25">${esc(n.sub)}</div>`:''}</div></div>`;});

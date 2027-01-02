@@ -28,5 +28,3122 @@
   "dentro": 0.3,
   "inicio": 0.04
  },
- "modo": "documental"
+ "modo": "documental",
+ "sin_barrido": true,
+ "sonido_cambio": [
+  "tren",
+  0.62,
+  0.85
+ ],
+ "titulo": "Subway Surfers empezó como una tarea | La historia completa",
+ "capitulos": [
+  {
+   "t": 0.002,
+   "titulo": "La tarea",
+   "color": "#facc15"
+  },
+  {
+   "t": 43.2,
+   "titulo": "Cuatro compañeros",
+   "color": "#38bdf8"
+  },
+  {
+   "t": 93.237,
+   "titulo": "Dos letras y dos letras",
+   "color": "#2dd4bf"
+  },
+  {
+   "t": 137.776,
+   "titulo": "La llamada",
+   "color": "#f59e0b"
+  },
+  {
+   "t": 187.736,
+   "titulo": "Cinco meses",
+   "color": "#a78bfa"
+  },
+  {
+   "t": 236.448,
+   "titulo": "Con todo y errores",
+   "color": "#fb7185"
+  },
+  {
+   "t": 285.357,
+   "titulo": "La vía torcida",
+   "color": "#f97316"
+  },
+  {
+   "t": 339.378,
+   "titulo": "Una ciudad cada tres semanas",
+   "color": "#34d399"
+  },
+  {
+   "t": 386.58,
+   "titulo": "Lo que se quedó guardado",
+   "color": "#22d3ee"
+  },
+  {
+   "t": 441.599,
+   "titulo": "El día que borraron todo",
+   "color": "#ef4444"
+  },
+  {
+   "t": 487.325,
+   "titulo": "Mil millones",
+   "color": "#facc15"
+  },
+  {
+   "t": 523.038,
+   "titulo": "La historia que nunca pasó",
+   "color": "#94a3b8"
+  },
+  {
+   "t": 575.127,
+   "titulo": "Empezar de cero",
+   "color": "#60a5fa"
+  },
+  {
+   "t": 618.309,
+   "titulo": "No, gracias",
+   "color": "#c084fc"
+  },
+  {
+   "t": 657.78,
+   "titulo": "La mitad de abajo",
+   "color": "#f472b6"
+  },
+  {
+   "t": 712.066,
+   "titulo": "La ciudad que falta",
+   "color": "#fbbf24"
+  }
+ ],
+ "tomas": [
+  {
+   "t": 0.002,
+   "clave": "abre"
+  },
+  {
+   "t": 2.15,
+   "clave": "cuatro"
+  },
+  {
+   "t": 7.9,
+   "clave": "corto"
+  },
+  {
+   "t": 13.1,
+   "clave": "millones"
+  },
+  {
+   "t": 17.2,
+   "clave": "cuatromil"
+  },
+  {
+   "t": 23.5,
+   "clave": "avmareo"
+  },
+  {
+   "t": 26.98,
+   "clave": "avborra"
+  },
+  {
+   "t": 29.4,
+   "clave": "avrumor"
+  },
+  {
+   "t": 32.5,
+   "clave": "avoferta"
+  },
+  {
+   "t": 36.0,
+   "clave": "split"
+  },
+  {
+   "t": 43.2,
+   "clave": "pueblo"
+  },
+  {
+   "t": 50.05,
+   "clave": "taller"
+  },
+  {
+   "t": 52.28,
+   "clave": "loscuatro"
+  },
+  {
+   "t": 59.4,
+   "clave": "balon"
+  },
+  {
+   "t": 66.25,
+   "clave": "dibujan"
+  },
+  {
+   "t": 69.2,
+   "clave": "titulo1"
+  },
+  {
+   "t": 72.3,
+   "clave": "pinta"
+  },
+  {
+   "t": 74.85,
+   "clave": "aparece"
+  },
+  {
+   "t": 76.5,
+   "clave": "persec"
+  },
+  {
+   "t": 77.95,
+   "clave": "hamburgo"
+  },
+  {
+   "t": 82.8,
+   "clave": "compara"
+  },
+  {
+   "t": 88.25,
+   "clave": "pelis"
+  },
+  {
+   "t": 93.237,
+   "clave": "copen"
+  },
+  {
+   "t": 97.95,
+   "clave": "sybo"
+  },
+  {
+   "t": 107.05,
+   "clave": "smart"
+  },
+  {
+   "t": 110.8,
+   "clave": "mano"
+  },
+  {
+   "t": 114.8,
+   "clave": "piratas"
+  },
+  {
+   "t": 122.0,
+   "clave": "cosmic"
+  },
+  {
+   "t": 126.8,
+   "clave": "nadie"
+  },
+  {
+   "t": 128.3,
+   "clave": "plata"
+  },
+  {
+   "t": 134.0,
+   "clave": "cajon"
+  },
+  {
+   "t": 137.776,
+   "clave": "kiloo"
+  },
+  {
+   "t": 143.1,
+   "clave": "nokia"
+  },
+  {
+   "t": 146.5,
+   "clave": "monstruo"
+  },
+  {
+   "t": 150.05,
+   "clave": "unomas"
+  },
+  {
+   "t": 157.4,
+   "clave": "ve"
+  },
+  {
+   "t": 161.75,
+   "clave": "dijo"
+  },
+  {
+   "t": 165.75,
+   "clave": "dedos"
+  },
+  {
+   "t": 170.7,
+   "clave": "hallan"
+  },
+  {
+   "t": 175.45,
+   "clave": "templo"
+  },
+  {
+   "t": 180.15,
+   "clave": "dequ"
+  },
+  {
+   "t": 182.85,
+   "clave": "llama"
+  },
+  {
+   "t": 187.736,
+   "clave": "calen"
+  },
+  {
+   "t": 191.05,
+   "clave": "ganas"
+  },
+  {
+   "t": 197.1,
+   "clave": "trece"
+  },
+  {
+   "t": 201.8,
+   "clave": "trencph"
+  },
+  {
+   "t": 206.4,
+   "clave": "vester"
+  },
+  {
+   "t": 212.2,
+   "clave": "style"
+  },
+  {
+   "t": 217.55,
+   "clave": "letras"
+  },
+  {
+   "t": 222.5,
+   "clave": "afan"
+  },
+  {
+   "t": 229.6,
+   "clave": "sale12"
+  },
+  {
+   "t": 236.448,
+   "clave": "errores"
+  },
+  {
+   "t": 240.9,
+   "clave": "empuja"
+  },
+  {
+   "t": 243.7,
+   "clave": "dosdedos"
+  },
+  {
+   "t": 248.6,
+   "clave": "critico"
+  },
+  {
+   "t": 251.1,
+   "clave": "estrellas"
+  },
+  {
+   "t": 259.35,
+   "clave": "millon"
+  },
+  {
+   "t": 265.4,
+   "clave": "swipe"
+  },
+  {
+   "t": 271.3,
+   "clave": "undedo"
+  },
+  {
+   "t": 272.65,
+   "clave": "nogana"
+  },
+  {
+   "t": 278.4,
+   "clave": "atrapan"
+  },
+  {
+   "t": 281.35,
+   "clave": "lejos"
+  },
+  {
+   "t": 285.357,
+   "clave": "raro"
+  },
+  {
+   "t": 288.25,
+   "clave": "curvas"
+  },
+  {
+   "t": 297.25,
+   "clave": "trabado"
+  },
+  {
+   "t": 305.75,
+   "clave": "arregla"
+  },
+  {
+   "t": 312.25,
+   "clave": "furia"
+  },
+  {
+   "t": 318.05,
+   "clave": "mareo"
+  },
+  {
+   "t": 321.05,
+   "clave": "diezm"
+  },
+  {
+   "t": 325.85,
+   "clave": "quitan"
+  },
+  {
+   "t": 328.45,
+   "clave": "leccion"
+  },
+  {
+   "t": 334.8,
+   "clave": "escucha"
+  },
+  {
+   "t": 339.378,
+   "clave": "igual"
+  },
+  {
+   "t": 344.95,
+   "clave": "cambia"
+  },
+  {
+   "t": 353.7,
+   "clave": "ny"
+  },
+  {
+   "t": 357.45,
+   "clave": "gira"
+  },
+  {
+   "t": 364.1,
+   "clave": "cartas"
+  },
+  {
+   "t": 369.3,
+   "clave": "masque"
+  },
+  {
+   "t": 373.25,
+   "clave": "latam"
+  },
+  {
+   "t": 380.05,
+   "clave": "setenta"
+  },
+  {
+   "t": 386.58,
+   "clave": "arriba"
+  },
+  {
+   "t": 394.3,
+   "clave": "skate"
+  },
+  {
+   "t": 402.9,
+   "clave": "pruebas"
+  },
+  {
+   "t": 408.4,
+   "clave": "reyes"
+  },
+  {
+   "t": 417.5,
+   "clave": "espia"
+  },
+  {
+   "t": 424.2,
+   "clave": "sisal"
+  },
+  {
+   "t": 427.05,
+   "clave": "concurso"
+  },
+  {
+   "t": 433.5,
+   "clave": "siembra"
+  },
+  {
+   "t": 441.599,
+   "clave": "crece"
+  },
+  {
+   "t": 447.05,
+   "clave": "camisetas"
+  },
+  {
+   "t": 452.4,
+   "clave": "banco"
+  },
+  {
+   "t": 460.4,
+   "clave": "jefe"
+  },
+  {
+   "t": 463.5,
+   "clave": "quien"
+  },
+  {
+   "t": 467.55,
+   "clave": "borra"
+  },
+  {
+   "t": 472.7,
+   "clave": "charla"
+  },
+  {
+   "t": 478.7,
+   "clave": "recupera"
+  },
+  {
+   "t": 482.3,
+   "clave": "acaba"
+  },
+  {
+   "t": 487.325,
+   "clave": "marzo"
+  },
+  {
+   "t": 491.95,
+   "clave": "milm"
+  },
+  {
+   "t": 497.35,
+   "clave": "decada"
+  },
+  {
+   "t": 503.8,
+   "clave": "numero1"
+  },
+  {
+   "t": 509.4,
+   "clave": "serie"
+  },
+  {
+   "t": 517.5,
+   "clave": "vuelta"
+  },
+  {
+   "t": 523.038,
+   "clave": "tuit"
+  },
+  {
+   "t": 534.05,
+   "clave": "viral"
+  },
+  {
+   "t": 536.0,
+   "clave": "piezas"
+  },
+  {
+   "t": 541.8,
+   "clave": "falta"
+  },
+  {
+   "t": 544.2,
+   "clave": "oficial"
+  },
+  {
+   "t": 549.7,
+   "clave": "medios"
+  },
+  {
+   "t": 552.5,
+   "clave": "borro"
+  },
+  {
+   "t": 559.15,
+   "clave": "nunca"
+  },
+  {
+   "t": 565.45,
+   "clave": "peligro"
+  },
+  {
+   "t": 567.75,
+   "clave": "choca"
+  },
+  {
+   "t": 571.55,
+   "clave": "novida"
+  },
+  {
+   "t": 575.127,
+   "clave": "contrato"
+  },
+  {
+   "t": 582.5,
+   "clave": "paz"
+  },
+  {
+   "t": 586.2,
+   "clave": "enredo"
+  },
+  {
+   "t": 591.5,
+   "clave": "decero"
+  },
+  {
+   "t": 598.45,
+   "clave": "duele"
+  },
+  {
+   "t": 603.0,
+   "clave": "metro"
+  },
+  {
+   "t": 608.3,
+   "clave": "despide"
+  },
+  {
+   "t": 614.4,
+   "clave": "unosolo"
+  },
+  {
+   "t": 618.309,
+   "clave": "quieren"
+  },
+  {
+   "t": 624.3,
+   "clave": "cincuenta"
+  },
+  {
+   "t": 628.35,
+   "clave": "nono"
+  },
+  {
+   "t": 632.85,
+   "clave": "cuenta2"
+  },
+  {
+   "t": 636.1,
+   "clave": "cinco"
+  },
+  {
+   "t": 642.9,
+   "clave": "levanta"
+  },
+  {
+   "t": 649.4,
+   "clave": "gana"
+  },
+  {
+   "t": 655.1,
+   "clave": "secreto2"
+  },
+  {
+   "t": 657.78,
+   "clave": "diezanos"
+  },
+  {
+   "t": 663.6,
+   "clave": "culpables"
+  },
+  {
+   "t": 664.9,
+   "clave": "reto"
+  },
+  {
+   "t": 668.25,
+   "clave": "inventan"
+  },
+  {
+   "t": 669.8,
+   "clave": "guardado14"
+  },
+  {
+   "t": 676.5,
+   "clave": "mitad"
+  },
+  {
+   "t": 678.1,
+   "clave": "arribaa"
+  },
+  {
+   "t": 683.45,
+   "clave": "abajo"
+  },
+  {
+   "t": 686.4,
+   "clave": "truco"
+  },
+  {
+   "t": 693.3,
+   "clave": "dedoq"
+  },
+  {
+   "t": 698.9,
+   "clave": "burla"
+  },
+  {
+   "t": 702.2,
+   "clave": "respuesta"
+  },
+  {
+   "t": 707.2,
+   "clave": "horas"
+  },
+  {
+   "t": 712.066,
+   "clave": "city"
+  },
+  {
+   "t": 721.25,
+   "clave": "rival"
+  },
+  {
+   "t": 723.05,
+   "clave": "veces"
+  },
+  {
+   "t": 726.95,
+   "clave": "contra"
+  },
+  {
+   "t": 729.6,
+   "clave": "filip"
+  },
+  {
+   "t": 732.85,
+   "clave": "lista"
+  },
+  {
+   "t": 740.0,
+   "clave": "colombia"
+  },
+  {
+   "t": 745.95,
+   "clave": "tarea2"
+  },
+  {
+   "t": 749.65,
+   "clave": "pereza"
+  },
+  {
+   "t": 752.75,
+   "clave": "pinto"
+  },
+  {
+   "t": 755.0,
+   "clave": "proximo"
+  },
+  {
+   "t": 760.3,
+   "clave": "final"
+  }
+ ],
+ "anos": [
+  [
+   3.0,
+   "2009"
+  ],
+  [
+   13.2,
+   "2012"
+  ],
+  [
+   17.2,
+   null
+  ],
+  [
+   43.9,
+   "2009"
+  ],
+  [
+   93.9,
+   "2010"
+  ],
+  [
+   138.8,
+   "2011"
+  ],
+  [
+   214.6,
+   "1983"
+  ],
+  [
+   217.5,
+   "2011"
+  ],
+  [
+   230.5,
+   "2012"
+  ],
+  [
+   325.5,
+   null
+  ],
+  [
+   356.3,
+   "2013"
+  ],
+  [
+   364.6,
+   null
+  ],
+  [
+   409.5,
+   "2016"
+  ],
+  [
+   424.2,
+   null
+  ],
+  [
+   427.2,
+   "2021"
+  ],
+  [
+   433.5,
+   null
+  ],
+  [
+   487.8,
+   "2018"
+  ],
+  [
+   497.4,
+   "2019"
+  ],
+  [
+   513.8,
+   "2018"
+  ],
+  [
+   524.5,
+   "2020"
+  ],
+  [
+   559.1,
+   null
+  ],
+  [
+   564.6,
+   "2009"
+  ],
+  [
+   565.5,
+   null
+  ],
+  [
+   575.6,
+   "2020"
+  ],
+  [
+   602.9,
+   null
+  ],
+  [
+   604.0,
+   "2022"
+  ],
+  [
+   608.6,
+   "2023"
+  ],
+  [
+   614.4,
+   null
+  ],
+  [
+   633.8,
+   "2021"
+  ],
+  [
+   649.9,
+   "2022"
+  ],
+  [
+   672.6,
+   "2014"
+  ],
+  [
+   676.3,
+   "2022"
+  ],
+  [
+   686.2,
+   null
+  ],
+  [
+   712.6,
+   "2026"
+  ],
+  [
+   729.6,
+   null
+  ]
+ ],
+ "nombres": [],
+ "citas": [],
+ "notas": [
+  {
+   "t": 147.1,
+   "d": 2.6,
+   "texto": "Se llamaba Bullet Time"
+  },
+  {
+   "t": 251.3,
+   "d": 2.6,
+   "texto": "Reseña de 2012"
+  },
+  {
+   "t": 434.2,
+   "d": 3.4,
+   "texto": "Con la organización Ecologi"
+  },
+  {
+   "t": 614.5,
+   "d": 2.5,
+   "texto": "La marca volvió después con otros juegos"
+  },
+  {
+   "t": 672.2,
+   "d": 3.0,
+   "texto": "Se llamaba Duels"
+  },
+  {
+   "t": 724.0,
+   "d": 2.8,
+   "texto": "Según PocketGamer.biz, 2026"
+  },
+  {
+   "t": 736.6,
+   "d": 3.0,
+   "texto": "Listas de destinos de la comunidad"
+  }
+ ],
+ "efectos": {
+  "abre": [
+   [
+    0.098,
+    "tren",
+    0.7
+   ],
+   [
+    1.498,
+    "papel",
+    0.4
+   ]
+  ],
+  "cuatro": [
+   [
+    3.85,
+    "papel",
+    0.4
+   ]
+  ],
+  "corto": [
+   [
+    1.0,
+    "spray",
+    0.6
+   ],
+   [
+    2.1,
+    "silbato",
+    0.5
+   ],
+   [
+    4.1,
+    "ladrido",
+    0.45
+   ]
+  ],
+  "millones": [
+   [
+    2.5,
+    "globo",
+    0.35
+   ]
+  ],
+  "cuatromil": [
+   [
+    1.7,
+    "monedas",
+    0.4
+   ],
+   [
+    5.3,
+    "idea",
+    0.4
+   ]
+  ],
+  "avmareo": [
+   [
+    2.3,
+    "mareo",
+    0.5
+   ]
+  ],
+  "avborra": [
+   [
+    1.02,
+    "apagon",
+    0.5
+   ]
+  ],
+  "avrumor": [
+   [
+    0.9,
+    "susto",
+    0.3
+   ]
+  ],
+  "avoferta": [
+   [
+    0.8,
+    "moneda",
+    0.4
+   ],
+   [
+    1.4,
+    "niega",
+    0.4
+   ]
+  ],
+  "split": [
+   [
+    1.8,
+    "idea",
+    0.3
+   ],
+   [
+    3.0,
+    "retro",
+    0.35
+   ]
+  ],
+  "taller": [
+   [
+    0.05,
+    "lapiz",
+    0.5
+   ]
+  ],
+  "loscuatro": [
+   [
+    0.72,
+    "globo",
+    0.3
+   ],
+   [
+    2.02,
+    "globo",
+    0.3
+   ],
+   [
+    5.62,
+    "globo",
+    0.3
+   ],
+   [
+    6.42,
+    "globo",
+    0.3
+   ]
+  ],
+  "balon": [
+   [
+    3.4,
+    "bloque",
+    0.35
+   ],
+   [
+    4.8,
+    "spray",
+    0.45
+   ],
+   [
+    5.9,
+    "lapiz",
+    0.4
+   ]
+  ],
+  "dibujan": [
+   [
+    1.45,
+    "lapiz",
+    0.5
+   ]
+  ],
+  "titulo1": [
+   [
+    1.7,
+    "sello",
+    0.5
+   ]
+  ],
+  "pinta": [
+   [
+    1.4,
+    "spray",
+    0.6
+   ]
+  ],
+  "aparece": [
+   [
+    0.05,
+    "silbato",
+    0.5
+   ],
+   [
+    1.05,
+    "ladrido",
+    0.5
+   ]
+  ],
+  "persec": [
+   [
+    0.6,
+    "salto",
+    0.3
+   ]
+  ],
+  "hamburgo": [
+   [
+    1.65,
+    "aplauso",
+    0.5
+   ],
+   [
+    2.15,
+    "campanitas",
+    0.3
+   ]
+  ],
+  "compara": [
+   [
+    0.9,
+    "retro",
+    0.3
+   ],
+   [
+    4.4,
+    "idea",
+    0.5
+   ]
+  ],
+  "pelis": [
+   [
+    3.35,
+    "madera",
+    0.3
+   ]
+  ],
+  "copen": [
+   [
+    3.563,
+    "madera",
+    0.3
+   ]
+  ],
+  "sybo": [
+   [
+    3.25,
+    "bloque",
+    0.4
+   ],
+   [
+    3.85,
+    "bloque",
+    0.4
+   ],
+   [
+    6.05,
+    "bloque",
+    0.4
+   ],
+   [
+    6.75,
+    "bloque",
+    0.4
+   ],
+   [
+    8.15,
+    "explosion",
+    0.35
+   ]
+  ],
+  "smart": [
+   [
+    2.45,
+    "campanitas",
+    0.4
+   ]
+  ],
+  "mano": [
+   [
+    2.8,
+    "lapiz",
+    0.45
+   ]
+  ],
+  "piratas": [
+   [
+    2.8,
+    "niega",
+    0.35
+   ],
+   [
+    6.4,
+    "agua",
+    0.5
+   ]
+  ],
+  "cosmic": [
+   [
+    1.8,
+    "motor",
+    0.3
+   ]
+  ],
+  "nadie": [
+   [
+    0.5,
+    "gotera",
+    0.5
+   ]
+  ],
+  "plata": [
+   [
+    2.7,
+    "salto",
+    0.4
+   ],
+   [
+    3.3,
+    "salto",
+    0.4
+   ],
+   [
+    4.7,
+    "fallo",
+    0.35
+   ]
+  ],
+  "cajon": [
+   [
+    2.3,
+    "madera",
+    0.35
+   ]
+  ],
+  "kiloo": [
+   [
+    4.124,
+    "telefono",
+    0.35
+   ]
+  ],
+  "nokia": [
+   [
+    1.0,
+    "retro",
+    0.25
+   ],
+   [
+    2.5,
+    "teclado",
+    0.5
+   ]
+  ],
+  "monstruo": [
+   [
+    1.0,
+    "rugido",
+    0.4
+   ]
+  ],
+  "unomas": [
+   [
+    0.05,
+    "telefono",
+    0.5
+   ],
+   [
+    5.45,
+    "bloque",
+    0.4
+   ],
+   [
+    5.95,
+    "bloque",
+    0.4
+   ],
+   [
+    6.65,
+    "campanitas",
+    0.5
+   ]
+  ],
+  "ve": [
+   [
+    3.0,
+    "idea",
+    0.3
+   ]
+  ],
+  "dijo": [
+   [
+    1.55,
+    "aplauso",
+    0.4
+   ]
+  ],
+  "dedos": [
+   [
+    2.45,
+    "aire",
+    0.3
+   ],
+   [
+    3.55,
+    "aire",
+    0.4
+   ]
+  ],
+  "hallan": [
+   [
+    0.7,
+    "idea",
+    0.35
+   ]
+  ],
+  "templo": [
+   [
+    0.15,
+    "bloque",
+    0.6
+   ]
+  ],
+  "llama": [
+   [
+    0.55,
+    "telefono",
+    0.55
+   ],
+   [
+    3.25,
+    "spray",
+    0.6
+   ],
+   [
+    3.45,
+    "explosion",
+    0.35
+   ]
+  ],
+  "calen": [
+   [
+    1.364,
+    "papel",
+    0.4
+   ]
+  ],
+  "ganas": [
+   [
+    1.95,
+    "retro",
+    0.3
+   ],
+   [
+    3.65,
+    "lapiz",
+    0.45
+   ]
+  ],
+  "trece": [
+   [
+    1.0,
+    "globo",
+    0.35
+   ],
+   [
+    2.9,
+    "globo",
+    0.35
+   ],
+   [
+    3.5,
+    "bloque",
+    0.5
+   ]
+  ],
+  "trencph": [
+   [
+    2.8,
+    "tren",
+    0.5
+   ]
+  ],
+  "vester": [
+   [
+    0.6,
+    "ascensor",
+    0.4
+   ],
+   [
+    4.6,
+    "campanitas",
+    0.25
+   ]
+  ],
+  "style": [
+   [
+    1.7,
+    "spray",
+    0.5
+   ],
+   [
+    3.9,
+    "sello",
+    0.45
+   ]
+  ],
+  "letras": [
+   [
+    0.75,
+    "moneda",
+    0.35
+   ],
+   [
+    3.55,
+    "burbujas",
+    0.5
+   ]
+  ],
+  "afan": [
+   [
+    3.0,
+    "aire",
+    0.3
+   ],
+   [
+    4.9,
+    "aire",
+    0.35
+   ],
+   [
+    6.5,
+    "fallo",
+    0.3
+   ]
+  ],
+  "sale12": [
+   [
+    1.6,
+    "papel",
+    0.4
+   ],
+   [
+    4.2,
+    "explosion",
+    0.35
+   ],
+   [
+    5.1,
+    "aplauso",
+    0.4
+   ]
+  ],
+  "errores": [
+   [
+    2.552,
+    "fallo",
+    0.4
+   ]
+  ],
+  "empuja": [
+   [
+    0.4,
+    "silbato",
+    0.3
+   ],
+   [
+    1.6,
+    "aire",
+    0.5
+   ]
+  ],
+  "dosdedos": [
+   [
+    0.9,
+    "globo",
+    0.35
+   ],
+   [
+    1.1,
+    "globo",
+    0.35
+   ],
+   [
+    2.8,
+    "monedas",
+    0.45
+   ]
+  ],
+  "critico": [
+   [
+    1.4,
+    "niega",
+    0.3
+   ]
+  ],
+  "estrellas": [
+   [
+    3.8,
+    "bloque",
+    0.35
+   ],
+   [
+    4.1,
+    "bloque",
+    0.35
+   ],
+   [
+    4.9,
+    "fallo",
+    0.25
+   ]
+  ],
+  "millon": [
+   [
+    1.75,
+    "monedas",
+    0.4
+   ],
+   [
+    4.85,
+    "explosion",
+    0.3
+   ],
+   [
+    5.25,
+    "aplauso",
+    0.4
+   ]
+  ],
+  "swipe": [
+   [
+    2.7,
+    "aire",
+    0.4
+   ],
+   [
+    3.7,
+    "aire",
+    0.4
+   ],
+   [
+    4.4,
+    "salto",
+    0.4
+   ],
+   [
+    5.4,
+    "bloque",
+    0.4
+   ]
+  ],
+  "undedo": [
+   [
+    0.4,
+    "idea",
+    0.3
+   ]
+  ],
+  "nogana": [
+   [
+    2.75,
+    "niega",
+    0.4
+   ],
+   [
+    3.65,
+    "rugido",
+    0.2
+   ]
+  ],
+  "atrapan": [
+   [
+    2.3,
+    "silbato",
+    0.6
+   ],
+   [
+    2.9,
+    "ladrido",
+    0.4
+   ]
+  ],
+  "lejos": [
+   [
+    2.15,
+    "campanitas",
+    0.4
+   ]
+  ],
+  "raro": [
+   [
+    1.043,
+    "susto",
+    0.3
+   ]
+  ],
+  "curvas": [
+   [
+    2.35,
+    "idea",
+    0.3
+   ],
+   [
+    3.05,
+    "portal",
+    0.4
+   ]
+  ],
+  "trabado": [
+   [
+    3.65,
+    "madera",
+    0.5
+   ],
+   [
+    4.95,
+    "estira",
+    0.5
+   ]
+  ],
+  "arregla": [
+   [
+    1.85,
+    "campanitas",
+    0.4
+   ],
+   [
+    3.15,
+    "portal",
+    0.35
+   ],
+   [
+    5.75,
+    "aplauso",
+    0.3
+   ]
+  ],
+  "furia": [
+   [
+    0.85,
+    "fuego",
+    0.5
+   ],
+   [
+    2.25,
+    "fallo",
+    0.5
+   ],
+   [
+    3.75,
+    "papel",
+    0.4
+   ],
+   [
+    5.15,
+    "rugido",
+    0.2
+   ]
+  ],
+  "mareo": [
+   [
+    2.15,
+    "mareo",
+    0.6
+   ]
+  ],
+  "diezm": [
+   [
+    1.15,
+    "burbujas",
+    0.3
+   ],
+   [
+    4.15,
+    "mareo",
+    0.4
+   ]
+  ],
+  "quitan": [
+   [
+    0.55,
+    "niega",
+    0.5
+   ],
+   [
+    1.95,
+    "bloque",
+    0.5
+   ]
+  ],
+  "leccion": [
+   [
+    0.95,
+    "idea",
+    0.4
+   ],
+   [
+    5.85,
+    "mareo",
+    0.3
+   ]
+  ],
+  "escucha": [
+   [
+    2.3,
+    "campanitas",
+    0.35
+   ]
+  ],
+  "igual": [
+   [
+    4.722,
+    "retro",
+    0.25
+   ]
+  ],
+  "cambia": [
+   [
+    2.95,
+    "portal",
+    0.4
+   ],
+   [
+    5.65,
+    "bloque",
+    0.5
+   ],
+   [
+    6.95,
+    "globo",
+    0.35
+   ],
+   [
+    7.95,
+    "globo",
+    0.35
+   ]
+  ],
+  "ny": [
+   [
+    0.8,
+    "sello",
+    0.6
+   ],
+   [
+    2.7,
+    "papel",
+    0.4
+   ]
+  ],
+  "gira": [
+   [
+    0.75,
+    "sello",
+    0.5
+   ],
+   [
+    1.65,
+    "sello",
+    0.5
+   ],
+   [
+    2.45,
+    "sello",
+    0.5
+   ],
+   [
+    3.45,
+    "sello",
+    0.5
+   ],
+   [
+    4.65,
+    "campanitas",
+    0.5
+   ]
+  ],
+  "cartas": [
+   [
+    1.3,
+    "papel",
+    0.5
+   ],
+   [
+    2.9,
+    "papel",
+    0.4
+   ]
+  ],
+  "masque": [
+   [
+    2.4,
+    "idea",
+    0.35
+   ]
+  ],
+  "latam": [
+   [
+    1.45,
+    "globo",
+    0.35
+   ],
+   [
+    2.05,
+    "globo",
+    0.35
+   ],
+   [
+    3.15,
+    "globo",
+    0.35
+   ],
+   [
+    4.25,
+    "globo",
+    0.35
+   ],
+   [
+    5.15,
+    "globo",
+    0.35
+   ],
+   [
+    5.85,
+    "globo",
+    0.35
+   ]
+  ],
+  "setenta": [
+   [
+    0.55,
+    "explosion",
+    0.25
+   ],
+   [
+    2.45,
+    "niega",
+    0.3
+   ],
+   [
+    3.95,
+    "susto",
+    0.2
+   ]
+  ],
+  "arriba": [
+   [
+    4.62,
+    "aire",
+    0.4
+   ]
+  ],
+  "skate": [
+   [
+    1.2,
+    "gotera",
+    0.4
+   ],
+   [
+    3.4,
+    "madera",
+    0.35
+   ],
+   [
+    5.3,
+    "bloque",
+    0.4
+   ],
+   [
+    6.2,
+    "bloque",
+    0.4
+   ],
+   [
+    7.2,
+    "bloque",
+    0.4
+   ]
+  ],
+  "pruebas": [
+   [
+    1.6,
+    "aplauso",
+    0.3
+   ],
+   [
+    3.7,
+    "fallo",
+    0.4
+   ],
+   [
+    4.9,
+    "bloque",
+    0.6
+   ]
+  ],
+  "reyes": [
+   [
+    1.2,
+    "globo",
+    0.4
+   ],
+   [
+    6.0,
+    "campanitas",
+    0.5
+   ]
+  ],
+  "espia": [
+   [
+    2.9,
+    "cristal",
+    0.25
+   ],
+   [
+    5.6,
+    "niega",
+    0.5
+   ]
+  ],
+  "sisal": [
+   [
+    2.1,
+    "idea",
+    0.5
+   ]
+  ],
+  "concurso": [
+   [
+    1.45,
+    "aplauso",
+    0.3
+   ],
+   [
+    3.35,
+    "lapiz",
+    0.45
+   ],
+   [
+    5.45,
+    "portal",
+    0.4
+   ]
+  ],
+  "siembra": [
+   [
+    2.9,
+    "aire",
+    0.3
+   ],
+   [
+    4.1,
+    "burbujas",
+    0.35
+   ],
+   [
+    6.3,
+    "burbujas",
+    0.4
+   ],
+   [
+    6.9,
+    "campanitas",
+    0.5
+   ]
+  ],
+  "crece": [
+   [
+    1.601,
+    "globo",
+    0.35
+   ],
+   [
+    2.701,
+    "globo",
+    0.4
+   ]
+  ],
+  "camisetas": [
+   [
+    0.45,
+    "ascensor",
+    0.35
+   ],
+   [
+    2.75,
+    "sello",
+    0.4
+   ],
+   [
+    4.05,
+    "papel",
+    0.4
+   ]
+  ],
+  "banco": [
+   [
+    2.1,
+    "moneda",
+    0.35
+   ],
+   [
+    5.4,
+    "retro",
+    0.35
+   ]
+  ],
+  "jefe": [
+   [
+    0.8,
+    "aplauso",
+    0.4
+   ],
+   [
+    2.3,
+    "susto",
+    0.3
+   ]
+  ],
+  "borra": [
+   [
+    1.95,
+    "apagon",
+    0.7
+   ],
+   [
+    3.85,
+    "papel",
+    0.4
+   ],
+   [
+    4.85,
+    "apagon",
+    0.35
+   ]
+  ],
+  "charla": [
+   [
+    4.8,
+    "gotera",
+    0.35
+   ]
+  ],
+  "recupera": [
+   [
+    0.6,
+    "teclado",
+    0.5
+   ],
+   [
+    1.5,
+    "teclado",
+    0.45
+   ],
+   [
+    2.6,
+    "idea",
+    0.6
+   ],
+   [
+    2.9,
+    "aplauso",
+    0.4
+   ]
+  ],
+  "acaba": [
+   [
+    1.5,
+    "fallo",
+    0.4
+   ],
+   [
+    3.9,
+    "apagon",
+    0.5
+   ]
+  ],
+  "marzo": [
+   [
+    4.275,
+    "bloque",
+    0.5
+   ]
+  ],
+  "milm": [
+   [
+    2.05,
+    "monedas",
+    0.5
+   ],
+   [
+    4.35,
+    "explosion",
+    0.45
+   ],
+   [
+    4.75,
+    "aplauso",
+    0.5
+   ]
+  ],
+  "decada": [
+   [
+    3.65,
+    "papel",
+    0.4
+   ],
+   [
+    5.75,
+    "retro",
+    0.3
+   ]
+  ],
+  "numero1": [
+   [
+    3.1,
+    "bloque",
+    0.5
+   ],
+   [
+    4.7,
+    "campanitas",
+    0.5
+   ]
+  ],
+  "serie": [
+   [
+    1.6,
+    "lapiz",
+    0.5
+   ],
+   [
+    3.6,
+    "idea",
+    0.4
+   ],
+   [
+    5.5,
+    "madera",
+    0.35
+   ],
+   [
+    6.2,
+    "aplauso",
+    0.3
+   ]
+  ],
+  "vuelta": [
+   [
+    1.5,
+    "cajita",
+    0.4
+   ],
+   [
+    4.0,
+    "cajita",
+    0.35
+   ]
+  ],
+  "tuit": [
+   [
+    2.862,
+    "teclado",
+    0.5
+   ],
+   [
+    3.962,
+    "teclado",
+    0.4
+   ]
+  ],
+  "viral": [
+   [
+    0.95,
+    "globo",
+    0.35
+   ],
+   [
+    1.35,
+    "globo",
+    0.35
+   ]
+  ],
+  "piezas": [
+   [
+    2.6,
+    "bloque",
+    0.3
+   ],
+   [
+    3.4,
+    "bloque",
+    0.3
+   ],
+   [
+    4.2,
+    "bloque",
+    0.3
+   ]
+  ],
+  "falta": [
+   [
+    1.7,
+    "niega",
+    0.4
+   ]
+  ],
+  "oficial": [
+   [
+    1.7,
+    "campanitas",
+    0.3
+   ],
+   [
+    3.0,
+    "spray",
+    0.4
+   ]
+  ],
+  "medios": [
+   [
+    0.8,
+    "papel",
+    0.4
+   ],
+   [
+    2.2,
+    "sello",
+    0.5
+   ]
+  ],
+  "borro": [
+   [
+    1.4,
+    "papel",
+    0.4
+   ]
+  ],
+  "nunca": [
+   [
+    0.75,
+    "sello",
+    0.7
+   ],
+   [
+    5.55,
+    "retro",
+    0.3
+   ]
+  ],
+  "peligro": [
+   [
+    1.25,
+    "bocina",
+    0.7
+   ]
+  ],
+  "choca": [
+   [
+    0.75,
+    "bloque",
+    0.5
+   ],
+   [
+    2.75,
+    "retro",
+    0.35
+   ]
+  ],
+  "novida": [
+   [
+    1.65,
+    "gotera",
+    0.3
+   ]
+  ],
+  "contrato": [
+   [
+    2.573,
+    "papel",
+    0.4
+   ],
+   [
+    4.373,
+    "papel",
+    0.5
+   ]
+  ],
+  "paz": [
+   [
+    0.9,
+    "campanitas",
+    0.4
+   ],
+   [
+    3.2,
+    "susto",
+    0.25
+   ]
+  ],
+  "enredo": [
+   [
+    2.7,
+    "estira",
+    0.5
+   ]
+  ],
+  "decero": [
+   [
+    3.1,
+    "explosion",
+    0.35
+   ],
+   [
+    4.0,
+    "madera",
+    0.5
+   ],
+   [
+    5.2,
+    "bloque",
+    0.4
+   ],
+   [
+    5.7,
+    "bloque",
+    0.4
+   ],
+   [
+    6.3,
+    "bloque",
+    0.5
+   ]
+  ],
+  "duele": [
+   [
+    1.05,
+    "fallo",
+    0.35
+   ]
+  ],
+  "metro": [
+   [
+    2.5,
+    "tren",
+    0.45
+   ],
+   [
+    4.5,
+    "fallo",
+    0.35
+   ]
+  ],
+  "despide": [
+   [
+    4.2,
+    "apagon",
+    0.5
+   ]
+  ],
+  "unosolo": [
+   [
+    0.2,
+    "bloque",
+    0.4
+   ],
+   [
+    0.5,
+    "bloque",
+    0.4
+   ],
+   [
+    1.1,
+    "campanitas",
+    0.35
+   ],
+   [
+    2.0,
+    "bloque",
+    0.5
+   ],
+   [
+    2.6,
+    "niega",
+    0.4
+   ]
+  ],
+  "quieren": [
+   [
+    3.591,
+    "globo",
+    0.3
+   ]
+  ],
+  "cincuenta": [
+   [
+    0.6,
+    "telefono",
+    0.45
+   ],
+   [
+    2.6,
+    "telefono",
+    0.4
+   ]
+  ],
+  "nono": [
+   [
+    1.35,
+    "sello",
+    0.5
+   ],
+   [
+    2.15,
+    "niega",
+    0.3
+   ]
+  ],
+  "cinco": [
+   [
+    1.4,
+    "campanitas",
+    0.3
+   ],
+   [
+    3.5,
+    "bloque",
+    0.35
+   ],
+   [
+    5.6,
+    "teclado",
+    0.45
+   ]
+  ],
+  "levanta": [
+   [
+    2.4,
+    "madera",
+    0.3
+   ],
+   [
+    4.7,
+    "papel",
+    0.4
+   ],
+   [
+    6.0,
+    "moneda",
+    0.5
+   ]
+  ],
+  "gana": [
+   [
+    1.7,
+    "sello",
+    0.55
+   ],
+   [
+    1.9,
+    "aplauso",
+    0.4
+   ],
+   [
+    4.9,
+    "retro",
+    0.35
+   ]
+  ],
+  "secreto2": [
+   [
+    1.0,
+    "madera",
+    0.3
+   ]
+  ],
+  "diezanos": [
+   [
+    4.32,
+    "explosion",
+    0.3
+   ],
+   [
+    5.22,
+    "aplauso",
+    0.4
+   ]
+  ],
+  "culpables": [
+   [
+    0.4,
+    "susto",
+    0.3
+   ]
+  ],
+  "reto": [
+   [
+    1.7,
+    "niega",
+    0.35
+   ],
+   [
+    2.6,
+    "moneda",
+    0.3
+   ]
+  ],
+  "inventan": [
+   [
+    0.85,
+    "globo",
+    0.3
+   ]
+  ],
+  "guardado14": [
+   [
+    4.2,
+    "madera",
+    0.35
+   ],
+   [
+    5.9,
+    "fallo",
+    0.3
+   ]
+  ],
+  "arribaa": [
+   [
+    0.2,
+    "bloque",
+    0.35
+   ],
+   [
+    4.6,
+    "retro",
+    0.2
+   ]
+  ],
+  "abajo": [
+   [
+    0.15,
+    "bloque",
+    0.35
+   ],
+   [
+    1.75,
+    "retro",
+    0.3
+   ]
+  ],
+  "truco": [
+   [
+    3.0,
+    "niega",
+    0.5
+   ],
+   [
+    5.1,
+    "globo",
+    0.3
+   ],
+   [
+    6.0,
+    "idea",
+    0.4
+   ]
+  ],
+  "dedoq": [
+   [
+    2.5,
+    "aire",
+    0.35
+   ]
+  ],
+  "burla": [
+   [
+    1.6,
+    "burbujas",
+    0.3
+   ],
+   [
+    2.8,
+    "aplauso",
+    0.3
+   ]
+  ],
+  "respuesta": [
+   [
+    0.8,
+    "idea",
+    0.4
+   ],
+   [
+    2.6,
+    "niega",
+    0.35
+   ],
+   [
+    4.3,
+    "campanitas",
+    0.4
+   ]
+  ],
+  "horas": [
+   [
+    1.7,
+    "ascensor",
+    0.3
+   ]
+  ],
+  "city": [
+   [
+    0.634,
+    "papel",
+    0.4
+   ],
+   [
+    4.134,
+    "tren",
+    0.5
+   ],
+   [
+    5.134,
+    "explosion",
+    0.35
+   ],
+   [
+    6.734,
+    "monedas",
+    0.4
+   ]
+  ],
+  "rival": [
+   [
+    0.55,
+    "susto",
+    0.5
+   ]
+  ],
+  "veces": [
+   [
+    1.15,
+    "bloque",
+    0.4
+   ],
+   [
+    2.45,
+    "bloque",
+    0.4
+   ],
+   [
+    2.95,
+    "campanitas",
+    0.4
+   ]
+  ],
+  "contra": [
+   [
+    0.65,
+    "bloque",
+    0.5
+   ],
+   [
+    1.65,
+    "bloque",
+    0.5
+   ]
+  ],
+  "filip": [
+   [
+    2.1,
+    "agua",
+    0.4
+   ]
+  ],
+  "lista": [
+   [
+    2.15,
+    "papel",
+    0.4
+   ],
+   [
+    6.45,
+    "niega",
+    0.5
+   ]
+  ],
+  "colombia": [
+   [
+    0.3,
+    "motor",
+    0.25
+   ],
+   [
+    2.4,
+    "idea",
+    0.4
+   ],
+   [
+    3.5,
+    "teclado",
+    0.4
+   ]
+  ],
+  "tarea2": [
+   [
+    1.45,
+    "globo",
+    0.3
+   ],
+   [
+    2.95,
+    "papel",
+    0.5
+   ]
+  ],
+  "pereza": [
+   [
+    1.65,
+    "papel",
+    0.4
+   ],
+   [
+    2.45,
+    "gotera",
+    0.4
+   ]
+  ],
+  "pinto": [
+   [
+    1.25,
+    "spray",
+    0.6
+   ]
+  ],
+  "proximo": [
+   [
+    3.5,
+    "bloque",
+    0.6
+   ],
+   [
+    3.7,
+    "apagon",
+    0.5
+   ]
+  ],
+  "final": [
+   [
+    0.3,
+    "campanitas",
+    0.4
+   ]
+  ]
+ },
+ "outro_t": 760.35,
+ "resaltar": [
+  "tarea",
+  "tren",
+  "guardia",
+  "perro",
+  "mareó",
+  "borró",
+  "rumor",
+  "oferta",
+  "debajo",
+  "iguales",
+  "grafiti",
+  "trainbombing",
+  "películas",
+  "sybo",
+  "celular",
+  "piratas",
+  "cajón",
+  "kiloo",
+  "nokia",
+  "temple",
+  "run",
+  "corredor",
+  "ganas",
+  "vesterport",
+  "bubble",
+  "bobble",
+  "iphone",
+  "errores",
+  "empujar",
+  "dedo",
+  "atrapar",
+  "torcían",
+  "izquierda",
+  "furiosa",
+  "mareando",
+  "curvas",
+  "escuchar",
+  "ciudad",
+  "york",
+  "world",
+  "tour",
+  "cartas",
+  "uno",
+  "techos",
+  "patinaje",
+  "rey",
+  "personajes",
+  "árboles",
+  "camisetas",
+  "banco",
+  "jefe",
+  "empresa",
+  "perdón",
+  "lograron",
+  "android",
+  "mundo",
+  "verdad",
+  "viral",
+  "homenaje",
+  "facebook",
+  "nunca",
+  "peligro",
+  "segunda",
+  "paz",
+  "imposible",
+  "cero",
+  "metroland",
+  "solo",
+  "no",
+  "cincuenta",
+  "semana",
+  "miniclip",
+  "reto",
+  "moneda",
+  "arriba",
+  "abajo",
+  "permiso",
+  "mueve",
+  "vayas",
+  "horas",
+  "city",
+  "rival",
+  "filipinas",
+  "colombia",
+  "comentarios",
+  "pereza",
+  "muchacho",
+  "domingo",
+  "suscríbete"
+ ],
+ "musica": {
+  "animos": [
+   "arcade",
+   "curioso",
+   "curioso",
+   "arcade",
+   "epico",
+   "curioso",
+   "misterio",
+   "triunfo",
+   "misterio",
+   "curioso",
+   "triunfo",
+   "misterio",
+   "epico",
+   "curioso",
+   "misterio",
+   "epico"
+  ],
+  "cambios": [
+   [
+    23.5,
+    "misterio"
+   ],
+   [
+    36.0,
+    "curioso"
+   ],
+   [
+    72.3,
+    "arcade"
+   ],
+   [
+    78.0,
+    "triunfo"
+   ],
+   [
+    88.3,
+    "curioso"
+   ],
+   [
+    107.0,
+    "triunfo"
+   ],
+   [
+    122.0,
+    "curioso"
+   ],
+   [
+    127.0,
+    "triste"
+   ],
+   [
+    134.0,
+    "misterio"
+   ],
+   [
+    157.4,
+    "triunfo"
+   ],
+   [
+    170.7,
+    "misterio"
+   ],
+   [
+    182.9,
+    "arcade"
+   ],
+   [
+    212.2,
+    "arcade"
+   ],
+   [
+    222.5,
+    "tension"
+   ],
+   [
+    233.7,
+    "triunfo"
+   ],
+   [
+    259.4,
+    "triunfo"
+   ],
+   [
+    272.7,
+    "misterio"
+   ],
+   [
+    280.6,
+    "tension"
+   ],
+   [
+    305.8,
+    "curioso"
+   ],
+   [
+    312.3,
+    "tension"
+   ],
+   [
+    328.5,
+    "curioso"
+   ],
+   [
+    380.0,
+    "misterio"
+   ],
+   [
+    394.3,
+    "arcade"
+   ],
+   [
+    405.1,
+    "triste"
+   ],
+   [
+    408.4,
+    "curioso"
+   ],
+   [
+    424.2,
+    "triunfo"
+   ],
+   [
+    452.4,
+    "curioso"
+   ],
+   [
+    462.0,
+    "tension"
+   ],
+   [
+    481.0,
+    "triunfo"
+   ],
+   [
+    482.3,
+    "misterio"
+   ],
+   [
+    509.4,
+    "curioso"
+   ],
+   [
+    517.5,
+    "triste"
+   ],
+   [
+    544.2,
+    "curioso"
+   ],
+   [
+    559.1,
+    "triste"
+   ],
+   [
+    565.5,
+    "tension"
+   ],
+   [
+    591.5,
+    "arcade"
+   ],
+   [
+    598.4,
+    "triste"
+   ],
+   [
+    603.0,
+    "curioso"
+   ],
+   [
+    608.3,
+    "triste"
+   ],
+   [
+    632.9,
+    "tension"
+   ],
+   [
+    642.9,
+    "triunfo"
+   ],
+   [
+    655.1,
+    "misterio"
+   ],
+   [
+    657.8,
+    "triunfo"
+   ],
+   [
+    663.6,
+    "arcade"
+   ],
+   [
+    676.5,
+    "misterio"
+   ],
+   [
+    686.4,
+    "curioso"
+   ],
+   [
+    702.2,
+    "triunfo"
+   ],
+   [
+    707.2,
+    "curioso"
+   ],
+   [
+    721.3,
+    "tension"
+   ],
+   [
+    729.6,
+    "triunfo"
+   ],
+   [
+    732.9,
+    "misterio"
+   ],
+   [
+    740.0,
+    "triunfo"
+   ],
+   [
+    746.0,
+    "curioso"
+   ],
+   [
+    755.0,
+    "misterio"
+   ],
+   [
+    760.3,
+    "arcade"
+   ]
+  ],
+  "silencios": [
+   [
+    183.9,
+    184.35
+   ],
+   [
+    469.6,
+    471.1
+   ],
+   [
+    477.0,
+    477.9
+   ],
+   [
+    543.2,
+    544.1
+   ],
+   [
+    560.2,
+    560.85
+   ],
+   [
+    616.9,
+    617.6
+   ],
+   [
+    739.5,
+    740.0
+   ]
+  ],
+  "final": 20
+ },
+ "final": {
+  "arriba": "GRACIAS POR VER",
+  "abajo": "El próximo domingo: otra historia",
+  "video": "MIRA OTRA HISTORIA"
+ },
+ "etiquetas": [
+  "subway surfers",
+  "historia de subway surfers",
+  "subway surfers historia completa",
+  "sybo",
+  "kiloo",
+  "trainbombing",
+  "world tour",
+  "subway surfers city",
+  "temple run",
+  "subway surfers debajo de los videos",
+  "juegos de celular",
+  "historia de los videojuegos",
+  "documental videojuegos",
+  "teylor gamers"
+ ],
+ "descripcion": "Cuatro compañeros de una escuela de animación tenían que entregar un corto para graduarse. Hicieron el de un muchacho que pinta un tren y sale corriendo. Tres años después, esa escena estaba en millones de celulares.\n\nEsta es la historia real de Subway Surfers: la actualización que mareó a la gente, el día en que alguien borró la empresa entera, el rumor triste que nunca pasó, la oferta de compra de cada semana y por qué el juego sale debajo de tantos videos.\n\n¿Qué ciudad le pondrías tú? Escríbela en los comentarios.\n\nCAPÍTULOS\n0:00 La tarea\n0:43 Cuatro compañeros\n1:33 Dos letras y dos letras\n2:18 La llamada\n3:08 Cinco meses\n3:56 Con todo y errores\n4:45 La vía torcida\n5:39 Una ciudad cada tres semanas\n6:27 Lo que se quedó guardado\n7:22 El día que borraron todo\n8:07 Mil millones\n8:43 La historia que nunca pasó\n9:35 Empezar de cero\n10:18 No, gracias\n10:58 La mitad de abajo\n11:52 La ciudad que falta\n\nSuscríbete: cada domingo, la historia completa de un videojuego.\n\nFUENTES\nEntrevista de Unity a Sylvester Rishøj (2012), charla de Thomas Frøhlich en DevGAMM (2025), minidocumental oficial de SYBO (2023), The Animation Workshop, PocketGamer.biz, mobilegamer.biz, VentureBeat, Android Authority, We Animate, Game World Observer, Danish Founders, Gamigion, India Today y Vishvas News (verificación del rumor), Variety, Polygon, Wikipedia (con sus fuentes) y las listas de destinos de la comunidad (Subway Surfers Wiki y Reddit).\nCuando algo solo lo cuenta una persona, en el video se dice quién lo contó.\n\nSubirse o acercarse a las vías de un tren de verdad es muy peligroso. Eso es solo para el juego.\n\nLas escenas son recreaciones 3D hechas para este video: no son imágenes reales ni del juego. La voz es sintética.\nSubway Surfers y las demás marcas pertenecen a sus dueños. Este video es informativo y no tiene relación con ellos.\n\n#SubwaySurfers #HistoriaDeLosVideojuegos #TeylorGamers",
+ "comentario_fijado": "¿Qué ciudad le pondrías tú a Subway Surfers? 🚇👇 Revisé todos los destinos y Colombia nunca ha salido 👀 El próximo domingo: el juego que su propio creador borró cuando más dinero le daba 💸"
 }
