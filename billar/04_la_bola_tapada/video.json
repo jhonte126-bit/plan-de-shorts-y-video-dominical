@@ -1,0 +1,257 @@
+{
+ "numero": 4,
+ "slug": "la_bola_tapada",
+ "juego": "billar",
+ "formato": "uno",
+ "archivo": "billares_mariela_04_la_bola_tapada.mp4",
+ "aviso_imagenes": "Animación 3D · voz con IA",
+ "serie": {
+  "nombre": "TRUCOS DE BILLAR",
+  "n": 4,
+  "rotulo": "BILLARES MARIELA"
+ },
+ "color": "#0e9f6e",
+ "retro": false,
+ "imagenes": {},
+ "correcciones": {},
+ "tempo": 1.06,
+ "lineas": [
+  "¿Bola tapada? Mira cómo se salva.",
+  "La ocho no te deja pasar. Entonces, imagina que la banda es un espejo.",
+  "Mira cuánto hay de tu bola a la banda, y cuenta lo mismo para el otro lado. Ahí está la bola del espejo.",
+  "Ahora apúntale a esa. Tira suave, sin efecto. La blanca toca la banda, y sale derecho a tu bola.",
+  "Ojo: si tiras muy duro, el rebote se cierra. ¿Y tú, cómo te salvas de una bola tapada? Cuéntame en los comentarios. Y síguenos, para mejorar tu juego."
+ ],
+ "pausas": {
+  "entre_lineas": 0.26,
+  "dentro": 0.18,
+  "inicio": 0.04
+ },
+ "titulo": "¿Bola tapada? Usa la banda como espejo y sálvala 🎱",
+ "descripcion": "¿Bola tapada? Usa la banda como espejo y sálvala 🎱\n\nImagina que la banda es un espejo. Mira cuánto hay de tu bola a la banda y cuenta lo mismo para el otro lado: ahí está la bola del espejo. Apúntale a esa, tira suave y sin efecto. La blanca toca la banda y sale derecho a tu bola. Si tiras muy duro, el rebote se cierra, así que ajústalo en tu mesa. ¿Y tú, cómo te salvas de una bola tapada? Cuéntamelo en los comentarios.\n\nSigue a BILLARES MARIELA para mejorar tu juego.\n\nAnimación 3D propia, voz hecha con IA.\n\n#billar #pool #bola8",
+ "comentario_fijado": "",
+ "resumen": "Tiro de una banda para tocar una bola tapada: método del espejo (se mide desde donde pasa el centro de la blanca). Muy duro, el rebote se cierra",
+ "fuentes": [
+  "https://aimgeometry.com/blog/pool-kick-shots",
+  "https://drdavepoolinfo.com/faq/bank-kick/mirror",
+  "https://billiardactiontime.com/guides/how-to-kick-in-pool"
+ ],
+ "resaltar": [
+  "tapada",
+  "salva",
+  "ocho",
+  "banda",
+  "espejo",
+  "mismo",
+  "apúntale",
+  "suave",
+  "efecto",
+  "derecho",
+  "duro",
+  "cierra"
+ ],
+ "gancho": {
+  "texto_pantalla": "¿Bola tapada?",
+  "resaltar": [
+   "tapada"
+  ],
+  "promesa": "ASÍ LA SALVAS",
+  "promesa_t": 1.1,
+  "tam": 100,
+  "sonidos": [
+   [
+    0.02,
+    "niega",
+    0.4
+   ],
+   [
+    0.5,
+    "taco",
+    1
+   ],
+   [
+    0.82,
+    "banda",
+    1
+   ],
+   [
+    0.98,
+    "choque",
+    1
+   ],
+   [
+    1.72,
+    "tronera",
+    1
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/hook_seq",
+   "n": 62,
+   "brillo": 1.08
+  },
+  "promesa_y": 1350
+ },
+ "cierre": {
+  "pregunta": "¿CÓMO TE<br><b>SALVAS?</b>",
+  "respuesta": "Cuéntame en comentarios",
+  "tam": 104,
+  "motivo": "SÍGUENOS · más trucos 🎱",
+  "bucle": true,
+  "sonidos": [
+   [
+    0.3,
+    "bloque",
+    0.4
+   ],
+   [
+    2.05,
+    "niega",
+    0.5
+   ],
+   [
+    3.4,
+    "globo",
+    0.3
+   ],
+   [
+    6.45,
+    "campanitas",
+    0.4
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/cierre_seq",
+   "n": 266,
+   "brillo": 1.08
+  },
+  "y": 632,
+  "motivo_t": 6.4
+ },
+ "secretos": [
+  {
+   "titulo": "La banda es un espejo",
+   "color": "#38bdf8",
+   "imagen": "espejo",
+   "pildoras": [],
+   "vis": [],
+   "sonidos": [
+    [
+     0.38,
+     "niega",
+     0.6
+    ],
+    [
+     1.6,
+     "aire",
+     0.3
+    ],
+    [
+     2.4,
+     "rayo",
+     0.2
+    ],
+    [
+     3.1,
+     "globo",
+     0.4
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/espejo_seq",
+    "n": 118,
+    "brillo": 1.08,
+    "accion": "abajo",
+    "sub_y": 614
+   }
+  },
+  {
+   "titulo": "1. Cuenta lo mismo",
+   "color": "#ffd54f",
+   "imagen": "mide",
+   "pildoras": [],
+   "vis": [],
+   "sonidos": [
+    [
+     0.45,
+     "lapiz",
+     0.4
+    ],
+    [
+     1.15,
+     "bloque",
+     0.4
+    ],
+    [
+     1.7,
+     "lapiz",
+     0.4
+    ],
+    [
+     2.6,
+     "idea",
+     0.5
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/mide_seq",
+    "n": 139,
+    "brillo": 1.08,
+    "accion": "abajo",
+    "sub_y": 614
+   }
+  },
+  {
+   "titulo": "2. Apúntale a esa",
+   "color": "#22c55e",
+   "imagen": "tiro",
+   "pildoras": [
+    [
+     "SÍGUENOS 🎱",
+     "derecho"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.15,
+     "aire",
+     0.3
+    ],
+    [
+     1.85,
+     "taco",
+     0.8
+    ],
+    [
+     2.95,
+     "banda",
+     1
+    ],
+    [
+     3.8,
+     "choque",
+     1
+    ],
+    [
+     5.0,
+     "tronera",
+     1
+    ],
+    [
+     5.05,
+     "campanitas",
+     0.5
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/tiro_seq",
+    "n": 162,
+    "brillo": 1.08,
+    "accion": "abajo",
+    "sub_y": 614
+   }
+  }
+ ],
+ "sube": 170
+}
