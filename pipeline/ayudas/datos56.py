@@ -59,7 +59,7 @@ v57={"numero":57,"slug":"minecraft_picos_de_hielo","juego":"Minecraft","emoji":"
 "cierre":{"pregunta":"¿TÚ<br><b>CAMINARÍAS?</b>","respuesta":"SÍ o NO 👇","tam":112,"motivo":"Mañana: la calabaza 🎃","bucle":True,"sonidos":son(B,'cierre'),"secuencia":seq(B,'cierre',False)},
 "secretos":[sec(B,"EN EL JUEGO","#38bdf8","bioma",[["Hasta 50 bloques 🧊","50"]]),
 sec(B,"EN LOS ANDES","#a78bfa","andes",[["A más de 4.000 metros ⛰️","metros"],["Se llaman penitentes","penitentes"]]),
-sec(B,"LOS TALLA EL SOL","#facc15","sol",[["La nieve se vuelve vapor ☀️","vapor"]]),
+sec(B,"LOS TALLA EL SOL","#facc15","sol",[["Se vuelve vapor ☀️","vapor"]]),
 sec(B,"LOS MÁS GRANDES","#fb7185","pluton",[["Están en Plutón 🪐","plutón"],["Como un rascacielos 🏙️","rascacielos"]])]}
 for car,v in ((A,v56),(B,v57)):
     os.makedirs(P+car+'/img',exist_ok=True)
