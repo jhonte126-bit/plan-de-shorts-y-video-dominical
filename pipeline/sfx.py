@@ -457,6 +457,53 @@ def s_mareo():  # el mundo da vueltas: silbido que sube y baja cada vez más len
     return _n(1.1, lambda x: 0.17 * math.sin(math.pi * min(1, x / 1.1)) * math.sin(2 * math.pi * (430 * x - 95 * x * x + 9 * math.sin(2 * math.pi * 4.2 * x))))
 
 
+def s_hueco():  # calabaza hueca que cae en la cabeza: toc redondo con eco corto adentro
+    L = [tono(lambda x: 205 - 420 * x, 0.2, 0.55, 20), tono(lambda x: 520 - 900 * x, 0.09, 0.22, 42), ruido(0.05, lambda x: 0.5, lambda x: 0.4 * math.exp(-60 * x), 71)]
+    return suma(*L, tarde(0.07, tono(lambda x: 180 - 300 * x, 0.18, 0.2, 22)), tarde(0.14, tono(lambda x: 165 - 250 * x, 0.16, 0.09, 24)))
+
+
+def s_hechizo():  # maldición que se prende: notas torcidas que crecen y susurro
+    D = 1.0; e = lambda x: min(1, x * 3.2) * min(1, (D - x) * 2.2)
+    return suma(_n(D, lambda x: 0.055 * e(x) * sum(math.sin(2 * math.pi * f * (x + 0.06 * x * x) + 2 * math.sin(2 * math.pi * 5 * x)) for f in (233, 277, 330, 466))), ruido(D, lambda x: 0.25 + 0.3 * x, lambda x: 0.5 * e(x) * (0.4 + 0.6 * abs(math.sin(2 * math.pi * 6.5 * x))), 72))
+
+
+def s_risa(tono_=1.0):  # "ja ja ja ja": golpes de voz con boca abierta, cada uno más bajo
+    L = []
+    for i, (t, f0) in enumerate(((0, 330), (0.15, 372), (0.3, 340), (0.45, 312), (0.61, 285))):
+        def g(x, f0=f0, i=i):
+            f = tono_ * f0 * (1 + 0.10 * math.exp(-30 * x) - 0.5 * x); v = 0.0
+            for h in range(1, 11):
+                q = h * f; v += math.sin(2 * math.pi * q * x) * (math.exp(-((q - 820) / 300) ** 2) + 0.6 * math.exp(-((q - 1350) / 330) ** 2) + 0.25 * math.exp(-((q - 2700) / 500) ** 2) + 0.05) / h ** 0.3
+            return 0.24 * v * min(1, x * 45) * math.exp(-13 * x) * (1 - 0.1 * i)
+        L += [tarde(t, _n(0.19, g)), tarde(max(0, t - 0.02), ruido(0.07, lambda x: 0.6, lambda x: 0.13 * math.exp(-40 * x), 73 + i))]
+    return suma(*L)
+
+
+def s_candado():  # candado que se cierra: dos clics de metal
+    def c(v): return suma(*[tono(lambda x, f=f: f, 0.14, v / (i + 1), 34) for i, f in enumerate((1180, 2310, 3470, 5200))], ruido(0.03, lambda x: 0.9, lambda x: 0.5 * v * 4 * math.exp(-120 * x), 74))
+    return suma(c(0.13), tarde(0.085, c(0.22)), tarde(0.09, tono(lambda x: 240, 0.1, 0.3, 34)))
+
+
+def s_metal():  # piedra contra casco: clang corto
+    return suma(*[tono(lambda x, f=f: f, 0.5, 0.17 / (i + 1) ** 0.6, 8 + 4 * i) for i, f in enumerate((640, 1012, 1730, 2590, 3620))], ruido(0.03, lambda x: 0.8, lambda x: 0.5 * math.exp(-90 * x), 75))
+
+
+def s_aleteo():  # alas de plumas: golpes de aire suaves
+    return suma(*[tarde(i * 0.13, ruido(0.13, lambda x: 0.13 + 0.2 * x, lambda x, i=i: (1.15 - 0.14 * i) * math.sin(math.pi * min(1, x / 0.13)) ** 2, 76 + i)) for i in range(6)])
+
+
+def s_arpa():  # arpa que sube: pentatónica suave
+    return suma(*[tarde(i * 0.055, suma(tono(lambda x, f=261.6 * 2 ** (n / 12): f, 1.1, 0.12, 3.6), tono(lambda x, f=523.2 * 2 ** (n / 12): f, 0.6, 0.035, 7))) for i, n in enumerate((0, 2, 4, 7, 9, 12, 14, 16, 19, 21, 24))])
+
+
+def s_pasos():  # cuatro pasos sobre piso duro
+    return suma(*[tarde(i * 0.21, suma(tono(lambda x, i=i: 150 - 20 * (i % 2), 0.07, 0.3, 48), ruido(0.03, lambda x: 0.35, lambda x: 0.35 * math.exp(-90 * x), 82 + i))) for i in range(4)])
+
+
+def s_borra():  # borrador que frota el papel
+    return ruido(0.62, lambda x: 0.28 + 0.16 * math.sin(2 * math.pi * 7.6 * x), lambda x: 0.85 * abs(math.sin(2 * math.pi * 3.8 * x)) * min(1, (0.62 - x) * 9), 86)
+
+
 _mem = {}
 for t, nombre, vol in ev.get('sonidos', []):
     if nombre not in _mem: _mem[nombre] = globals()['s_' + nombre]()

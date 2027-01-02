@@ -1,0 +1,9 @@
+// Gata ángel propia (Shorts #58 y #59): gataReal blanca con manchas cafés, alas de plumas y aro de luz.
+import {T,R,V,s,mat,luz,bola,grupo} from './base3d.js';
+import {gataReal} from './animales.js';
+// ala: plumas largas en abanico + plumas cortas encima. lado 1 (+z) o -1
+function ala(lado,c){const w=grupo(),m=mat(c,{roughness:.8,emissive:'#fff1cf',emissiveIntensity:.28}),n=mat('#f6ead4',{roughness:.85,emissive:'#ffe9bd',emissiveIntensity:.2});const pl=(a,L,q,x,k)=>{const p=bola(1,k,x,L*.52*Math.cos(a),lado*L*.52*Math.sin(a));p.scale.set(.045,L*.56,q);p.rotation.x=lado*a;w.add(p);};
+ for(let i=0;i<8;i++)pl(.42+.2*i,1.12-.07*i-(i<1?.1:0),.115,-.05+.006*i,i%2?n:m);for(let i=0;i<6;i++)pl(.5+.24*i,.68-.04*i,.1,.02,m);for(let i=0;i<4;i++)pl(.6+.34*i,.38,.1,.07,n);w.add(bola(.13,m,.03,.03,0));return w;}
+// g.g, g.vive(t,{...}) como gataReal; g.vuela(t,amplitud,velocidad)
+export function gataAngel(o={}){const g=gataReal({pelo:.7,c:'#ffffff',o:'#8a4c22',b:'#ffffff',ojos:'#4fb7f5',manchas:1,...o});const K=o.brillo??1.5;g.g.traverse(e=>{const m=e.material;if(e.isInstancedMesh){const a=e.instanceColor.array;for(let i=0;i<a.length;i++)a[i]*=K;e.instanceColor.needsUpdate=true;}else if(e.isMesh&&m&&m.roughness>.9&&!m.brillado){m.brillado=1;m.color.multiplyScalar(K*.9);}if(e.isMesh&&m&&m.roughness>.85&&!m.calor){m.calor=1;m.emissive.set('#5a4a3c');m.emissiveIntensity=.22;}});const A=[1,-1].map(d=>{const w=ala(d,'#ffffff');w.position.set(-.24,1.02,d*.2);w.rotation.order='YXZ';g.g.add(w);return w;}),h=new T.Mesh(new T.TorusGeometry(.3,.042,12,44),luz('#ffe07a',1.9));h.rotation.x=Math.PI/2;h.position.set(.18,2.52,0);g.g.add(h);g.aro=h;g.A=A;
+ g.vuela=(t,a=.5,v=13,abre=1)=>{A.forEach((w,i)=>{const d=i?-1:1;w.rotation.set(d*(-.5+.55*abre-a*.5+a*Math.sin(t*v)),d*(.32+.5*(1-abre)),0);w.scale.setScalar(.55+.45*abre);});h.position.y=2.52+.03*Math.sin(t*3.2);h.rotation.y=.07*Math.sin(t*2.3);};g.vuela(0);return g;}

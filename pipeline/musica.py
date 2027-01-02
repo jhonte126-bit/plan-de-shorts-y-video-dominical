@@ -3,7 +3,7 @@
 
     python3 musica.py <carpeta_video>      -> musica.wav   (mezcla.sh la usa si existe)
 
-En video.json:  "musica": {"estilo": "chip" | "espacial", "compases": 18, "brillos": [segundos...]}
+En video.json:  "musica": {"estilo": "chip" | "espacial" | "caricia", "compases": 18, "brillos": [segundos...]}
 El tempo sale de la duración: caben justo esos compases, y las colas de las notas dan la vuelta al principio,
 así que la música se repite sin corte igual que el video. Antes del mejor secreto se hace un silencio corto con subida.
 """
@@ -104,9 +104,35 @@ def espacial():
             for e, v in ((0, .085), (3, .04), (6, .02)): pon(t + e * PASO, v * b)
 
 
-(chip if M.get('estilo', 'chip') == 'chip' else espacial)()
-subida(MEJOR, 2.0 * 4 * PASO, .32)
-for e in ENTRADAS:   # platillo suave en cada cambio
+def caricia():
+    """Historia tierna: piano suave, cajita de música y colchón cálido. Sin batería; en las partes de movimiento entra un pizzicato."""
+    ac = [(48, 60, 64, 67), (47, 59, 62, 67), (45, 57, 60, 64), (41, 57, 60, 65), (41, 57, 60, 65), (40, 55, 60, 64), (38, 57, 62, 65), (43, 55, 59, 62)]   # Do Sol/Si Lam Fa | Fa Do/Mi Rem Sol
+    mel = [[76, 0, 79, 0, 0, 0, 76, 0], [74, 0, 79, 0, 0, 0, 0, 0], [72, 0, 76, 0, 81, 0, 79, 0], [81, 0, 0, 0, 79, 0, 77, 0],
+           [77, 0, 81, 0, 84, 0, 81, 0], [79, 0, 0, 0, 76, 0, 0, 0], [77, 0, 76, 0, 74, 0, 0, 0], [71, 0, 74, 0, 79, 0, 0, 0]]
+    def piano(m, v, dur=2.6):
+        x = ej(dur); f = hz(m); y = sum(np.sin(2 * np.pi * f * k * (1 + .0004 * k * k) * x) * np.exp(-(1.1 + .55 * k + m / 90) * x) / k ** 1.7 for k in range(1, 7)); return v * y * np.minimum(1, x / .006) * np.minimum(1, (dur - x) / .2)
+    def cajita(m, v):
+        x = ej(1.9); f = hz(m); return v * np.minimum(1, x / .002) * (np.sin(2 * np.pi * f * x) * np.exp(-3 * x) + .28 * np.sin(2 * np.pi * 3.01 * f * x) * np.exp(-8 * x) + .12 * np.sin(2 * np.pi * 5.42 * f * x) * np.exp(-16 * x))
+    def dedo(m, v): x = ej(.32); f = hz(m); return v * sum(np.sin(2 * np.pi * f * k * x) * np.exp(-(9 + 5 * k) * x) / k for k in range(1, 5)) * np.minimum(1, x / .003)
+    for c in range(COMP):
+        t = c * 16 * PASO; A = ac[c % 8]; L = 16 * PASO; x = ej(L + 1.0); env = np.minimum(1, x / .7) * np.minimum(1, (L + 1.0 - x) / 1.0); cu = np.zeros(len(x))
+        for m in A[1:]:
+            for de in (-.06, .06): cu += tri(hz(m + de), x + m * .013)
+        pon(t, .050 * env * bajos(cu, 900)); tr = suave(t + .5)
+        for q, n in ((0, 0), (0, 2), (4, 1), (6, 3), (8, 2), (10, 1), (12, 3), (14, 2)): pon(t + q * PASO, piano(A[n] - (12 if n == 0 and A[0] > 44 else 0), (.20 if n == 0 else .105) * (1.15 if tr else .85)))
+        for q, n in enumerate(mel[c % 8]):
+            if not n: continue
+            pon(t + 2 * q * PASO, piano(n, .17) if tr else cajita(n, .15))
+            if tr: pon(t + 2 * q * PASO, cajita(n + 12, .035))
+            pon(t + (2 * q + 3) * PASO, cajita(n, .035))   # eco
+        if not tr and zona(t + .3) in (0, 1, ULT, ULT + 1):
+            for q in range(0, 16, 2): pon(t + q * PASO, dedo(A[1 + (q // 2) % 3] + (12 if q % 8 == 6 else 0), .085 if q % 4 else .11))
+
+
+EST = M.get('estilo', 'chip')
+{'chip': chip, 'caricia': caricia}.get(EST, espacial)()
+if EST != 'caricia': subida(MEJOR, 2.0 * 4 * PASO, .32)
+for e in ENTRADAS if EST != 'caricia' else []:   # platillo suave en cada cambio
     x = ej(1.1); r = rng.uniform(-1, 1, len(x)); pon(e, (.16 if e == MEJOR else .08) * (r - bajos(r, 4200)) * np.exp(-3.6 * x))
 for t in M.get('brillos', []):   # campanitas propias en un momento clave
     for i, n in enumerate((83, 88, 91, 95)): x = ej(1.4); pon(t + i * .11, .10 * np.sin(2 * np.pi * hz(n) * x) * np.exp(-3.5 * x))

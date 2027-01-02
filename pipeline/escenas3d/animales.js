@@ -15,7 +15,7 @@ export function elipse(c,r,n,col,o={}){const L=[];for(let i=0;i<n;i++){const y=1
 const el=(c,r,m)=>{const b=bola(1,m,...c);b.scale.set(...r);return b;};
 const GR='#a3abb6',GO='#69717d',BL='#fbf7f1';
 export function gataReal(o={}){const D=(o.pelo??1)*1.9,c0=o.c||GR,c1=o.o||GO,cb=o.b===undefined?BL:o.b,ir=o.ojos||'#7ee05a',g=grupo(),cu=grupo(),mg=mat(c0,{roughness:.95}),mb=mat(cb||c0,{roughness:.95}),pk=mat('#f39aa6',{roughness:.55}),K=mat('#15131a',{roughness:.22});g.add(cu);
- const raya=(p,a)=>Math.sin(p.x*13+Math.abs(p.z)*7+p.y*4+a)>.72?c1:c0,bl=cb||c0;
+ const man=(p,a)=>Math.sin(p.x*4.1+a*2.3+1.1)+Math.sin(p.y*4.7+a)+Math.sin(p.z*3.7+a*1.7)>1.25,raya=(p,a)=>o.manchas?(man(p,a)?c1:c0):Math.sin(p.x*13+Math.abs(p.z)*7+p.y*4+a)>.72?c1:c0,bl=cb||c0;
  const cuerpo=[[[-.2,.47,0],[.52,.48,.5],1900,p=>raya(p,0)],[[.03,.92,0],[.39,.6,.38],2200,p=>cb&&p.x>.12&&Math.abs(p.z)<.27?bl:raya(p,1)],[[.02,.36,.36],[.36,.35,.2],800,p=>raya(p,2)],[[.02,.36,-.36],[.36,.35,.2],800,p=>raya(p,2)]];
  for(const z of [.17,-.17])cuerpo.push([[.33,.44,z],[.125,.46,.125],520,p=>p.y<.62?bl:c0],[[.43,.09,z],[.18,.1,.135],300,()=>bl],[[.3,.09,z*2.5],[.25,.1,.13],320,()=>bl]);
  const LP=[];for(const [c,r,n,f] of cuerpo){cu.add(el(c,r,cb&&(r[1]<.2||r[0]<.2)?mb:mg));LP.push(...elipse(c,r,Math.round(n*D),f,{l:r[0]<.2||r[1]<.15?.065:.12}));}
@@ -25,7 +25,7 @@ export function gataReal(o={}){const D=(o.pelo??1)*1.9,c0=o.c||GR,c1=o.o||GO,cb=
  const ca=grupo();ca.position.set(.12,1.34,0);cu.add(ca);const H=grupo();H.position.set(.08,.36,0);ca.add(H);
  const EO=[.235,-.235],fre=(p)=>EO.every(z=>Math.hypot(p.y-.05,p.z-z)>.155||p.x<.1);
  H.add(el([0,0,0],[.47,.44,.53],mg));for(const z of [.13,-.13])H.add(el([.36,-.17,z],[.17,.135,.155],mb));H.add(el([.3,-.29,0],[.17,.1,.17],mb));
- const LH=elipse([0,0,0],[.47,.44,.53],Math.round(2600*D),p=>{if(!fre(p))return null;const az=Math.abs(p.z);if(cb&&p.x>.12&&(p.y<-.07||az<.055+.05*cl(-p.y+.1)))return bl;if(p.y>.12&&Math.sin(p.z*30)>.55)return c1;if(p.x<.28&&az>.3&&Math.sin(p.y*26+p.x*6)>.6)return c1;return c0;},{l:.1});
+ const LH=elipse([0,0,0],[.47,.44,.53],Math.round(2600*D),p=>{if(!fre(p))return null;const az=Math.abs(p.z);if(cb&&p.x>.12&&(p.y<-.07||az<.055+.05*cl(-p.y+.1)))return bl;if(o.manchas)return p.y>.1+.05*Math.sin(p.z*9)&&az>.07&&p.z>-.42||p.x<-.1&&p.y>-.1?c1:c0;if(p.y>.12&&Math.sin(p.z*30)>.55)return c1;if(p.x<.28&&az>.3&&Math.sin(p.y*26+p.x*6)>.6)return c1;return c0;},{l:.1});
  for(const z of [.13,-.13])LH.push(...elipse([.36,-.17,z],[.17,.135,.155],Math.round(420*D),p=>p.x>.46&&Math.abs(p.z)<.07&&p.y>-.17?null:bl,{l:.05,w:.010}));LH.push(...elipse([.3,-.29,0],[.17,.1,.17],Math.round(260*D),()=>bl,{l:.06}));
  for(const z of [.42,-.42])LH.push(...elipse([.05,-.16,z],[.2,.2,.13],Math.round(360*D),p=>cb&&p.y<-.16?bl:c0,{l:.17,f:V(-.25,-.55,Math.sign(z)*.8)}));H.add(pelos(LH,V(-.75,-.1,0),.52));
  // orejas

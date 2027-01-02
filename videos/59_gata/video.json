@@ -1,0 +1,456 @@
+{
+ "numero": 59,
+ "slug": "brookhaven_gata_angel",
+ "juego": "Roblox",
+ "emoji": "😇",
+ "formato": "uno",
+ "archivo": "teylor_brookhaven_misterios_5.mp4",
+ "serie": {
+  "nombre": "MISTERIOS DE BROOKHAVEN",
+  "n": 5,
+  "rotulo": "SUSCRÍBETE para el #6"
+ },
+ "titulo": "Brookhaven: hay una gata ángel escondida 😇",
+ "descripcion": "En Brookhaven, entra al centro comercial (Haven Plaza), sube al segundo piso y busca el gimnasio de Rosie. Detrás de la mesita de la entrada, casi en el piso, hay un dibujo pequeño de una gata con alas de ángel. Es Rosie, la gata del youtuber OnlyOneGam3r (O1G), que hace videos de Brookhaven. Según las wikis del juego, cuando murió, el creador la puso ahí en su honor. En la remodelación de 2025 el dibujo cambió de lugar, pero no lo borraron. En algunos eventos el centro comercial se mueve de sitio. ¿Ya la visitaste? Sí o no 👇 Misterios de Brookhaven #5. #brookhaven #roblox #shorts",
+ "etiquetas": [
+  "brookhaven",
+  "roblox",
+  "brookhaven rp",
+  "secretos de brookhaven",
+  "misterios de brookhaven",
+  "gata angel brookhaven",
+  "rosie brookhaven",
+  "gimnasio de rosie",
+  "haven plaza",
+  "roblox español",
+  "brookhaven secretos 2027",
+  "teylor gamers"
+ ],
+ "comentario_fijado": "¿Ya visitaste a Rosie? Sí o no 👇😇 Mañana: un animal del agua que se puede ahogar 🐬",
+ "color": "#f9a8d4",
+ "musica": {
+  "estilo": "caricia",
+  "compases": 16,
+  "brillos": [],
+  "suave": [
+   [
+    10.9,
+    17.5
+   ]
+  ]
+ },
+ "resumen": "En el gimnasio de Rosie, segundo piso de Haven Plaza, detrás de la mesita de la entrada, hay un dibujo pequeño de una gata con alas de ángel: es Rosie, la gata del youtuber O1G, puesta por el creador de Brookhaven en su honor cuando murió; en la remodelación de 2025 la cambiaron de lugar",
+ "fuentes": [
+  "https://solve.bhmystery.com/casebook/interesting/special_messages/",
+  "https://brookhaven.fandom.com/wiki/Haven_Plaza",
+  "https://brookhaven.fandom.com/wiki/Secrets_and_Easter_Eggs",
+  "https://games.gg/brookhaven-rp/guides/brookhaven-rp-secrets-easter-eggs/",
+  "https://bloxodes.com/wiki/brookhaven-rp/secrets"
+ ],
+ "resaltar": [
+  "gata",
+  "ángel",
+  "escondida",
+  "centro",
+  "comercial",
+  "segundo",
+  "gimnasio",
+  "Rosie",
+  "detrás",
+  "mesita",
+  "piso",
+  "dibujo",
+  "alas",
+  "existió",
+  "verdad",
+  "youtuber",
+  "murió",
+  "escondió",
+  "honor",
+  "remodelaron",
+  "borraron",
+  "mudaron",
+  "mañana",
+  "ahogar"
+ ],
+ "retro": false,
+ "imagenes": {},
+ "correcciones": {},
+ "tempo": 1.14,
+ "gancho": {
+  "texto_pantalla": "Mira quién se esconde",
+  "resaltar": [
+   "esconde"
+  ],
+  "promesa": "Y EXISTIÓ DE VERDAD 😇",
+  "tam": 108,
+  "sonidos": [
+   [
+    0.3,
+    "aleteo",
+    0.8
+   ],
+   [
+    0.42,
+    "arpa",
+    0.6
+   ],
+   [
+    0.9,
+    "aire",
+    0.3
+   ],
+   [
+    1.0,
+    "bloque",
+    0.25
+   ],
+   [
+    1.5,
+    "miau2",
+    0.5
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/hook_seq",
+   "n": 1,
+   "brillo": 1.06
+  }
+ },
+ "lineas": [
+  "Hay una gata ángel escondida en Brookhaven.",
+  "Entra al centro comercial, sube al segundo piso y busca el gimnasio de Rosie.",
+  "Mira detrás de la mesita de la entrada, casi en el piso. Hay un dibujo pequeño: una gata con alas de ángel.",
+  "Es Rosie, y existió de verdad. Era la gata de un youtuber de Brookhaven. Cuando murió, el creador del juego la escondió ahí, en su honor.",
+  "Después remodelaron todo el centro comercial. Pero a Rosie no la borraron: la mudaron a su gimnasio.",
+  "¿Ya la visitaste? Sí o no. Mañana: un animal del agua que se puede ahogar. Sígueme."
+ ],
+ "pausas": {
+  "entre_lineas": 0.17,
+  "dentro": 0.11,
+  "inicio": 0.04
+ },
+ "cierre": {
+  "pregunta": "¿YA LA<br><b>VISITASTE?</b>",
+  "respuesta": "SÍ o NO 👇",
+  "tam": 112,
+  "motivo": "Mañana: un animal del agua 🐬",
+  "bucle": true,
+  "sonidos": [
+   [
+    0.05,
+    "ronroneo",
+    0.9
+   ],
+   [
+    1.28,
+    "agua",
+    0.7
+   ],
+   [
+    1.55,
+    "burbujas",
+    0.7
+   ],
+   [
+    2.5,
+    "burbujas",
+    0.6
+   ],
+   [
+    3.5,
+    "agua",
+    0.35
+   ],
+   [
+    4.15,
+    "miau2",
+    0.35
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/cierre_seq",
+   "n": 1,
+   "brillo": 1.06
+  }
+ },
+ "secretos": [
+  {
+   "titulo": "CÓMO LLEGAR",
+   "color": "#38bdf8",
+   "imagen": "entra",
+   "pildoras": [
+    [
+     "Segundo piso ⬆️",
+     "piso"
+    ],
+    [
+     "Gimnasio de Rosie 💪",
+     "Rosie"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.1,
+     "ascensor",
+     0.35
+    ],
+    [
+     0.2,
+     "pasos",
+     0.6
+    ],
+    [
+     1.14,
+     "aire",
+     0.25
+    ],
+    [
+     2.08,
+     "pasos",
+     0.35
+    ],
+    [
+     2.62,
+     "rayo",
+     0.22
+    ],
+    [
+     3.16,
+     "rayo",
+     0.18
+    ],
+    [
+     3.22,
+     "campanitas",
+     0.55
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/entra_seq",
+    "n": 1,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "CASI EN EL PISO",
+   "color": "#facc15",
+   "imagen": "mesita",
+   "pildoras": [
+    [
+     "Detrás de la mesita 👀",
+     "mesita"
+    ],
+    [
+     "Con alas de ángel 😇",
+     "alas"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.1,
+     "pasos",
+     0.35
+    ],
+    [
+     1.3,
+     "aire",
+     0.3
+    ],
+    [
+     2.84,
+     "campanitas",
+     0.5
+    ],
+    [
+     3.7,
+     "globo",
+     0.3
+    ],
+    [
+     3.82,
+     "maullido",
+     0.55
+    ],
+    [
+     4.36,
+     "aleteo",
+     0.8
+    ],
+    [
+     4.74,
+     "arpa",
+     0.5
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/mesita_seq",
+    "n": 1,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "ROSIE EXISTIÓ",
+   "color": "#f472b6",
+   "imagen": "rosie",
+   "pildoras": [
+    [
+     "Era la gata de O1G 🐱",
+     "youtuber"
+    ],
+    [
+     "En su honor 🤍",
+     "honor"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.2,
+     "ronroneo",
+     0.8
+    ],
+    [
+     1.5,
+     "miau2",
+     0.4
+    ],
+    [
+     2.2,
+     "ronroneo",
+     0.7
+    ],
+    [
+     3.6,
+     "arpa",
+     0.4
+    ],
+    [
+     3.85,
+     "aleteo",
+     0.45
+    ],
+    [
+     4.75,
+     "aire",
+     0.2
+    ],
+    [
+     5.2,
+     "papel",
+     0.5
+    ],
+    [
+     6.14,
+     "campanitas",
+     0.5
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/rosie_seq",
+    "n": 1,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "NO LA BORRARON",
+   "color": "#22c55e",
+   "imagen": "muda",
+   "pildoras": [
+    [
+     "La cambiaron de lugar 🧳",
+     "mudaron"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.25,
+     "madera",
+     0.3
+    ],
+    [
+     0.62,
+     "madera",
+     0.55
+    ],
+    [
+     0.9,
+     "bloque",
+     0.45
+    ],
+    [
+     1.15,
+     "bloque",
+     0.45
+    ],
+    [
+     1.38,
+     "bloque",
+     0.5
+    ],
+    [
+     1.6,
+     "bloque",
+     0.5
+    ],
+    [
+     1.98,
+     "campanitas",
+     0.5
+    ],
+    [
+     2.42,
+     "aire",
+     0.4
+    ],
+    [
+     2.8,
+     "borra",
+     0.9
+    ],
+    [
+     3.28,
+     "miau2",
+     0.5
+    ],
+    [
+     3.42,
+     "niega",
+     0.6
+    ],
+    [
+     3.46,
+     "resortera",
+     0.45
+    ],
+    [
+     3.9,
+     "aleteo",
+     0.8
+    ],
+    [
+     4.78,
+     "globo",
+     0.35
+    ],
+    [
+     4.8,
+     "campanitas",
+     0.5
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/muda_seq",
+    "n": 1,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  }
+ ]
+}

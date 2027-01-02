@@ -1,0 +1,467 @@
+{
+ "numero": 58,
+ "slug": "minecraft_calabaza_maldita",
+ "juego": "Minecraft",
+ "emoji": "🎃",
+ "formato": "uno",
+ "archivo": "teylor_minecraft_nunca_6.mp4",
+ "serie": {
+  "nombre": "NUNCA HAGAS ESTO EN MINECRAFT",
+  "n": 6,
+  "rotulo": "SUSCRÍBETE para el #7"
+ },
+ "titulo": "Minecraft: nunca te pongas esta calabaza 🎃",
+ "descripcion": "Si una calabaza tallada tiene la Maldición de ligamiento, en supervivencia no te la puedes quitar y te tapa casi toda la pantalla. Un casco maldito al menos se rompe con los golpes, pero la calabaza no se gasta: solo sale si mueres, y en modo extremo se queda para siempre. Además, otro jugador te la puede poner con un dispensador si no llevas casco. Para borrar la maldición, ponla en el suelo y rómpela antes de usarla (la piedra de afilar no sirve). Ojo: si tu mundo guarda el inventario al morir, sigue puesta. ¿Se la pondrías a un amigo? Sí o no 👇 Nunca hagas esto en Minecraft #6. #minecraft #shorts #calabaza",
+ "etiquetas": [
+  "minecraft",
+  "calabaza minecraft",
+  "maldicion de ligamiento",
+  "curse of binding",
+  "calabaza maldita",
+  "nunca hagas esto en minecraft",
+  "trucos de minecraft",
+  "minecraft español",
+  "bromas minecraft",
+  "dispensador minecraft",
+  "minecraft hardcore",
+  "teylor gamers"
+ ],
+ "comentario_fijado": "¿Se la pondrías a un amigo? Sí o no 👇🎃 Hoy a las 6: una gata ángel escondida en Brookhaven 😇",
+ "color": "#ff8a1f",
+ "musica": {
+  "estilo": "chip",
+  "compases": 18,
+  "brillos": []
+ },
+ "resumen": "La calabaza tallada con la Maldición de ligamiento no se puede quitar en supervivencia, tapa casi toda la pantalla, no se gasta como un casco y solo sale al morir (en extremo, nunca); un amigo la puede poner con un dispensador; ponerla en el suelo y romperla borra la maldición",
+ "fuentes": [
+  "https://minecraft.wiki/w/Carved_Pumpkin",
+  "https://minecraft.wiki/w/Curse_of_Binding",
+  "https://minecraft.fandom.com/wiki/Pumpkin",
+  "https://techyorker.com/how-to-remove-carved-pumpkin-with-curse-of-binding/"
+ ],
+ "resaltar": [
+  "nunca",
+  "calabaza",
+  "maldita",
+  "maldito",
+  "quitar",
+  "tapa",
+  "pantalla",
+  "casco",
+  "rompe",
+  "gasta",
+  "sale",
+  "mueres",
+  "extremo",
+  "siempre",
+  "peor",
+  "amigo",
+  "dispensador",
+  "suelo",
+  "rómpela",
+  "borra",
+  "maldición",
+  "seis",
+  "gata",
+  "escondida"
+ ],
+ "retro": false,
+ "imagenes": {},
+ "correcciones": {
+  "sales": "sale",
+  "¿Lo": "Lo",
+  "peor?": "peor:"
+ },
+ "tempo": 1.14,
+ "gancho": {
+  "texto_pantalla": "No te la pongas",
+  "resaltar": [
+   "No"
+  ],
+  "promesa": "NO TE LA PUEDES QUITAR 😱",
+  "tam": 120,
+  "sonidos": [
+   [
+    0.1,
+    "hechizo",
+    0.6
+   ],
+   [
+    0.6,
+    "aire",
+    0.4
+   ],
+   [
+    0.95,
+    "hueco",
+    1.0
+   ],
+   [
+    1.06,
+    "risa",
+    0.6
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/hook_seq",
+   "n": 1,
+   "brillo": 1.06
+  }
+ },
+ "lineas": [
+  "Nunca te pongas esta calabaza en Minecraft.",
+  "Está maldita. En supervivencia, si te la pones, ya no te la puedes quitar. Y te tapa casi toda la pantalla.",
+  "Un casco maldito al menos se rompe con los golpes. La calabaza no se gasta nunca: solo sale si te mueres.",
+  "Y en modo extremo se queda para siempre. Lo peor: un amigo te la puede poner con un dispensador.",
+  "¿Ya la tienes guardada? Ponla en el suelo y rómpela. Así se borra la maldición.",
+  "¿Se la pondrías a un amigo? Sí o no. A las seis: una gata escondida en Brookhaven. Sígueme, y recuerda:"
+ ],
+ "pausas": {
+  "entre_lineas": 0.17,
+  "dentro": 0.11,
+  "inicio": 0.04
+ },
+ "cierre": {
+  "pregunta": "¿SE LA PONDRÍAS<br><b>A UN AMIGO?</b>",
+  "respuesta": "SÍ o NO 👇",
+  "tam": 98,
+  "motivo": "Hoy a las 6: una gata ángel 😇",
+  "bucle": true,
+  "sonidos": [
+   [
+    0.1,
+    "hechizo",
+    0.3
+   ],
+   [
+    0.98,
+    "risa",
+    0.4
+   ],
+   [
+    1.62,
+    "aleteo",
+    0.6
+   ],
+   [
+    1.75,
+    "arpa",
+    0.35
+   ],
+   [
+    2.35,
+    "maullido",
+    0.45
+   ],
+   [
+    3.72,
+    "aire",
+    0.5
+   ],
+   [
+    4.05,
+    "hueco",
+    0.5
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/cierre_seq",
+   "n": 1,
+   "brillo": 1.06
+  }
+ },
+ "secretos": [
+  {
+   "titulo": "ESTÁ MALDITA",
+   "color": "#a855f7",
+   "imagen": "maldita",
+   "pildoras": [
+    [
+     "No te la puedes quitar 🔒",
+     "quitar"
+    ],
+    [
+     "Te tapa la pantalla 🎃",
+     "pantalla"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.05,
+     "hechizo",
+     0.4
+    ],
+    [
+     1.99,
+     "hueco",
+     0.9
+    ],
+    [
+     2.02,
+     "hechizo",
+     0.45
+    ],
+    [
+     2.5,
+     "estira",
+     0.6
+    ],
+    [
+     2.85,
+     "estira",
+     0.6
+    ],
+    [
+     3.14,
+     "candado",
+     1.0
+    ],
+    [
+     3.5,
+     "aire",
+     0.45
+    ],
+    [
+     3.8,
+     "hueco",
+     0.9
+    ],
+    [
+     4.05,
+     "pasos",
+     0.6
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/maldita_seq",
+    "n": 1,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "NUNCA SE GASTA",
+   "color": "#ef4444",
+   "imagen": "gasta",
+   "pildoras": [
+    [
+     "El casco sí se rompe 🪖",
+     "rompe"
+    ],
+    [
+     "Solo sale si mueres 💀",
+     "mueres"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     1.05,
+     "metal",
+     0.8
+    ],
+    [
+     1.49,
+     "metal",
+     0.85
+    ],
+    [
+     1.97,
+     "metal",
+     0.9
+    ],
+    [
+     1.98,
+     "cristal",
+     0.35
+    ],
+    [
+     1.99,
+     "bloque",
+     0.5
+    ],
+    [
+     2.3,
+     "aire",
+     0.35
+    ],
+    [
+     2.85,
+     "hueco",
+     0.6
+    ],
+    [
+     3.09,
+     "hueco",
+     0.6
+    ],
+    [
+     3.33,
+     "hueco",
+     0.65
+    ],
+    [
+     3.57,
+     "hueco",
+     0.65
+    ],
+    [
+     4.33,
+     "explosion",
+     0.5
+    ],
+    [
+     4.33,
+     "bloque",
+     0.9
+    ],
+    [
+     4.48,
+     "arpa",
+     0.6
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/gasta_seq",
+    "n": 1,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "LA PEOR BROMA",
+   "color": "#facc15",
+   "imagen": "amigo",
+   "pildoras": [
+    [
+     "En extremo: para siempre",
+     "siempre"
+    ],
+    [
+     "Con un dispensador 😈",
+     "dispensador"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.15,
+     "mareo",
+     0.45
+    ],
+    [
+     0.95,
+     "salto",
+     0.25
+    ],
+    [
+     1.68,
+     "campanitas",
+     0.35
+    ],
+    [
+     1.84,
+     "pasos",
+     0.5
+    ],
+    [
+     3.12,
+     "candado",
+     0.4
+    ],
+    [
+     3.19,
+     "globo",
+     0.6
+    ],
+    [
+     3.35,
+     "hueco",
+     1.0
+    ],
+    [
+     3.46,
+     "risa",
+     0.75
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/amigo_seq",
+    "n": 1,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "ASÍ LA SALVAS",
+   "color": "#22c55e",
+   "imagen": "borra",
+   "pildoras": [
+    [
+     "Ponla y rómpela ⛏️",
+     "rómpela"
+    ],
+    [
+     "Adiós, maldición ✅",
+     "maldición"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     1.15,
+     "hueco",
+     0.7
+    ],
+    [
+     1.17,
+     "bloque",
+     0.4
+    ],
+    [
+     1.55,
+     "madera",
+     0.55
+    ],
+    [
+     1.89,
+     "explosion",
+     0.45
+    ],
+    [
+     1.89,
+     "hueco",
+     0.8
+    ],
+    [
+     1.98,
+     "hechizo",
+     0.6
+    ],
+    [
+     2.6,
+     "globo",
+     0.6
+    ],
+    [
+     2.66,
+     "campanitas",
+     0.6
+    ],
+    [
+     2.7,
+     "salto",
+     0.3
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/borra_seq",
+    "n": 1,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  }
+ ]
+}
