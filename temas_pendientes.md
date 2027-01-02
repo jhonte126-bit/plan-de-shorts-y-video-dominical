@@ -144,11 +144,15 @@ Cupo de YouTube en vidIQ: 3 publicaciones al día, se renueva a las 3 a. m. de C
   acuerdo. Parte real: no es un pez, respira aire y decide cada respiro; por eso duerme con medio cerebro y un ojo abierto. Fuentes:
   minecraft.wiki/w/Dolphin, minecraft.fandom.com/wiki/Dolphin, artemispvp.com/minecraft/dolphins.html, us.whales.org/whales-dolphins/how-do-dolphins-sleep,
   mentalfloss.com/article/56538 (Dolphin Research Center), pmc.ncbi.nlm.nih.gov/articles/PMC4948738.
-- Candidato para el jueves 7 de enero, 6:00 p. m.: MINECRAFT EN LA VIDA REAL #4 = EL ZORRO QUE SE CLAVA EN LA NIEVE. En el juego, si salta sobre una
+- DECIDIDO: jueves 7 de enero, 6:00 p. m. (#61): MINECRAFT EN LA VIDA REAL #4 = EL ZORRO QUE SE CLAVA EN LA NIEVE. Voz, escenas y sonidos listos. En el juego, si salta sobre una
   capa de nieve queda con la cabeza enterrada un momento. En la vida real lo hace para cazar ratones que oye debajo de la nieve. Estudio checo de 2011
   (84 zorros, casi 600 saltos): hacia el nordeste acierta 73 de cada 100; hacia casi todos los demás lados, menos de 18. Creen que usa el campo
   magnético de la Tierra: es una HIPÓTESIS, decir «los científicos creen». Fuentes: minecraft.wiki/w/Fox, zolth.com/minecraft/fox,
   pubmed.ncbi.nlm.nih.gov/21227977, nationalgeographic.com (11 ene 2011), nps.gov/articles/fox.htm.
+- PROMETIDO en el #61: viernes 8 de enero, 12:00 p. m.: NUNCA HAGAS ESTO EN MINECRAFT #7 = EL COFRE QUE NUNCA DEBES ABRIR. Si abres o rompes un cofre,
+  un barril, un cofre de ender o una caja de shulker cerca de los piglins (a unos 15 o 16 bloques), te atacan aunque lleves armadura de oro. Truco:
+  una tolva debajo del cofre saca las cosas sin abrirlo. Fuentes: minecraft.wiki/w/Piglin, minecraft.fandom.com/wiki/Piglin,
+  gameforge.blog/do-piglins-not-like-chests, gaming.stackexchange.com/questions/381879.
 - Domingo 10 de enero, 3:00 p. m.: historia de Subway Surfers (se avisa al final del documental de Mortal Kombat).
 
 ## En cola

@@ -1,0 +1,566 @@
+{
+ "numero": 61,
+ "slug": "minecraft_zorro_nieve",
+ "juego": "Minecraft",
+ "emoji": "🦊",
+ "formato": "uno",
+ "archivo": "teylor_minecraft_vida_real_4.mp4",
+ "serie": {
+  "nombre": "MINECRAFT EN LA VIDA REAL",
+  "n": 4,
+  "rotulo": "SUSCRÍBETE para el #5"
+ },
+ "titulo": "Minecraft: por qué el zorro cae de cabeza 🦊",
+ "descripcion": "En Minecraft, si un zorro salta y cae sobre una capa de nieve, se queda atorado un momento con la cabeza enterrada. En la vida real también lo hacen: oyen un ratón debajo de la nieve, saltan y le caen encima. En un estudio de 2011, científicos de la República Checa anotaron casi 600 saltos de 84 zorros: hacia el nordeste atrapaban al ratón 73 de cada 100 veces, hacia el lado contrario 60, y hacia los demás lados menos de 18. Creen que el zorro siente el campo magnético de la Tierra y lo usa para calcular el salto, pero todavía es una hipótesis. ¿Tú lo sabías? Sí o no 👇 Minecraft en la vida real #4. #minecraft #shorts #zorro",
+ "etiquetas": [
+  "minecraft",
+  "zorro minecraft",
+  "minecraft fox",
+  "zorro en la nieve",
+  "minecraft en la vida real",
+  "zorro rojo",
+  "campo magnetico",
+  "animales de minecraft",
+  "curiosidades de minecraft",
+  "minecraft español",
+  "datos curiosos",
+  "teylor gamers"
+ ],
+ "comentario_fijado": "¿Tú lo sabías? Sí o no 👇🦊 Mañana: el cofre que nunca debes abrir 📦",
+ "color": "#fb923c",
+ "musica": {
+  "estilo": "chip",
+  "compases": 22,
+  "brillos": []
+ },
+ "resumen": "El zorro de Minecraft se queda atorado de cabeza cuando salta sobre una capa de nieve; en la vida real se lanza así sobre los ratones que oye debajo de la nieve, y en un estudio checo de 2011 (84 zorros, casi 600 saltos) acertó 73 de cada 100 veces hacia el nordeste y menos de 18 hacia casi todos los otros lados; los científicos creen que usa el campo magnético de la Tierra (hipótesis)",
+ "fuentes": [
+  "https://minecraft.wiki/w/Fox",
+  "https://zolth.com/minecraft/fox",
+  "https://pubmed.ncbi.nlm.nih.gov/21227977",
+  "https://www.nationalgeographic.com/science/article/foxes-use-the-earths-magnetic-field-as-a-targeting-system",
+  "https://www.nps.gov/articles/fox.htm"
+ ],
+ "resaltar": [
+  "zorro",
+  "cabeza",
+  "salta",
+  "nieve",
+  "atorado",
+  "cola",
+  "verdad",
+  "oyen",
+  "ratón",
+  "debajo",
+  "encima",
+  "científicos",
+  "600",
+  "saltos",
+  "nordeste",
+  "73",
+  "100",
+  "18",
+  "siente",
+  "magnético",
+  "tierra",
+  "brújula",
+  "cofre",
+  "nunca",
+  "mañana",
+  "amigo"
+ ],
+ "retro": false,
+ "imagenes": {},
+ "correcciones": {
+  "noreste": "nordeste"
+ },
+ "tempo": 1.16,
+ "gancho": {
+  "texto_pantalla": "¡De cabeza!",
+  "resaltar": [
+   "cabeza"
+  ],
+  "promesa": "Y LOS REALES TAMBIÉN 😱",
+  "tam": 128,
+  "sonidos": [
+   [
+    0.02,
+    "aire",
+    0.55
+   ],
+   [
+    0.28,
+    "hielo",
+    0.6
+   ],
+   [
+    0.28,
+    "bloque",
+    0.85
+   ],
+   [
+    0.55,
+    "madera",
+    0.3
+   ],
+   [
+    0.8,
+    "aleteo",
+    0.4
+   ],
+   [
+    1.15,
+    "aleteo",
+    0.35
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/hook_seq",
+   "n": 1,
+   "brillo": 1.06
+  }
+ },
+ "lineas": [
+  "¿Por qué el zorro se clava de cabeza?",
+  "En Minecraft, si salta y cae en la nieve, se queda atorado un momento, con la cola al aire.",
+  "Y los de verdad también lo hacen: oyen un ratón debajo de la nieve, saltan, y le caen encima.",
+  "Pero mira esto: unos científicos vieron casi seiscientos saltos. Hacia el nordeste, lo atrapan setenta y tres de cada cien veces. Hacia casi todos los otros lados, menos de dieciocho.",
+  "¿Por qué? Creen que el zorro siente el campo magnético de la Tierra, como si llevara una brújula en la cabeza.",
+  "¿Tú lo sabías? Sí o no. Mañana: el cofre que nunca debes abrir. Sígueme, y pregúntale a un amigo:"
+ ],
+ "pausas": {
+  "entre_lineas": 0.15,
+  "dentro": 0.09,
+  "inicio": 0.04
+ },
+ "cierre": {
+  "pregunta": "¿TÚ<br><b>LO SABÍAS?</b>",
+  "respuesta": "SÍ o NO 👇",
+  "tam": 112,
+  "motivo": "Mañana: no abras ese cofre 📦",
+  "bucle": true,
+  "sonidos": [
+   [
+    0.1,
+    "aleteo",
+    0.3
+   ],
+   [
+    1.28,
+    "salto",
+    0.35
+   ],
+   [
+    1.58,
+    "bloque",
+    0.9
+   ],
+   [
+    1.58,
+    "madera",
+    0.5
+   ],
+   [
+    2.15,
+    "madera",
+    0.45
+   ],
+   [
+    2.35,
+    "candado",
+    0.5
+   ],
+   [
+    2.55,
+    "niega",
+    0.7
+   ],
+   [
+    2.9,
+    "hechizo",
+    0.5
+   ],
+   [
+    3.55,
+    "aire",
+    0.35
+   ],
+   [
+    3.6,
+    "pasos",
+    0.45
+   ],
+   [
+    4.27,
+    "salto",
+    0.7
+   ],
+   [
+    4.75,
+    "aire",
+    0.5
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/cierre_seq",
+   "n": 1,
+   "brillo": 1.06
+  }
+ },
+ "secretos": [
+  {
+   "titulo": "EN EL JUEGO",
+   "color": "#fb923c",
+   "imagen": "juego",
+   "pildoras": [
+    [
+     "Atorado en la nieve 😂",
+     "atorado"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.05,
+     "pasos",
+     0.5
+    ],
+    [
+     0.45,
+     "resortera",
+     0.3
+    ],
+    [
+     0.72,
+     "salto",
+     0.8
+    ],
+    [
+     1.0,
+     "aire",
+     0.4
+    ],
+    [
+     1.52,
+     "hielo",
+     0.6
+    ],
+    [
+     1.52,
+     "bloque",
+     0.9
+    ],
+    [
+     2.02,
+     "aleteo",
+     0.45
+    ],
+    [
+     2.66,
+     "globo",
+     0.4
+    ],
+    [
+     2.79,
+     "globo",
+     0.4
+    ],
+    [
+     2.92,
+     "globo",
+     0.4
+    ],
+    [
+     3.45,
+     "aleteo",
+     0.45
+    ],
+    [
+     3.7,
+     "cascabel",
+     0.4
+    ],
+    [
+     4.1,
+     "aleteo",
+     0.4
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/juego_seq",
+    "n": 1,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "EN LA VIDA REAL",
+   "color": "#22c55e",
+   "imagen": "raton",
+   "pildoras": [
+    [
+     "Lo oye bajo la nieve 👂",
+     "debajo"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.05,
+     "pasos",
+     0.35
+    ],
+    [
+     0.15,
+     "borra",
+     0.35
+    ],
+    [
+     1.28,
+     "zumba2",
+     0.35
+    ],
+    [
+     1.45,
+     "cascabel",
+     0.25
+    ],
+    [
+     2.0,
+     "zumba2",
+     0.3
+    ],
+    [
+     2.3,
+     "estira",
+     0.35
+    ],
+    [
+     2.78,
+     "salto",
+     0.7
+    ],
+    [
+     2.95,
+     "aire",
+     0.55
+    ],
+    [
+     3.46,
+     "hielo",
+     0.7
+    ],
+    [
+     3.46,
+     "hueco",
+     0.7
+    ],
+    [
+     3.75,
+     "aleteo",
+     0.4
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/raton_seq",
+    "n": 1,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "CASI 600 SALTOS",
+   "color": "#38bdf8",
+   "imagen": "saltos",
+   "pildoras": [
+    [
+     "Nordeste: 73 de 100 🎯",
+     "73"
+    ],
+    [
+     "Otros: menos de 18 ❌",
+     "18"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.05,
+     "viento",
+     0.3
+    ],
+    [
+     0.1,
+     "salto",
+     0.3
+    ],
+    [
+     0.5,
+     "hielo",
+     0.25
+    ],
+    [
+     0.82,
+     "salto",
+     0.3
+    ],
+    [
+     1.22,
+     "hielo",
+     0.25
+    ],
+    [
+     1.54,
+     "salto",
+     0.3
+    ],
+    [
+     1.94,
+     "hielo",
+     0.25
+    ],
+    [
+     2.25,
+     "teclado",
+     0.55
+    ],
+    [
+     2.7,
+     "teclado",
+     0.55
+    ],
+    [
+     3.15,
+     "teclado",
+     0.55
+    ],
+    [
+     3.5,
+     "moneda",
+     0.6
+    ],
+    [
+     4.2,
+     "metal",
+     0.5
+    ],
+    [
+     4.32,
+     "campanitas",
+     0.4
+    ],
+    [
+     4.75,
+     "hielo",
+     0.3
+    ],
+    [
+     5.15,
+     "monedas",
+     0.5
+    ],
+    [
+     5.55,
+     "hielo",
+     0.3
+    ],
+    [
+     5.8,
+     "aplauso",
+     0.35
+    ],
+    [
+     6.35,
+     "hielo",
+     0.3
+    ],
+    [
+     8.0,
+     "fallo",
+     0.5
+    ],
+    [
+     8.5,
+     "hielo",
+     0.25
+    ],
+    [
+     8.55,
+     "marchita",
+     0.5
+    ],
+    [
+     8.98,
+     "hielo",
+     0.25
+    ],
+    [
+     9.35,
+     "niega",
+     0.6
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/saltos_seq",
+    "n": 1,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "¿UNA BRÚJULA?",
+   "color": "#a78bfa",
+   "imagen": "brujula",
+   "pildoras": [
+    [
+     "Siente la Tierra 🧭",
+     "siente"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.1,
+     "cajita",
+     0.35
+    ],
+    [
+     1.12,
+     "hechizo",
+     0.5
+    ],
+    [
+     1.5,
+     "zumbido",
+     0.3
+    ],
+    [
+     2.2,
+     "hueco",
+     0.5
+    ],
+    [
+     3.25,
+     "metal",
+     0.5
+    ],
+    [
+     3.35,
+     "idea",
+     0.6
+    ],
+    [
+     3.75,
+     "campanitas",
+     0.4
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/brujula_seq",
+    "n": 1,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  }
+ ]
+}

@@ -1,0 +1,492 @@
+{
+ "numero": 60,
+ "slug": "minecraft_delfin_se_ahoga",
+ "juego": "Minecraft",
+ "emoji": "🐬",
+ "formato": "uno",
+ "archivo": "teylor_minecraft_animales_6.mp4",
+ "serie": {
+  "nombre": "ANIMALES DE MINECRAFT",
+  "n": 6,
+  "rotulo": "SUSCRÍBETE para el #7"
+ },
+ "titulo": "Minecraft: el delfín se puede ahogar 🐬",
+ "descripcion": "En Minecraft el delfín vive en el agua, pero si pasa unos 4 minutos sin salir a respirar se empieza a ahogar. Y fuera del agua, si no llueve, se seca a los 2 minutos. Por eso un acuario con techo es una trampa: déjale aire arriba o ponle arena de almas en el fondo, porque la columna de burbujas lo deja respirar. En la vida real es igual: el delfín no es un pez, es un mamífero que tiene que salir a tomar aire, y por eso duerme con medio cerebro y un ojo abierto. ¿Ya se te ahogó uno? Sí o no 👇 Animales de Minecraft #6. #minecraft #shorts #delfin",
+ "etiquetas": [
+  "minecraft",
+  "delfin minecraft",
+  "minecraft dolphin",
+  "acuario minecraft",
+  "arena de almas",
+  "animales de minecraft",
+  "curiosidades de minecraft",
+  "secretos de minecraft",
+  "minecraft español",
+  "delfines",
+  "como duermen los delfines",
+  "teylor gamers"
+ ],
+ "comentario_fijado": "¿Ya se te ahogó uno? Sí o no 👇🐬 Hoy a las 6: el animal que se clava de cabeza en la nieve 🦊",
+ "color": "#22d3ee",
+ "musica": {
+  "estilo": "espacial",
+  "compases": 18,
+  "brillos": []
+ },
+ "resumen": "El delfín de Minecraft se ahoga si pasa unos 4 minutos sin salir a respirar y, fuera del agua y sin lluvia, se seca a los 2 minutos; un acuario con techo lo mata y la columna de burbujas (arena de almas) lo deja respirar; en la vida real es un mamífero que decide cada respiro y duerme con medio cerebro y un ojo abierto",
+ "fuentes": [
+  "https://minecraft.wiki/w/Dolphin",
+  "https://minecraft.fandom.com/wiki/Dolphin",
+  "https://artemispvp.com/minecraft/dolphins.html",
+  "https://us.whales.org/whales-dolphins/how-do-dolphins-sleep",
+  "https://www.mentalfloss.com/article/56538/how-do-dolphins-sleep-without-drowning",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4948738"
+ ],
+ "resaltar": [
+  "delfín",
+  "ahogar",
+  "agua",
+  "4",
+  "2",
+  "minutos",
+  "respirar",
+  "afuera",
+  "llueve",
+  "seca",
+  "acuario",
+  "techo",
+  "muere",
+  "aire",
+  "arriba",
+  "arena",
+  "almas",
+  "burbujas",
+  "real",
+  "pez",
+  "duerme",
+  "medio",
+  "cerebro",
+  "ojo",
+  "abierto",
+  "ahogó",
+  "cabeza",
+  "nieve",
+  "6"
+ ],
+ "retro": false,
+ "imagenes": {},
+ "correcciones": {},
+ "tempo": 1.14,
+ "gancho": {
+  "texto_pantalla": "Se puede ahogar",
+  "resaltar": [
+   "ahogar"
+  ],
+  "promesa": "¡Y VIVE EN EL AGUA! 😱",
+  "tam": 116,
+  "sonidos": [
+   [
+    0.05,
+    "agua",
+    0.45
+   ],
+   [
+    0.34,
+    "burbujas",
+    0.5
+   ],
+   [
+    0.34,
+    "globo",
+    0.35
+   ],
+   [
+    0.8,
+    "burbujas",
+    0.6
+   ],
+   [
+    0.8,
+    "globo",
+    0.45
+   ],
+   [
+    1.28,
+    "burbujas",
+    0.9
+   ],
+   [
+    1.28,
+    "susto",
+    0.5
+   ],
+   [
+    1.5,
+    "niega",
+    0.4
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/hook_seq",
+   "n": 1,
+   "brillo": 1.06
+  }
+ },
+ "lineas": [
+  "El delfín de Minecraft se puede ahogar.",
+  "Vive en el agua, pero si pasa unos cuatro minutos sin salir a respirar, se empieza a ahogar.",
+  "Y afuera tampoco se salva: si no llueve, a los dos minutos se seca.",
+  "Por eso, si le haces un acuario con techo, se muere. Déjale aire arriba, o ponle arena de almas: sus burbujas lo dejan respirar.",
+  "Y en la vida real es igual: no es un pez, y tiene que salir a respirar. Por eso duerme con medio cerebro, y un ojo abierto.",
+  "¿Ya se te ahogó uno? Sí o no. A las seis: el animal que se clava de cabeza en la nieve. Sígueme, y no lo olvides:"
+ ],
+ "pausas": {
+  "entre_lineas": 0.17,
+  "dentro": 0.11,
+  "inicio": 0.04
+ },
+ "cierre": {
+  "pregunta": "¿YA SE TE<br><b>AHOGÓ UNO?</b>",
+  "respuesta": "SÍ o NO 👇",
+  "tam": 108,
+  "motivo": "Hoy a las 6: de cabeza 🦊",
+  "bucle": true,
+  "sonidos": [
+   [
+    0.1,
+    "burbujas",
+    0.5
+   ],
+   [
+    0.15,
+    "aire",
+    0.4
+   ],
+   [
+    1.38,
+    "burbujas",
+    0.6
+   ],
+   [
+    1.5,
+    "cajita",
+    0.35
+   ],
+   [
+    2.3,
+    "hielo",
+    0.35
+   ],
+   [
+    3.86,
+    "globo",
+    0.7
+   ],
+   [
+    3.9,
+    "burbujas",
+    0.5
+   ],
+   [
+    4.6,
+    "agua",
+    0.45
+   ],
+   [
+    5.5,
+    "aire",
+    0.3
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/cierre_seq",
+   "n": 1,
+   "brillo": 1.06
+  }
+ },
+ "secretos": [
+  {
+   "titulo": "SE LE ACABA EL AIRE",
+   "color": "#22d3ee",
+   "imagen": "aire",
+   "pildoras": [
+    [
+     "Solo 4 minutos ⏱️",
+     "4"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.05,
+     "agua",
+     0.35
+    ],
+    [
+     1.02,
+     "burbujas",
+     0.35
+    ],
+    [
+     1.36,
+     "globo",
+     0.28
+    ],
+    [
+     1.7,
+     "globo",
+     0.28
+    ],
+    [
+     2.04,
+     "globo",
+     0.3
+    ],
+    [
+     2.38,
+     "globo",
+     0.32
+    ],
+    [
+     2.72,
+     "globo",
+     0.34
+    ],
+    [
+     3.06,
+     "globo",
+     0.36
+    ],
+    [
+     3.4,
+     "globo",
+     0.4
+    ],
+    [
+     3.58,
+     "fallo",
+     0.5
+    ],
+    [
+     3.72,
+     "burbujas",
+     0.9
+    ],
+    [
+     3.76,
+     "mareo",
+     0.45
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/aire_seq",
+    "n": 1,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "AFUERA SE SECA",
+   "color": "#fb923c",
+   "imagen": "seca",
+   "pildoras": [
+    [
+     "2 minutos sin lluvia ☀️",
+     "2"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.02,
+     "agua",
+     0.5
+    ],
+    [
+     0.1,
+     "aire",
+     0.35
+    ],
+    [
+     1.35,
+     "gotera",
+     0.7
+    ],
+    [
+     1.98,
+     "vapor",
+     0.5
+    ],
+    [
+     2.2,
+     "teclado",
+     0.3
+    ],
+    [
+     2.84,
+     "fallo",
+     0.55
+    ],
+    [
+     2.9,
+     "marchita",
+     0.6
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/seca_seq",
+    "n": 1,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "EL ACUARIO PERFECTO",
+   "color": "#a78bfa",
+   "imagen": "acuario",
+   "pildoras": [
+    [
+     "Con techo, se muere ❌",
+     "techo"
+    ],
+    [
+     "Arena de almas 🫧",
+     "almas"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.05,
+     "cristal",
+     0.35
+    ],
+    [
+     0.98,
+     "bloque",
+     0.9
+    ],
+    [
+     1.42,
+     "fallo",
+     0.5
+    ],
+    [
+     1.5,
+     "marchita",
+     0.5
+    ],
+    [
+     2.12,
+     "salto",
+     0.45
+    ],
+    [
+     2.48,
+     "burbujas",
+     0.6
+    ],
+    [
+     2.6,
+     "campanitas",
+     0.35
+    ],
+    [
+     3.4,
+     "bloque",
+     0.8
+    ],
+    [
+     4.1,
+     "burbujas",
+     0.85
+    ],
+    [
+     4.35,
+     "hechizo",
+     0.35
+    ],
+    [
+     5.2,
+     "arpa",
+     0.55
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/acuario_seq",
+    "n": 1,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "EN LA VIDA REAL",
+   "color": "#22c55e",
+   "imagen": "duerme",
+   "pildoras": [
+    [
+     "No es un pez 🐬",
+     "pez"
+    ],
+    [
+     "Medio cerebro dormido 💤",
+     "cerebro"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.05,
+     "agua",
+     0.35
+    ],
+    [
+     1.34,
+     "aire",
+     0.5
+    ],
+    [
+     1.9,
+     "spray",
+     0.8
+    ],
+    [
+     1.95,
+     "agua",
+     0.5
+    ],
+    [
+     2.36,
+     "agua",
+     0.4
+    ],
+    [
+     3.3,
+     "cajita",
+     0.5
+    ],
+    [
+     4.12,
+     "marchita",
+     0.3
+    ],
+    [
+     4.2,
+     "ronroneo",
+     0.3
+    ],
+    [
+     4.98,
+     "idea",
+     0.7
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/duerme_seq",
+    "n": 1,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  }
+ ]
+}
