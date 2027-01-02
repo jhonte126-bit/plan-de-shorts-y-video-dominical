@@ -136,6 +136,19 @@ Cupo de YouTube en vidIQ: 3 publicaciones al día, se renueva a las 3 a. m. de C
   viene de que parecen gente arrodillada; los más grandes son de metano y están en Plutón, altos como un rascacielos (NASA). Fuentes:
   minecraft.net (Ice Spikes), minecraft.wiki/w/Ice_Spike, es.wikipedia.org (Penitentes), The Guardian (4 ene 2019), DW, NASA y phys.org.
   PROMETE para el miércoles: la calabaza que nunca te debes poner (NUNCA HAGAS ESTO #6).
+- Miércoles 6 de enero: #58 NUNCA HAGAS ESTO EN MINECRAFT #6 (la calabaza, 12:00 p. m.) y #59 MISTERIOS DE BROOKHAVEN #5 (la gata ángel de Rosie,
+  6:00 p. m.). Escenas, música y sonidos listos; falta grabar, montar y subir. El #59 PROMETE para el jueves: un animal del agua que se puede ahogar.
+- PROMETIDO en el #59: jueves 7 de enero, 12:00 p. m.: ANIMALES DE MINECRAFT #6 = EL DELFÍN QUE SE AHOGA. Vive en el agua, pero si pasa unos 4
+  minutos sin salir a respirar se empieza a ahogar, y fuera del agua (sin lluvia) se seca a los 2 minutos. En un acuario con techo se muere; lo
+  salva tener aire encima o una columna de burbujas. NO decir que se ahoga porque «se congela cuando te alejas»: los jugadores no se ponen de
+  acuerdo. Parte real: no es un pez, respira aire y decide cada respiro; por eso duerme con medio cerebro y un ojo abierto. Fuentes:
+  minecraft.wiki/w/Dolphin, minecraft.fandom.com/wiki/Dolphin, artemispvp.com/minecraft/dolphins.html, us.whales.org/whales-dolphins/how-do-dolphins-sleep,
+  mentalfloss.com/article/56538 (Dolphin Research Center), pmc.ncbi.nlm.nih.gov/articles/PMC4948738.
+- Candidato para el jueves 7 de enero, 6:00 p. m.: MINECRAFT EN LA VIDA REAL #4 = EL ZORRO QUE SE CLAVA EN LA NIEVE. En el juego, si salta sobre una
+  capa de nieve queda con la cabeza enterrada un momento. En la vida real lo hace para cazar ratones que oye debajo de la nieve. Estudio checo de 2011
+  (84 zorros, casi 600 saltos): hacia el nordeste acierta 73 de cada 100; hacia casi todos los demás lados, menos de 18. Creen que usa el campo
+  magnético de la Tierra: es una HIPÓTESIS, decir «los científicos creen». Fuentes: minecraft.wiki/w/Fox, zolth.com/minecraft/fox,
+  pubmed.ncbi.nlm.nih.gov/21227977, nationalgeographic.com (11 ene 2011), nps.gov/articles/fox.htm.
 - Domingo 10 de enero, 3:00 p. m.: historia de Subway Surfers (se avisa al final del documental de Mortal Kombat).
 
 ## En cola
