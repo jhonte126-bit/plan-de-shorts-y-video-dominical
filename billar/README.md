@@ -49,7 +49,7 @@ Reglas de la casa (pedidas por el dueño del canal):
 Fuentes: facebook.com/business/help/1348682518563619 (contenido), /1049081556813520 (programa), /169845596919485 (socios), transparency.meta.com (etiqueta de IA).
 
 ## Próximos temas
-Hechos: 1 bola fantasma (publicado 30 dic 2026) · 2 tiro de banda, la X (publicado 31 dic 2026, facebook.com/reel/1489339903319804; `02_tiro_de_banda`, escena `billar2.html`) · 3 la blanca se va a la tronera (publicado 1 ene 2027, facebook.com/reel/1175154861981686; `03_la_blanca_se_va`, escena `billar3.html`) · 4 la bola tapada, truco del espejo (para el 2 ene 2027; `04_la_bola_tapada`, escena `billar4.html`)
+Hechos: 1 bola fantasma (publicado 30 dic 2026) · 2 tiro de banda, la X (publicado 31 dic 2026, facebook.com/reel/1489339903319804; `02_tiro_de_banda`, escena `billar2.html`) · 3 la blanca se va a la tronera (publicado 1 ene 2027, facebook.com/reel/1175154861981686; `03_la_blanca_se_va`, escena `billar3.html`) · 4 la bola tapada, truco del espejo (publicado 2 ene 2027, facebook.com/reel/1735948631300339, salió sin etiqueta de IA: la pone el dueño; `04_la_bola_tapada`, escena `billar4.html`)
 
 **Qué se cambió en cada uno**
 - Vistas medidas el 31 dic 2026, 8:20 a. m.: reel 1 = 980 en un día; reel 2 = 133 recién salido.
