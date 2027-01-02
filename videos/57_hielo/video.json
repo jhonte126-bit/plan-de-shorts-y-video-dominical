@@ -1,0 +1,436 @@
+{
+ "numero": 57,
+ "slug": "minecraft_picos_de_hielo",
+ "juego": "Minecraft",
+ "emoji": "🧊",
+ "formato": "uno",
+ "archivo": "teylor_minecraft_vida_real_3.mp4",
+ "serie": {
+  "nombre": "MINECRAFT EN LA VIDA REAL",
+  "n": 3,
+  "rotulo": "SUSCRÍBETE para el #4"
+ },
+ "titulo": "Minecraft: estos picos de hielo existen 🧊",
+ "descripcion": "En Minecraft hay un bioma muy raro lleno de picos de hielo compacto, y algunos llegan a 50 bloques de alto. En la vida real existe algo parecido en los Andes de Chile y Argentina, a más de 4.000 metros: los penitentes, que se llaman así porque parecen personas arrodilladas. Algunos pasan de 5 metros. No los hace el viento: los talla el sol, porque el aire es tan seco que la nieve se vuelve vapor sin derretirse. Y los más grandes están en Plutón: son de hielo de metano y, según la NASA, altos como un rascacielos. ¿Tú caminarías por ahí? Sí o no 👇 Minecraft en la vida real #3. #minecraft #shorts #ciencia",
+ "etiquetas": [
+  "minecraft",
+  "picos de hielo minecraft",
+  "bioma de hielo minecraft",
+  "minecraft en la vida real",
+  "penitentes andes",
+  "penitentes de hielo",
+  "pluton",
+  "curiosidades de minecraft",
+  "minecraft español",
+  "biomas de minecraft",
+  "datos curiosos",
+  "teylor gamers"
+ ],
+ "comentario_fijado": "¿Tú caminarías entre esos picos? Sí o no 👇🧊 Mañana: la calabaza que nunca te debes poner 🎃",
+ "color": "#38bdf8",
+ "musica": {
+  "estilo": "espacial",
+  "compases": 17,
+  "brillos": []
+ },
+ "resumen": "Los picos de hielo de Minecraft (bioma raro, hasta 50 bloques) se parecen a los penitentes de los Andes, a más de 4.000 m: los talla el sol porque la nieve pasa a vapor sin derretirse, y se llaman así porque parecen gente arrodillada; en Plutón hay unos de hielo de metano altos como un rascacielos, según la NASA",
+ "fuentes": [
+  "https://www.minecraft.net/en-us/article/around-block--ice-spikes",
+  "https://minecraft.wiki/w/Ice_Spike",
+  "https://es.wikipedia.org/wiki/Penitentes_(glaciolog%C3%ADa)",
+  "https://www.theguardian.com/news/2019/jan/04/weatherwatch-snow-penitents-sun-mountain-snowfields",
+  "https://www.dw.com/en/our-beautiful-planet-spires-of-ice/a-40421225",
+  "https://www.nasa.gov/missions/plutos-bladed-terrain-in-3-d/",
+  "https://phys.org/news/2017-09-mystery-pluto-giant-blades-ice.html"
+ ],
+ "resaltar": [
+  "picos",
+  "hielo",
+  "existen",
+  "bioma",
+  "raro",
+  "50",
+  "reales",
+  "andes",
+  "4.000",
+  "metros",
+  "penitentes",
+  "arrodillada",
+  "sol",
+  "seco",
+  "derrite",
+  "vapor",
+  "grandes",
+  "tierra",
+  "plutón",
+  "rascacielos",
+  "caminarías",
+  "mañana",
+  "calabaza"
+ ],
+ "retro": false,
+ "imagenes": {},
+ "correcciones": {
+  "4000": "4.000",
+  "m": "metros",
+  "tierra": "Tierra"
+ },
+ "tempo": 1.14,
+ "gancho": {
+  "texto_pantalla": "Existen de verdad",
+  "resaltar": [
+   "verdad"
+  ],
+  "promesa": "¿QUIÉN LOS HACE? 🧊",
+  "tam": 116,
+  "sonidos": [
+   [
+    0.0,
+    "viento",
+    0.35
+   ],
+   [
+    0.96,
+    "portal",
+    0.45
+   ],
+   [
+    1.0,
+    "hielo",
+    0.9
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/hook_seq",
+   "n": 66,
+   "brillo": 1.06
+  }
+ },
+ "lineas": [
+  "Estos picos de hielo existen de verdad.",
+  "En Minecraft son un bioma muy raro, con picos de hasta cincuenta bloques de alto.",
+  "Los reales están en los Andes, a más de cuatro mil metros. Les dicen penitentes, porque parecen gente arrodillada.",
+  "¿Y quién los talla? El sol. El aire es tan seco, que la nieve no se derrite: se vuelve vapor, y quedan los picos.",
+  "Pero los más grandes ni siquiera están en la Tierra: están en Plutón, y son altos como un rascacielos.",
+  "¿Tú caminarías por ahí? Sí o no. Mañana: la calabaza que nunca te debes poner. Sígueme."
+ ],
+ "pausas": {
+  "entre_lineas": 0.17,
+  "dentro": 0.11,
+  "inicio": 0.04
+ },
+ "cierre": {
+  "pregunta": "¿TÚ<br><b>CAMINARÍAS?</b>",
+  "respuesta": "SÍ o NO 👇",
+  "tam": 112,
+  "motivo": "Mañana: la calabaza 🎃",
+  "bucle": true,
+  "sonidos": [
+   [
+    0.0,
+    "viento",
+    0.25
+   ],
+   [
+    2.2,
+    "susto",
+    0.55
+   ],
+   [
+    2.95,
+    "aire",
+    0.4
+   ],
+   [
+    3.55,
+    "globo",
+    0.9
+   ],
+   [
+    4.0,
+    "portal",
+    0.4
+   ],
+   [
+    4.05,
+    "bloque",
+    0.4
+   ],
+   [
+    4.2,
+    "bloque",
+    0.4
+   ],
+   [
+    4.35,
+    "bloque",
+    0.35
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/cierre_seq",
+   "n": 153,
+   "brillo": 1.06
+  }
+ },
+ "secretos": [
+  {
+   "titulo": "EN EL JUEGO",
+   "color": "#38bdf8",
+   "imagen": "bioma",
+   "pildoras": [
+    [
+     "Hasta 50 bloques 🧊",
+     "50"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.02,
+     "bloque",
+     0.45
+    ],
+    [
+     0.2,
+     "bloque",
+     0.4
+    ],
+    [
+     0.4,
+     "bloque",
+     0.45
+    ],
+    [
+     0.6,
+     "bloque",
+     0.4
+    ],
+    [
+     0.9,
+     "salto",
+     0.3
+    ],
+    [
+     2.06,
+     "ascensor",
+     0.4
+    ],
+    [
+     2.25,
+     "bloque",
+     0.3
+    ],
+    [
+     2.45,
+     "bloque",
+     0.3
+    ],
+    [
+     2.65,
+     "bloque",
+     0.35
+    ],
+    [
+     2.85,
+     "bloque",
+     0.35
+    ],
+    [
+     3.05,
+     "bloque",
+     0.4
+    ],
+    [
+     3.25,
+     "bloque",
+     0.4
+    ],
+    [
+     3.5,
+     "campanitas",
+     0.6
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/bioma_seq",
+    "n": 126,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "EN LOS ANDES",
+   "color": "#a78bfa",
+   "imagen": "andes",
+   "pildoras": [
+    [
+     "A más de 4.000 metros ⛰️",
+     "metros"
+    ],
+    [
+     "Se llaman penitentes",
+     "penitentes"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.0,
+     "viento",
+     0.5
+    ],
+    [
+     2.22,
+     "sello",
+     0.6
+    ],
+    [
+     2.9,
+     "aire",
+     0.45
+    ],
+    [
+     4.4,
+     "hielo",
+     0.75
+    ],
+    [
+     4.52,
+     "campanitas",
+     0.4
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/andes_seq",
+    "n": 176,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "LOS TALLA EL SOL",
+   "color": "#facc15",
+   "imagen": "sol",
+   "pildoras": [
+    [
+     "La nieve se vuelve vapor ☀️",
+     "vapor"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.08,
+     "idea",
+     0.5
+    ],
+    [
+     0.9,
+     "campanitas",
+     0.6
+    ],
+    [
+     1.5,
+     "fuego",
+     0.3
+    ],
+    [
+     2.3,
+     "vapor",
+     0.3
+    ],
+    [
+     2.88,
+     "gotera",
+     0.9
+    ],
+    [
+     3.08,
+     "niega",
+     0.7
+    ],
+    [
+     4.1,
+     "vapor",
+     0.8
+    ],
+    [
+     5.08,
+     "cristal",
+     0.55
+    ],
+    [
+     5.2,
+     "campanitas",
+     0.35
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/sol_seq",
+    "n": 189,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "LOS MÁS GRANDES",
+   "color": "#fb7185",
+   "imagen": "pluton",
+   "pildoras": [
+    [
+     "Están en Plutón 🪐",
+     "plutón"
+    ],
+    [
+     "Como un rascacielos 🏙️",
+     "rascacielos"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.22,
+     "hielo",
+     0.5
+    ],
+    [
+     0.98,
+     "niega",
+     0.7
+    ],
+    [
+     1.48,
+     "cohete",
+     0.65
+    ],
+    [
+     2.4,
+     "explosion",
+     0.3
+    ],
+    [
+     2.98,
+     "viento",
+     0.5
+    ],
+    [
+     3.74,
+     "explosion",
+     0.55
+    ],
+    [
+     4.2,
+     "moneda",
+     0.5
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/pluton_seq",
+    "n": 151,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  }
+ ]
+}

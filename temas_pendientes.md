@@ -59,6 +59,8 @@ Por qué este orden: en los últimos 28 días lo que más retuvo fueron los jueg
 - Video largo #4, historia de Mortal Kombat (documental 3D): domingo 3 de enero, 3:00 p. m. (https://www.youtube.com/watch?v=sdG4ep1EaTY)
 - #54 «MISTERIOS DE BROOKHAVEN #4» (el tercer piso prohibido): lunes 4 de enero, 12:00 p. m. (listo; en borrador, se publica el 2 de enero a las 3 a. m. con el cupo nuevo)
 - #55 «NUNCA HAGAS ESTO EN MINECRAFT #5» (el aldeano y el rayo): lunes 4 de enero, 6:00 p. m. (listo; en borrador, se publica el 2 de enero a las 3 a. m. con el cupo nuevo)
+- #56 «ANIMALES DE MINECRAFT #5» (la cabra que grita): martes 5 de enero, 12:00 p. m. (listo; en borrador, se publica el 2 de enero con el cupo nuevo)
+- #57 «MINECRAFT EN LA VIDA REAL #3» (los picos de hielo): martes 5 de enero, 6:00 p. m. (en borrador, se publica el 3 de enero con el cupo nuevo)
 Cupo de YouTube en vidIQ: 3 publicaciones al día, se renueva a las 3 a. m. de Colombia. Los borradores se publican con ese cupo.
 
 ## PROMETIDO al público (no fallar)
@@ -129,7 +131,11 @@ Cupo de YouTube en vidIQ: 3 publicaciones al día, se renueva a las 3 a. m. de C
   minecraft.net/en-us/article/the-legend-screaming-goat (25 may 2021). Parte real: cada cabra tiene su voz y algunas
   suenan como una persona gritando; gritan para llamar a sus crías o cuando creen que les van a dar comida (slate.com, 2013;
   nhm.ac.uk/discover/why-do-goats-faint-and-scream.html, Museo de Historia Natural de Londres). Ojo: varios videos virales eran ovejas (npr.org, 2015).
-- Martes 5 de enero, el otro Short: cupo libre (Minecraft en la vida real #3 o Brookhaven #5).
+- Martes 5 de enero, el otro Short: MINECRAFT EN LA VIDA REAL #3 = LOS PICOS DE HIELO (#57). Bioma muy raro con picos de hasta 50 bloques de hielo
+  compacto. Parte real: los penitentes de los Andes, a más de 4.000 metros; los talla el sol porque la nieve pasa a vapor sin derretirse; el nombre
+  viene de que parecen gente arrodillada; los más grandes son de metano y están en Plutón, altos como un rascacielos (NASA). Fuentes:
+  minecraft.net (Ice Spikes), minecraft.wiki/w/Ice_Spike, es.wikipedia.org (Penitentes), The Guardian (4 ene 2019), DW, NASA y phys.org.
+  PROMETE para el miércoles: la calabaza que nunca te debes poner (NUNCA HAGAS ESTO #6).
 - Domingo 10 de enero, 3:00 p. m.: historia de Subway Surfers (se avisa al final del documental de Mortal Kombat).
 
 ## En cola

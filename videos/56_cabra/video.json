@@ -1,0 +1,455 @@
+{
+ "numero": 56,
+ "slug": "minecraft_cabra_grita",
+ "juego": "Minecraft",
+ "emoji": "🐐",
+ "formato": "uno",
+ "archivo": "teylor_minecraft_animales_5.mp4",
+ "serie": {
+  "nombre": "ANIMALES DE MINECRAFT",
+  "n": 5,
+  "rotulo": "SUSCRÍBETE para el #6"
+ },
+ "titulo": "Minecraft: si esta cabra te grita… 🐐",
+ "descripcion": "En Minecraft, 2 de cada 100 cabras nacen gritonas. Se ven igual a las demás, pero gritan casi como una persona y embisten mucho más seguido: cada 5 a 15 segundos, cuando una normal espera entre 30 segundos y 5 minutos. Si chocan con un tronco o una piedra se les cae el cuerno, y hay cuatro sonidos de cuerno que solo suelta la gritona. En la vida real también pasa: cada cabra tiene su propia voz y algunas suenan como una persona gritando. Y la leyenda que publicó Minecraft termina así: si una cabra te grita, grítale tú también. ¿Ya te gritó una? Sí o no 👇 Animales de Minecraft #5. #minecraft #shorts #cabra",
+ "etiquetas": [
+  "minecraft",
+  "cabra minecraft",
+  "cabra que grita",
+  "screaming goat minecraft",
+  "cuerno de cabra minecraft",
+  "animales de minecraft",
+  "curiosidades de minecraft",
+  "secretos de minecraft",
+  "minecraft español",
+  "minecraft datos",
+  "cabra gritando",
+  "teylor gamers"
+ ],
+ "comentario_fijado": "¿Ya te gritó una? Sí o no 👇🐐 Hoy a las 6: hielo gigante que existe de verdad 🧊",
+ "color": "#fb923c",
+ "musica": {
+  "estilo": "chip",
+  "compases": 17,
+  "brillos": []
+ },
+ "resumen": "En Minecraft el 2 % de las cabras nacen gritonas: se ven iguales, gritan casi como una persona, embisten cada 5 a 15 segundos (las normales, cada 30 a 300) y sueltan cuatro cuernos con sonidos que solo ellas dan; en la vida real cada cabra tiene su voz y algunas suenan como una persona; la leyenda oficial termina con «si una cabra te grita, grítale tú también»",
+ "fuentes": [
+  "https://minecraft.wiki/w/Goat",
+  "https://minecraft.fandom.com/wiki/Goat",
+  "https://www.minecraft.net/en-us/article/the-legend-screaming-goat",
+  "https://slate.com/technology/2013/03/goats-that-scream-like-people-why-do-animals-sound-like-humans.html",
+  "https://www.nhm.ac.uk/discover/why-do-goats-faint-and-scream.html"
+ ],
+ "resaltar": [
+  "cabra",
+  "grita",
+  "gritan",
+  "grítale",
+  "dos",
+  "cien",
+  "iguales",
+  "boca",
+  "embiste",
+  "cinco",
+  "quince",
+  "orilla",
+  "montaña",
+  "tronco",
+  "piedra",
+  "cuerno",
+  "cuatro",
+  "real",
+  "voz",
+  "persona",
+  "gritando",
+  "gritó",
+  "seis",
+  "hielo",
+  "leyenda"
+ ],
+ "retro": false,
+ "imagenes": {},
+ "correcciones": {
+  "existen": "existe"
+ },
+ "tempo": 1.14,
+ "gancho": {
+  "texto_pantalla": "Si te grita, grítale",
+  "resaltar": [
+   "grítale"
+  ],
+  "promesa": "SOLO 2 DE CADA 100 😱",
+  "tam": 112,
+  "sonidos": [
+   [
+    0.0,
+    "grito",
+    0.42
+   ],
+   [
+    0.36,
+    "aire",
+    0.4
+   ],
+   [
+    1.1,
+    "grito2",
+    0.42
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/hook_seq",
+   "n": 68,
+   "brillo": 1.06
+  }
+ },
+ "lineas": [
+  "Si una cabra te grita, grítale tú también.",
+  "En Minecraft, dos de cada cien cabras gritan. Y son iguales a las demás: solo lo sabes cuando abren la boca.",
+  "Y embiste mucho más: cada cinco a quince segundos. Si estás en la orilla, te tira de la montaña.",
+  "Pero si te quitas, y choca con un tronco o una piedra, se le cae el cuerno. Y hay cuatro sonidos que solo tiene ella.",
+  "Y existe en la vida real. Cada cabra tiene su propia voz, y algunas suenan como una persona gritando.",
+  "¿Ya te gritó una? Sí o no. A las seis: hielo gigante de verdad. Sígueme, y recuerda la leyenda:"
+ ],
+ "pausas": {
+  "entre_lineas": 0.17,
+  "dentro": 0.11,
+  "inicio": 0.04
+ },
+ "cierre": {
+  "pregunta": "¿YA TE<br><b>GRITÓ UNA?</b>",
+  "respuesta": "SÍ o NO 👇",
+  "tam": 112,
+  "motivo": "Hoy a las 6: hielo gigante 🧊",
+  "bucle": true,
+  "sonidos": [
+   [
+    0.15,
+    "balido",
+    0.4
+   ],
+   [
+    1.98,
+    "hielo",
+    0.8
+   ],
+   [
+    2.1,
+    "cristal",
+    0.35
+   ],
+   [
+    3.75,
+    "aire",
+    0.45
+   ],
+   [
+    5.28,
+    "grito",
+    0.4
+   ]
+  ],
+  "secuencia": {
+   "carpeta": "img/cierre_seq",
+   "n": 179,
+   "brillo": 1.06
+  }
+ },
+ "secretos": [
+  {
+   "titulo": "2 DE CADA 100",
+   "color": "#fb923c",
+   "imagen": "cien",
+   "pildoras": [
+    [
+     "Por fuera, iguales 👀",
+     "iguales"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.12,
+     "balido",
+     0.45
+    ],
+    [
+     0.5,
+     "balido2",
+     0.4
+    ],
+    [
+     0.95,
+     "balido3",
+     0.45
+    ],
+    [
+     1.84,
+     "grito",
+     0.5
+    ],
+    [
+     2.34,
+     "aire",
+     0.4
+    ],
+    [
+     2.8,
+     "idea",
+     0.45
+    ],
+    [
+     3.64,
+     "balido",
+     0.75
+    ],
+    [
+     4.04,
+     "balido2",
+     0.75
+    ],
+    [
+     4.54,
+     "grito",
+     0.85
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/cien_seq",
+    "n": 163,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "CUIDADO EN LA ORILLA",
+   "color": "#ef4444",
+   "imagen": "embiste",
+   "pildoras": [
+    [
+     "Cada 5 a 15 segundos ⏱️",
+     "5"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.42,
+     "madera",
+     0.8
+    ],
+    [
+     1.3,
+     "madera",
+     0.8
+    ],
+    [
+     2.2,
+     "madera",
+     0.85
+    ],
+    [
+     2.86,
+     "grito",
+     0.4
+    ],
+    [
+     3.1,
+     "bloque",
+     0.3
+    ],
+    [
+     3.3,
+     "bloque",
+     0.35
+    ],
+    [
+     3.5,
+     "bloque",
+     0.4
+    ],
+    [
+     3.7,
+     "bloque",
+     0.45
+    ],
+    [
+     3.92,
+     "explosion",
+     0.45
+    ],
+    [
+     3.92,
+     "resortera",
+     0.6
+    ],
+    [
+     4.02,
+     "grito2",
+     0.45
+    ],
+    [
+     4.76,
+     "miel",
+     0.8
+    ],
+    [
+     4.78,
+     "bloque",
+     0.7
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/embiste_seq",
+    "n": 157,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "EL CUERNO SECRETO",
+   "color": "#facc15",
+   "imagen": "cuerno",
+   "pildoras": [
+    [
+     "Se le cae el cuerno 💥",
+     "cuerno"
+    ],
+    [
+     "4 sonidos solo de ella 📯",
+     "cuatro"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     0.2,
+     "bloque",
+     0.3
+    ],
+    [
+     0.4,
+     "bloque",
+     0.35
+    ],
+    [
+     0.56,
+     "aire",
+     0.65
+    ],
+    [
+     0.9,
+     "bloque",
+     0.35
+    ],
+    [
+     1.2,
+     "bloque",
+     0.4
+    ],
+    [
+     1.66,
+     "madera",
+     0.95
+    ],
+    [
+     1.66,
+     "explosion",
+     0.45
+    ],
+    [
+     1.75,
+     "campanitas",
+     0.35
+    ],
+    [
+     2.15,
+     "bloque",
+     0.4
+    ],
+    [
+     2.45,
+     "bloque",
+     0.35
+    ],
+    [
+     3.28,
+     "moneda",
+     0.5
+    ],
+    [
+     3.92,
+     "cuerno",
+     0.6
+    ],
+    [
+     4.38,
+     "cuerno2",
+     0.6
+    ],
+    [
+     4.88,
+     "cuerno3",
+     0.6
+    ],
+    [
+     5.32,
+     "cuerno4",
+     0.55
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/cuerno_seq",
+    "n": 175,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  },
+  {
+   "titulo": "EN LA VIDA REAL",
+   "color": "#22c55e",
+   "imagen": "real",
+   "pildoras": [
+    [
+     "Cada una con su voz 🎙️",
+     "voz"
+    ]
+   ],
+   "vis": [],
+   "sonidos": [
+    [
+     1.32,
+     "balido3",
+     0.7
+    ],
+    [
+     1.82,
+     "balido",
+     0.7
+    ],
+    [
+     2.32,
+     "balido2",
+     0.7
+    ],
+    [
+     2.6,
+     "aire",
+     0.3
+    ],
+    [
+     3.26,
+     "grito",
+     0.9
+    ]
+   ],
+   "secuencia": {
+    "carpeta": "img/real_seq",
+    "n": 145,
+    "brillo": 1.06,
+    "accion": "abajo"
+   }
+  }
+ ]
+}

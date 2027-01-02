@@ -1,0 +1,71 @@
+{
+ "lineas": "lineas.json",
+ "pausa": 1.25,
+ "trozos": [
+  {
+   "wav": "voz_0.wav",
+   "empieza": "Subway Surfers empezó como",
+   "lineas": [
+    0,
+    1
+   ]
+  },
+  {
+   "wav": "voz_1.wav",
+   "empieza": "En 2010 Sylvester",
+   "lineas": [
+    2,
+    3
+   ]
+  },
+  {
+   "wav": "voz_2.wav",
+   "empieza": "El diseño empezó el",
+   "lineas": [
+    4,
+    5
+   ]
+  },
+  {
+   "wav": "voz_3.wav",
+   "empieza": "Y aquí viene el",
+   "lineas": [
+    6,
+    7
+   ]
+  },
+  {
+   "wav": "voz_4.wav",
+   "empieza": "Un juego que lleva",
+   "lineas": [
+    8,
+    9
+   ]
+  },
+  {
+   "wav": "voz_5.wav",
+   "empieza": "Marzo de 2018",
+   "lineas": [
+    10,
+    11
+   ]
+  },
+  {
+   "wav": "voz_6.wav",
+   "empieza": "Ese mismo año se",
+   "lineas": [
+    12,
+    13
+   ]
+  },
+  {
+   "wav": "voz_7.wav",
+   "empieza": "Y justo ese año",
+   "lineas": [
+    14,
+    15
+   ]
+  }
+ ],
+ "cambios": []
+}

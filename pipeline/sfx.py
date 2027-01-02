@@ -8,7 +8,7 @@ moneda cuando termina un contador y al llegar al cierre, tic de reloj por cada a
 Las escenas 3D pueden pedir sonidos con nombre: resortera, estira, madera, explosion, disparo, fuego,
 lapiz, papel, niega, cascabel, idea, motor, cohete, moneda, fallo, portal, rayo, ascensor, apagon, susto, globo,
 agua, ladrido, lancha, retro, rugido, guitarra, meteoro, salto, bloque, telefono, cajita, aire, maullido, miau2, ronroneo, burbujas, aplauso, campanitas,
-zumbido, zumba2, sello, marchita, miel, gotera, cristal, vapor.
+zumbido, zumba2, sello, marchita, miel, gotera, cristal, vapor, grito, grito2, balido, balido2, balido3, cuerno, cuerno2, cuerno3, cuerno4, viento, hielo.
 """
 import json, math, os, random, struct, sys, wave
 
@@ -348,6 +348,78 @@ def s_cristal():  # cristal que vibra: acorde de vidrio largo
 
 def s_vapor():  # chorro de vapor caliente
     return ruido(1.1, lambda x: 0.85, lambda x: 0.30 * min(1, x * 9) * math.exp(-2.6 * x), 26)
+
+
+def s_grito(D=1.15, tono_=1.0):  # cabra que grita como una persona: "AAAAH" ronco, con la voz que se quiebra y tiembla
+    random.seed(91); o = []; ph = 0.0; ru = 0.0
+    for k in range(int(D * SR)):
+        x = k / SR; u = x / D; t = min(1, max(0, (u - 0.12) * 4))
+        f = tono_ * _tramos(u, [(0, 360), (0.1, 560), (0.45, 610), (0.8, 540), (1, 330)]) * (1 + 0.035 * t * math.sin(2 * math.pi * 11 * x) + 0.02 * math.sin(2 * math.pi * 63 * x))
+        ph += 2 * math.pi * f / SR; ru += 0.35 * (random.uniform(-1, 1) - ru)
+        f1 = _tramos(u, [(0, 620), (0.15, 980), (0.8, 920), (1, 620)]); f2 = 1480
+        v = 0.0
+        for h in range(1, 12):
+            q = h * f
+            if q > 7500: break
+            v += math.sin(h * ph) * (math.exp(-((q - f1) / 360) ** 2) + 0.7 * math.exp(-((q - f2) / 420) ** 2) + 0.35 * math.exp(-((q - 3100) / 700) ** 2) + 0.06) / h ** 0.25
+        v = math.tanh(1.6 * v) + 0.35 * ru * (0.5 + 0.5 * math.sin(ph))  # ronquera
+        o.append(0.34 * v * (1 - 0.3 * t * (0.5 + 0.5 * math.sin(2 * math.pi * 11 * x))) * min(1, u * 14) * min(1, (1 - u) * 5))
+    return o
+
+
+def s_grito2():  # la respuesta: la voz de quien juega, más grave y limpia
+    return s_grito(0.95, 0.62)
+
+
+def s_balido(D=0.52, tono_=1.0):  # cabra normal: "beee" corto y tembloroso
+    o = []; ph = 0.0
+    for k in range(int(D * SR)):
+        x = k / SR; u = x / D; te = 0.5 + 0.5 * math.sin(2 * math.pi * 17 * x)
+        f = tono_ * _tramos(u, [(0, 300), (0.2, 345), (1, 285)]) * (1 + 0.03 * math.sin(2 * math.pi * 17 * x)); ph += 2 * math.pi * f / SR
+        v = 0.0
+        for h in range(1, 14):
+            q = h * f
+            v += math.sin(h * ph) * (math.exp(-((q - 560) / 260) ** 2) + 0.75 * math.exp(-((q - 1850) / 420) ** 2) + 0.3 * math.exp(-((q - 2700) / 500) ** 2) + 0.05) / h ** 0.3
+        o.append(0.30 * v * (0.35 + 0.65 * te) * min(1, u * 12) * min(1, (1 - u) * 4))
+    return o
+
+
+def s_balido2(): return s_balido(0.42, 1.45)  # cabrita
+
+
+def s_balido3(): return s_balido(0.55, 0.74)  # cabra grande
+
+
+def s_cuerno(D=0.85, nota=196.0):  # cuerno soplado: nota llena que entra con aire
+    o = []; ph = 0.0; random.seed(95); ru = 0.0
+    for k in range(int(D * SR)):
+        x = k / SR; u = x / D; f = nota * (0.97 + 0.03 * min(1, u * 8)) * (1 + 0.006 * math.sin(2 * math.pi * 5.2 * x) * min(1, u * 2)); ph += 2 * math.pi * f / SR; ru += 0.2 * (random.uniform(-1, 1) - ru)
+        br = 0.35 + 0.65 * min(1, u * 5)
+        v = sum(math.sin(h * ph) * br ** (h - 1) / h ** 0.9 for h in range(1, 9))
+        o.append((0.26 * v + 0.10 * ru) * min(1, u * 10) * min(1, (1 - u) * 3.5))
+    return o
+
+
+def s_cuerno2(): return s_cuerno(0.85, 261.6)
+
+
+def s_cuerno3(): return s_cuerno(0.85, 329.6)
+
+
+def s_cuerno4(): return s_cuerno(1.1, 392.0)
+
+
+def s_viento():  # viento frío de montaña: dos ráfagas que silban
+    D = 2.2; a = ruido(D, lambda x: 0.05 + 0.10 * (0.5 + 0.5 * math.sin(2 * math.pi * 0.9 * x)), lambda x: 1.5 * min(1, x * 3) * min(1, (D - x) * 2) * (0.55 + 0.45 * math.sin(2 * math.pi * 0.9 * x - 0.6)), 97)
+    return suma(a, tono(lambda x: 620 + 180 * math.sin(2 * math.pi * 0.9 * x), D, 0.022, 0.6))
+
+
+def s_hielo():  # hielo que cruje y se abre: chasquidos secos con brillo de cristal
+    random.seed(99); L = []
+    for i in range(9):
+        t = i * 0.055 + random.uniform(0, 0.03); f = random.uniform(1500, 4200)
+        L.append(tarde(t, suma(ruido(0.06, lambda x: 0.8, lambda x: 0.5 * math.exp(-70 * x), 100 + i), tono(lambda x, f=f: f, 0.16, 0.07, 26))))
+    return suma(*L, tono(lambda x: 92 - 30 * x, 0.5, 0.22, 7))
 
 
 _mem = {}
